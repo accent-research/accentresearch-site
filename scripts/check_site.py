@@ -147,9 +147,6 @@ def check_public_tree(errors: list[str]) -> None:
 
     for item in PUBLIC.rglob("*"):
         rel = item.relative_to(ROOT)
-        # RFC 9116's well-known location is the one dot-folder the site serves.
-        if item in (PUBLIC / ".well-known", PUBLIC / ".well-known" / "security.txt"):
-            continue
         if any(part.startswith(".") for part in item.relative_to(PUBLIC).parts):
             errors.append(f"unexpected dotfile inside public/: {rel}")
             continue
