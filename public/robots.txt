@@ -1,0 +1,17 @@
+# accentresearch.dev: search engines are welcome; please don't use this site to train AI models.
+# Content-Signal: https://contentsignals.org (search allowed, AI training not).
+
+User-agent: *
+Content-Signal: search=yes, ai-train=no
+Allow: /
+
+# Crawlers and opt-out tokens used for AI training.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: cohere-training-data-crawler
+Disallow: /
