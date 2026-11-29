@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 5
+
+      - name: Security, privacy, link, header, and hygiene gates
+        run: python3 scripts/check_site.py
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install HTML/CSS linters and Wrangler
+        run: npm install --no-save html-validate@9 stylelint@16 wrangler@4
+
+      - name: Lint HTML (W3C & accessibility)
+        run: npx html-validate "public/**/*.html"
+
+      - name: Lint CSS
+        run: npx stylelint --config .stylelintrc.json "public/**/*.css"
+
+      - name: Validate Wrangler static-assets bundle (dry run)
+        run: npx wrangler deploy --dry-run
