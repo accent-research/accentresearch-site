@@ -26,6 +26,7 @@
 <li>adds a small bot-detection script to each page. The site's security policy stops browsers from running it.</li>
 <li>may ask a visitor whose traffic looks automated to complete a check, and then sets a cookie (<code>cf_clearance</code>) recording that they passed.</li>
 <li>asks browsers to report failed connections to the site to Cloudflare, so it can find network problems. Successful visits aren't reported.</li>
+<li>on some page loads, asks the browser to report which scripts the page runs, with the page's address, so it can spot scripts that shouldn't be there. These reports go to Cloudflare and don't change what the page does.</li>
 </ul>
 
 <h2>Email</h2>
