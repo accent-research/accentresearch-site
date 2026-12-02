@@ -89,3 +89,26 @@ footer {
   color: var(--muted);
   font-size: 0.9rem;
 }
+
+h1.app { display: flex; align-items: center; gap: 1rem; }
+
+h1.app img {
+  display: block;
+  width: 76px;
+  height: 76px;
+}
+
+.shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+
+.shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  border: 1px solid var(--rule);
+}
