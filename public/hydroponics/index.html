@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hydroponic control — Accent Research</title>
+<meta name="description" content="An automated hydroponic control system that runs on the farm’s own network.">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/cursive/">Cursive</a><a href="/hydroponics/">Hydroponics</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav>
+</header>
+<main>
+<h1>Hydroponic control</h1>
+<p class="lead">An automated control system for hydroponic growing that runs on the farm’s own network, with no cloud service.</p>
+<p>It samples each grow zone’s water, works out what it needs, and doses nutrients and pH correction to bring it back on target. It keeps reservoirs at their set levels and runs fans, vents and lights in each grow area. The operator watches and adjusts everything from a web browser on any computer, tablet or phone on the farm’s network.</p>
+<p class="muted">In development, with a field trial planned at a commercial farm.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li><strong>Nutrients:</strong> draws a sample from each zone into a central sampling pot, measures pH, conductivity, temperature and dissolved oxygen, and doses each concentrate in turn. Part A and Part B stay separate until they reach the zone, so calcium doesn’t precipitate.</li>
+  <li><strong>Water:</strong> keeps the central tank and each zone reservoir at their set levels, with a deadband so valves don’t chatter. Every valve is normally closed, so a power or network failure leaves the system closed rather than flooding or draining.</li>
+  <li><strong>Environment:</strong> temperature, humidity, CO₂ and light in each grow area, with fans, vents and grow lights under the controller’s schedules.</li>
+  <li><strong>Growing methods:</strong> NFT, deep water culture (still and running), ebb and flow, and Dutch buckets, chosen per zone, plus a seedling zone with gentler flows and lower nutrient targets.</li>
+  <li><strong>Hygiene:</strong> purges the dosing line with water and air between zones, and sterilizes a zone between crops in separate chemical steps with a water purge between each.</li>
+</ul>
+
+<h2>How it’s built</h2>
+<ul>
+  <li>A Raspberry Pi 4 running Home Assistant, the widely used open-source automation platform, as the central controller.</li>
+  <li>Sensors, valves, pumps and lights on a Zigbee wireless mesh, so the facility needs no new signal wiring.</li>
+  <li>Our own sensors where off-the-shelf parts fall short, such as a non-contact capacitive sensor that tells water from air inside 3/8″ tubing, to confirm each dose and purge has arrived.</li>
+</ul>
+
+<p>For more, write to <a href="mailto:admin@accentresearch.dev">admin@accentresearch.dev</a>.</p>
+</main>
+<footer>
+  <p>© 2026 Accent Research, LLC</p>
+</footer>
+</body>
+</html>
