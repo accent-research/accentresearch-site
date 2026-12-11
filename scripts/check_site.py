@@ -27,7 +27,7 @@ REQUIRED_PAGES = [
     PUBLIC / "style.css",
 ]
 
-ALLOWED_PUBLIC_SUFFIXES = {".html", ".css", ".png", ".svg", ".ico", ".webp", ".txt"}
+ALLOWED_PUBLIC_SUFFIXES = {".html", ".css", ".png", ".svg", ".ico", ".webp", ".txt", ".woff2"}
 VOID_ELEMENTS = {
     "area", "base", "br", "col", "embed", "hr", "img", "input",
     "link", "meta", "param", "source", "track", "wbr",
@@ -232,6 +232,7 @@ def check_headers(errors: list[str]) -> None:
         "Permissions-Policy:",
         "default-src 'none'",
         "style-src 'self'",
+        "font-src 'self'",
         "base-uri 'none'",
         "form-action 'none'",
         "frame-ancestors 'none'",

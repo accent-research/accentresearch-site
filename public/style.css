@@ -2,12 +2,27 @@
   Tactical-display theme: amber on near-black, condensed capitals, mono readouts,
   a faint hex grid and bracketed panels. The palette and motion timings follow
   EVA-UI by ff.bio (MIT License, https://www.ff.bio/ui/evangelion); no code or
-  fonts from it are used. System fonts only: the CSP allows no web fonts.
+  fonts from it are used. Fonts are self-hosted (public/fonts/, SIL OFL 1.1):
+  Barlow Condensed Bold (Latin subset) and Share Tech Mono (unmodified).
 
   Contrast (WCAG 2.x, against the page background):
     dark:  text 17.0, muted 7.6, accent 8.0, alert 6.1
     light: text 15.6, muted 7.0, accent 5.9, alert 5.9; rules 3.3 (non-text)
 */
+
+@font-face {
+  font-family: "AR Display";
+  src: url("/fonts/BarlowCondensed-Bold-latin.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "AR Mono";
+  src: url("/fonts/ShareTechMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
 
 :root {
   color-scheme: light dark;
@@ -23,8 +38,8 @@
   --glow: none;
   --hex: url("/theme/hex-light.svg");
   --scan: transparent;
-  --display: "DIN Condensed", "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
-  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --display: "AR Display", "Arial Narrow", sans-serif;
+  --mono: "AR Mono", ui-monospace, Menlo, Consolas, monospace;
   --beat: 500ms;
 }
 
@@ -88,7 +103,6 @@ header .name {
   margin-right: auto;
   font-family: var(--display);
   font-size: 1.35rem;
-  font-stretch: condensed;
   font-weight: 700;
   letter-spacing: 0.08em;
   line-height: 1;
@@ -118,7 +132,6 @@ nav a {
   padding: 0.3rem 0.6rem 0.2rem;
   border: 1px solid var(--line-soft);
   font-family: var(--display);
-  font-stretch: condensed;
   font-weight: 700;
   font-size: 0.95rem;
   letter-spacing: 0.1em;
@@ -150,7 +163,6 @@ main {
 
 h1, h2 {
   font-family: var(--display);
-  font-stretch: condensed;
   font-weight: 700;
   text-transform: uppercase;
 }
@@ -199,7 +211,7 @@ h2::before {
   color: var(--accent-ink);
   font-family: var(--mono);
   font-size: 0.8rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0;
   box-shadow: var(--glow);
 }
