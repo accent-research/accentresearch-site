@@ -9,11 +9,11 @@
 // to vector outlines, so the SVGs have no runtime font dependency.
 //
 // Writes, into public/ (or the folder given):
-//   logo.svg, logo-monogram.svg            navy, for light backgrounds
-//   logo-dark.svg, logo-monogram-dark.svg  light, for the site's dark mode
+//   logo.svg, logo-monogram.svg            burnt orange, for light backgrounds
+//   logo-dark.svg, logo-monogram-dark.svg  amber, for the site's dark mode
 //   favicon.svg, favicon.ico, apple-touch-icon.png
-//                                          the monogram, light on a navy tile (shows on light
-//                                          and dark tab bars alike)
+//                                          the monogram, amber on a near-black tile (shows on
+//                                          light and dark tab bars alike)
 //
 // Usage (from the repository root):
 //   swift design/make-logo-svg.swift [output folder]
@@ -25,8 +25,10 @@ import ImageIO
 
 let args = CommandLine.arguments
 let outDir = args.count > 1 ? args[1] : "public"
-let navy = "#0B2254"            // the logo's colour
-let light = "#DCE4F4"           // on dark backgrounds, and on the favicon's navy tile
+let ink = "#9A3D00"             // the logo on light backgrounds (the site's light accent)
+let inkDark = "#F08724"         // on dark backgrounds (the site's dark accent, amber)
+let tileColor = "#060405"       // the favicon's tile (the site's dark background)
+let tileInk = "#F08724"         // the favicon's letters
 
 func loadFont(_ path: String, _ axes: [String: CGFloat] = [:]) -> CTFont {
     guard let descs = CTFontManagerCreateFontDescriptorsFromURL(URL(fileURLWithPath: path) as CFURL)
@@ -282,7 +284,7 @@ func writeSVG(_ path: CGPath, _ name: String, title: String, fill: String) {
     print("wrote \(name) (\(w)x512)")
 }
 
-// The monogram, light on a navy rounded tile, in a square of `size` (the tile's corners
+// The monogram, tileInk on a tileColor rounded tile, in a square of `size` (the tile's corners
 // `radius`, 0 for a full square), with `inset` around the letters.
 func tile(_ monogram: CGPath, size: CGFloat, radius: CGFloat, inset: CGFloat) -> (tile: CGPath, letters: CGPath) {
     let (shape, width) = fitted(monogram, height: size - 2 * inset, pad: 0)
@@ -305,8 +307,8 @@ func png(_ monogram: CGPath, pixels: Int, radius: CGFloat) -> Data {
         return CGColor(srgbRed: CGFloat(v >> 16 & 255) / 255, green: CGFloat(v >> 8 & 255) / 255,
                        blue: CGFloat(v & 255) / 255, alpha: 1)
     }
-    ctx.addPath(square); ctx.setFillColor(color(navy)); ctx.fillPath()
-    ctx.addPath(letters); ctx.setFillColor(color(light)); ctx.fillPath()
+    ctx.addPath(square); ctx.setFillColor(color(tileColor)); ctx.fillPath()
+    ctx.addPath(letters); ctx.setFillColor(color(tileInk)); ctx.fillPath()
     let data = NSMutableData()
     let dest = CGImageDestinationCreateWithData(data, "public.png" as CFString, 1, nil)!
     CGImageDestinationAddImage(dest, ctx.makeImage()!, nil)
@@ -349,15 +351,15 @@ let esearch = row("ESEARCH", letterBaseline: rBaseline)
 let llc = word("LLC", x: esearch.maxX + cap * 0.55, baseline: esearch.baseline, cap: cap)
 let full = mono.union(ccent.path, using: .winding).union(esearch.path, using: .winding)
     .union(llc.path, using: .winding)
-writeSVG(full, "logo.svg", title: "Accent Research LLC", fill: navy)
-writeSVG(full, "logo-dark.svg", title: "Accent Research LLC", fill: light)
-writeSVG(mono, "logo-monogram.svg", title: "Accent Research", fill: navy)
-writeSVG(mono, "logo-monogram-dark.svg", title: "Accent Research", fill: light)
+writeSVG(full, "logo.svg", title: "Accent Research LLC", fill: ink)
+writeSVG(full, "logo-dark.svg", title: "Accent Research LLC", fill: inkDark)
+writeSVG(mono, "logo-monogram.svg", title: "Accent Research", fill: ink)
+writeSVG(mono, "logo-monogram-dark.svg", title: "Accent Research", fill: inkDark)
 
 let (square, letters) = tile(mono, size: 64, radius: 14, inset: 7)
 writeFile("""
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="\(navy)" d="\(svgPathData(square))"/>\
-<path fill="\(light)" d="\(svgPathData(letters))"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="\(tileColor)" d="\(svgPathData(square))"/>\
+<path fill="\(tileInk)" d="\(svgPathData(letters))"/></svg>
 
 """, "favicon.svg")
 print("wrote favicon.svg")
