@@ -177,6 +177,64 @@ th { font-size: 0.85rem; font-weight: 600; }
   border: 1px solid var(--rule);
 }
 
+/* Screenshot viewer: each thumbnail opens a popover (HTML popover API, no
+   script); Esc, a click outside or a click on the image closes it. */
+
+.shots button, .viewer button {
+  display: block;
+  position: relative;
+  padding: 0;
+  border: 0;
+  border-radius: 1rem;
+  background: none;
+  color: inherit;
+  font: inherit;
+}
+
+.shots button { cursor: zoom-in; }
+
+.shots button:focus-visible, .viewer button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.viewer {
+  padding: 0;
+  border: 0;
+  background: none;
+  overflow: visible;
+}
+
+.viewer::backdrop {
+  background: rgb(10 14 24 / 82%);
+}
+
+.viewer button { cursor: zoom-out; border-radius: 1.75rem; }
+
+.viewer img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 92vw;
+  max-height: 92vh;
+  border-radius: 1.75rem;
+  box-shadow: 0 1rem 3rem rgb(0 0 0 / 40%);
+}
+
+.viewer span {
+  position: absolute;
+  top: -0.75rem;
+  right: -0.75rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--text);
+  box-shadow: 0 0.25rem 0.75rem rgb(0 0 0 / 30%);
+  font: 1.5rem/2.25rem var(--sans);
+  text-align: center;
+}
+
 footer {
   padding-top: 1rem;
   padding-bottom: 2rem;
