@@ -29,6 +29,19 @@
   }
 }
 
+/* A short cross-fade between pages (cross-document view transitions; browsers
+   without them navigate as usual). The header stays put while the page changes. */
+
+@view-transition { navigation: auto; }
+
+header { view-transition-name: site-header; }
+
+::view-transition-group(root) { animation-duration: 180ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+}
+
 * { box-sizing: border-box; }
 
 body {
