@@ -1,6 +1,6 @@
 # Accent Research Logo
 
-Vector logo assets for Accent Research, LLC, filled in dark navy `#0B2254`:
+Vector logo assets for Accent Research LLC, filled in dark navy `#0B2254`:
 
 - `public/logo-monogram.svg` — the **AR** monogram. Aldrich's **A** on the first row and Aldrich's **R** (its stem, bowl and middle bar) on the second, woven together: the **A**'s right leg runs on down behind the **R**'s top half, shows through the **R**'s counter as three bars, then comes out in front, solid, as the **R**'s lower-right leg, joined to the bottom of the **R**'s ring. The bars and their spaces share one height and fill the counter's height; a bar that would reach the ring stops one space short of it, following its inner contour.
 - `public/logo.svg` — the monogram with **CCENT** and **ESEARCH LLC** in Saira (semi-expanded, semibold) at a third of the letters' height, centred on the **A** and the **R**.
