@@ -211,6 +211,41 @@ th { font-size: 0.85rem; font-weight: 600; }
   outline-offset: 3px;
 }
 
+.diagram {
+  margin: 1rem 0 1.5rem;
+}
+
+.diagram button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0.75rem;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: zoom-in;
+}
+
+.diagram button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  border: 1px solid var(--rule);
+}
+
+.diagram-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 .viewer {
   padding: 0;
   border: 0;
@@ -232,6 +267,11 @@ th { font-size: 0.85rem; font-weight: 600; }
   max-height: 92vh;
   border-radius: 1.75rem;
   box-shadow: 0 1rem 3rem rgb(0 0 0 / 40%);
+}
+
+.viewer img.wide {
+  width: min(92vw, 75rem);
+  border-radius: 0.75rem;
 }
 
 .viewer span {

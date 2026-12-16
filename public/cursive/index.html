@@ -17,16 +17,32 @@
 </header>
 <main>
 <h1 class="app"><img src="/cursive/media/icon.svg" alt="" width="76" height="76">Cursive</h1>
-<p class="lead">A swipe keyboard that keeps what you type on your iPhone.</p>
-<p>Cursive works with Full Access turned off, so iOS itself blocks it from the network, and the app has no analytics, ads or tracking. Learning is optional, visible, and can be wiped with one tap. Swipe recognition is built on FUTO's swipe typing research and data.</p>
-<p class="status">Coming to the App Store.</p>
+<p class="lead">A private, uncensored swipe keyboard for iPhone and iPad that keeps what you type on your device.</p>
+<p>Cursive works with Full Access turned off, so iOS itself blocks it from the network, and the app contains no analytics, ads or tracking. Every word in its dictionary keeps its real-world frequency without filtering or quietly swapping what you meant. Learning is optional, visible, and can be wiped with one tap.</p>
+<p class="status">Coming soon to the App Store for iPhone and iPad — $2.99 one-time purchase. No subscription, no account, no cloud, no telemetry.</p>
+
+<h2>How Cursive works</h2>
+<p>Everything runs locally on your iPhone or iPad in milliseconds, with the keyboard off the main thread so keys stay responsive:</p>
+<ul>
+  <li><strong>On-device Core ML models:</strong> a 0.64M-parameter swipe encoder turns your finger path into letter likelihoods, and an 11.6M-parameter sentence context transformer (blended with an n-gram table) scores candidates against up to 16 prior words.</li>
+  <li><strong>Noisy-channel opt-in autocorrect:</strong> off by default; when enabled, it weighs 2D tap positions against sentence context (Cautious, Balanced, or Eager), can revise an earlier word once the next clarifies it, and backs off permanently if you undo a fix with one backspace.</li>
+  <li><strong>Dictionaries &amp; in-memory context:</strong> a ~173,000-word unfiltered built-in dictionary, your Personal dictionary, compiled Files dictionary packs, and your Contacts names and iOS Text Replacements kept strictly in memory.</li>
+</ul>
+<figure class="diagram">
+  <button type="button" popovertarget="diagram-processing-chain"><img src="/cursive/media/processing-chain.svg" alt="Block diagram showing how Cursive turns a swipe or typed word into text entirely on the device" width="1400" height="830" loading="lazy"></button>
+  <figcaption class="diagram-note">Click or tap the diagram to zoom. Runs completely on-device with Full Access off.</figcaption>
+</figure>
+<div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Close"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="830" loading="lazy"><span aria-hidden="true">×</span></button></div>
 
 <h2>Features</h2>
 <ul>
-  <li>Swipe or tap to type, with next-word suggestions computed on the device.</li>
-  <li>A personal dictionary you control, imported from or exported to the Files app.</li>
-  <li>Optional learning of your words, with private mode and automatic protection in sensitive fields.</li>
-  <li>One-handed, split and two-thumb layouts, themes, and a number pad for number fields.</li>
+  <li><strong>Your words, unfiltered:</strong> slang and swearing stay at real-world frequencies; suggest any word less, turn it off, or opt into an offensive-word filter.</li>
+  <li><strong>Swipe or tap with live preview:</strong> Core ML swipe decoding (built on FUTO's public swipe dataset), suggestions bar alternatives, and optional next-word predictions.</li>
+  <li><strong>Personal dictionary &amp; dictionary packs:</strong> add words with one tap, maintain your personal dictionary, or compile large word lists from Files without a 10,000-word cap.</li>
+  <li><strong>Contacts &amp; Text Replacements in RAM:</strong> recognizes contact names and expands your iOS Text Replacement shortcuts without Full Access or disk writes.</li>
+  <li><strong>Optional learning &amp; private mode:</strong> learns words (and optional word pairs) on-device with a typo guard, pauses in private mode, and never learns in sensitive fields.</li>
+  <li><strong>Seven layouts &amp; swipe practice:</strong> QWERTY, Dvorak, Colemak, Colemak-DH, Workman, plus KASROZ and ClearFlow with built-in timed practice levels.</li>
+  <li><strong>Built for iPhone &amp; iPad:</strong> one-handed mode on iPhone; full-width, compact, and split keyboards on iPad where both thumbs can swipe one word; Light/Dark themes and Liquid Glass.</li>
 </ul>
 
 <h2>Screenshots</h2>
