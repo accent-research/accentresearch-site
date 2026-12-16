@@ -1,4 +1,4 @@
-// Generates the Accent Research, LLC SVG logos:
+// Generates the Accent Research LLC SVG logos:
 //   1. AR monogram (`public/logo-monogram.svg`): Aldrich's A on the first row and Aldrich's R
 //      (its stem, bowl and middle bar) on the second, woven together. The A's right leg runs on
 //      down: behind the R's top half, showing through the R's counter as three bars, then in
@@ -329,7 +329,7 @@ func ico(_ images: [(pixels: Int, png: Data)]) -> Data {
     return data
 }
 
-let comment = "Accent Research, LLC logo. Glyphs derived from Aldrich (Copyright 2011 Matt Desmond) and Saira (Copyright 2020 The Saira Project Authors), both SIL Open Font License 1.1, converted to outlines."
+let comment = "Accent Research LLC logo. Glyphs derived from Aldrich (Copyright 2011 Matt Desmond) and Saira (Copyright 2020 The Saira Project Authors), both SIL Open Font License 1.1, converted to outlines."
 
 let built = buildMonogram()
 let grown = built.path
