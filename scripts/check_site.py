@@ -12,6 +12,7 @@ import json
 import re
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
@@ -23,16 +24,19 @@ REQUIRED_PAGES = [
     PUBLIC / "support" / "index.html",
     PUBLIC / "cursive" / "index.html",
     PUBLIC / "cursive" / "privacy" / "index.html",
+    PUBLIC / "robots.txt",
+    PUBLIC / "sitemap.xml",
+    PUBLIC / "llms.txt",
     PUBLIC / "_headers",
     PUBLIC / "style.css",
 ]
 
-ALLOWED_PUBLIC_SUFFIXES = {".html", ".css", ".png", ".svg", ".ico", ".webp", ".txt"}
+ALLOWED_PUBLIC_SUFFIXES = {".html", ".css", ".png", ".svg", ".ico", ".webp", ".txt", ".xml"}
 VOID_ELEMENTS = {
     "area", "base", "br", "col", "embed", "hr", "img", "input",
     "link", "meta", "param", "source", "track", "wbr",
 }
-FORBIDDEN_ELEMENTS = {"script", "iframe", "object", "embed", "form", "base", "applet"}
+FORBIDDEN_ELEMENTS = {"iframe", "object", "embed", "form", "base", "applet"}
 SECRET_OR_PATH_PATTERNS = [
     re.compile(r"/Users/[A-Za-z0-9._-]+"),
     re.compile(r"/home/[A-Za-z0-9._-]+"),
@@ -54,6 +58,9 @@ class StrictSiteHTMLParser(HTMLParser):
         self.has_description = False
         self.in_title = False
         self.title_text: list[str] = []
+        self.in_json_ld = False
+        self.json_ld_chunks: list[str] = []
+        self.canonical_hrefs: list[tuple[str, int]] = []
         self.stack: list[tuple[str, int]] = []
         self.links: list[tuple[str, str, int]] = []
 
@@ -66,7 +73,15 @@ class StrictSiteHTMLParser(HTMLParser):
         lower = tag.lower()
         attr_map = {k.lower(): (v or "") for k, v in attrs}
 
-        if lower in FORBIDDEN_ELEMENTS:
+        if lower == "script":
+            if attr_map == {"type": "application/ld+json"}:
+                self.in_json_ld = True
+                self.json_ld_chunks = []
+            else:
+                self.errors.append(
+                    f"{self.path}:{line}: forbidden <script> element (only data-only <script type=\"application/ld+json\"> is permitted)"
+                )
+        elif lower in FORBIDDEN_ELEMENTS:
             self.errors.append(f"{self.path}:{line}: forbidden <{lower}> element (site allows no scripts, embeds, or forms)")
 
         for attr_name in attr_map:
@@ -89,9 +104,13 @@ class StrictSiteHTMLParser(HTMLParser):
         elif lower == "title":
             self.in_title = True
 
-        for url_attr in ("href", "src"):
-            if url_attr in attr_map:
-                self.links.append((lower, attr_map[url_attr], line))
+        is_canonical = lower == "link" and attr_map.get("rel", "").lower() == "canonical"
+        if is_canonical:
+            self.canonical_hrefs.append((attr_map.get("href", ""), line))
+        else:
+            for url_attr in ("href", "src"):
+                if url_attr in attr_map:
+                    self.links.append((lower, attr_map[url_attr], line))
 
         if lower not in VOID_ELEMENTS:
             self.stack.append((lower, line))
@@ -109,6 +128,19 @@ class StrictSiteHTMLParser(HTMLParser):
             self.in_title = False
             if "".join(self.title_text).strip():
                 self.has_title = True
+        elif lower == "script" and self.in_json_ld:
+            raw_json = "".join(self.json_ld_chunks).strip()
+            self.in_json_ld = False
+            self.json_ld_chunks = []
+            if not raw_json:
+                self.errors.append(f"{self.path}:{line}: empty <script type=\"application/ld+json\"> block")
+            else:
+                try:
+                    parsed = json.loads(raw_json)
+                    if not isinstance(parsed, dict):
+                        self.errors.append(f"{self.path}:{line}: JSON-LD root must be a JSON object")
+                except json.JSONDecodeError as exc:
+                    self.errors.append(f"{self.path}:{line}: invalid JSON-LD ({exc})")
         if lower in VOID_ELEMENTS:
             self.errors.append(f"{self.path}:{line}: unexpected closing tag </{lower}> on void element")
             return
@@ -121,6 +153,8 @@ class StrictSiteHTMLParser(HTMLParser):
     def handle_data(self, data: str) -> None:
         if self.in_title:
             self.title_text.append(data)
+        if self.in_json_ld:
+            self.json_ld_chunks.append(data)
 
 
 def resolve_internal_target(url: str) -> bool:
@@ -157,6 +191,25 @@ def check_public_tree(errors: list[str]) -> None:
         if item.suffix.lower() not in ALLOWED_PUBLIC_SUFFIXES:
             errors.append(f"disallowed file type inside public/: {rel}")
 
+    sitemap_path = PUBLIC / "sitemap.xml"
+    if sitemap_path.is_file():
+        try:
+            root = ET.fromstring(sitemap_path.read_text(encoding="utf-8"))
+        except ET.ParseError as exc:
+            errors.append(f"public/sitemap.xml: invalid XML ({exc})")
+        else:
+            ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+            locs = [el.text.strip() for el in root.findall(f".//{ns}loc") if el.text and el.text.strip()]
+            if len(locs) < 6:
+                errors.append(f"public/sitemap.xml: expected at least 6 <loc> entries, found {len(locs)}")
+            for loc in locs:
+                if not loc.startswith("https://accentresearch.dev/"):
+                    errors.append(f"public/sitemap.xml: unexpected URL {loc!r}")
+                else:
+                    path_part = "/" + loc.removeprefix("https://accentresearch.dev/")
+                    if path_part == "/404.html" or not resolve_internal_target(path_part):
+                        errors.append(f"public/sitemap.xml: broken or disallowed target {loc!r}")
+
 
 def check_html_and_links(errors: list[str]) -> None:
     for html_path in sorted(PUBLIC.rglob("*.html")):
@@ -181,6 +234,19 @@ def check_html_and_links(errors: list[str]) -> None:
             errors.append(f"{rel}: missing non-empty <title>")
         if not parser.has_description:
             errors.append(f"{rel}: missing non-empty <meta name=\"description\">")
+        if html_path == PUBLIC / "404.html":
+            if parser.canonical_hrefs:
+                errors.append(f"{rel}: 404.html must not declare a canonical URL")
+        else:
+            expected_canonical = (
+                "https://accentresearch.dev/"
+                if html_path == PUBLIC / "index.html"
+                else f"https://accentresearch.dev/{html_path.parent.relative_to(PUBLIC).as_posix()}/"
+            )
+            if len(parser.canonical_hrefs) != 1 or parser.canonical_hrefs[0][0] != expected_canonical:
+                errors.append(
+                    f"{rel}: expected canonical {expected_canonical!r}, found {[href for href, _ in parser.canonical_hrefs]!r}"
+                )
 
         for tag, target, line in parser.links:
             lower_target = target.lower().strip()
