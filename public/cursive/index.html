@@ -12,11 +12,86 @@
 <meta property="og:description" content="On-device Core ML swipe recognition and opt-in noisy-channel autocorrect that types what you mean. Works without Full Access — zero network access, zero telemetry, open source.">
 <meta property="og:url" content="https://accentresearch.dev/cursive/">
 <meta property="og:image" content="https://accentresearch.dev/cursive/media/swiping-dark.webp">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="1304">
+<meta property="og:image:alt" content="Swiping a word in Cursive Swipe Keyboard on iPhone in Dark Mode">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://accentresearch.dev/cursive/">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "Cursive Swipe Keyboard",
+      "alternateName": "Cursive",
+      "url": "https://accentresearch.dev/cursive/",
+      "downloadUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
+      "installUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
+      "operatingSystem": "iOS 18.0 or later, iPadOS 18.0 or later",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "1.1",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "isAccessibleForFree": false,
+      "image": "https://accentresearch.dev/cursive/media/swiping-dark.webp",
+      "description": "Private, uncensored, offline swipe and tap keyboard for iPhone and iPad. Works without Full Access, zero telemetry, open source.",
+      "author": {
+        "@type": "Organization",
+        "name": "Accent Research LLC",
+        "url": "https://accentresearch.dev/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "2.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://apps.apple.com/app/cursive-swipe/id6834829912"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Cursive require Full Access on iPhone or iPad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Cursive sets RequestsOpenAccess to NO, so iOS itself blocks the keyboard extension from using the network and does not even show an Allow Full Access switch in Settings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Cursive censor swear words or block phrases when swiping?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every word in its ~173,000-word built-in dictionary keeps its real-world frequency, including slang and swearing, with no hidden swipe or phrase blocklists. Users can optionally suggest specific words less, turn them off, or enable an offensive-word filter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Cursive's autocorrect avoid changing my meaning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Automatic correction is off by default. When enabled, its noisy-channel model weighs 2D tap positions and in-memory session touch calibration against up to 16 prior words of sentence context, revises an earlier word across two-turn look-back when helpful, and backs off permanently on any correction undone with a single backspace."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Cursive a subscription or a one-time purchase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cursive is a $2.99 USD one-time purchase on the Apple App Store with no subscription, no ads, no account, and no in-app purchases, and its source code is open under the Apache License 2.0 on GitHub."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>
@@ -44,12 +119,13 @@
 <h2>Features</h2>
 <ul>
   <li><strong>Your words, unfiltered:</strong> slang and swearing stay at real-world frequencies; suggest any word less, turn it off, or opt into an offensive-word filter.</li>
-  <li><strong>Swipe or tap with live preview:</strong> Core ML swipe decoding (built on FUTO's public swipe dataset), suggestions bar alternatives, and optional next-word predictions.</li>
+  <li><strong>Swipe or tap with live preview:</strong> Core ML swipe decoding (built on FUTO's public swipe dataset), swipe up above the top row to capitalize a word or insert a single capital letter (with an interactive guide in the app), suggestions bar alternatives, and optional next-word predictions.</li>
   <li><strong>Personal dictionary &amp; dictionary packs:</strong> add words with one tap, maintain your personal dictionary, or compile large word lists from Files without a 10,000-word cap.</li>
   <li><strong>Contacts &amp; Text Replacements in RAM:</strong> recognizes contact names and expands your iOS Text Replacement shortcuts without Full Access or disk writes.</li>
   <li><strong>Optional learning &amp; private mode:</strong> learns words (and optional word pairs) on-device with a typo guard, pauses in private mode, and never learns in sensitive fields.</li>
   <li><strong>Seven layouts &amp; swipe practice:</strong> QWERTY, Dvorak, Colemak, Colemak-DH, Workman, plus KASROZ and ClearFlow with a game that helps you learn new keyboard layouts.</li>
   <li><strong>Built for iPhone &amp; iPad:</strong> one-handed mode on iPhone; full-width, compact, and split keyboards on iPad where both thumbs can swipe one word; fully customizable color palettes, Light/Dark themes, and Liquid Glass.</li>
+  <li><strong>Accessibility &amp; motor options:</strong> VoiceOver, Voice Control, Dynamic Type &amp; Bold Text, always-uppercase keys, high-contrast adaptation, Reduce Motion, Sticky Shift and Sticky 123, and adjustable swipe-start distance.</li>
 </ul>
 
 <h2>Screenshots</h2>
@@ -65,6 +141,16 @@
 <div class="viewer" id="shot-themes" popover><button type="button" popovertarget="shot-themes" popovertargetaction="hide" aria-label="Close"><picture><source srcset="/cursive/media/themes-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/themes-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
 <div class="viewer" id="shot-dictionary" popover><button type="button" popovertarget="shot-dictionary" popovertargetaction="hide" aria-label="Close"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
 <div class="viewer" id="shot-privacy" popover><button type="button" popovertarget="shot-privacy" popovertargetaction="hide" aria-label="Close"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<h2>Frequently asked questions</h2>
+<h3>Does Cursive require Full Access on iPhone or iPad?</h3>
+<p>No. Cursive sets <code>RequestsOpenAccess = NO</code>, so iOS itself blocks the keyboard extension from using the network and does not even show an "Allow Full Access" switch in Settings.</p>
+<h3>Does Cursive censor swear words or block phrases when swiping?</h3>
+<p>No. Every word in its ~173,000-word built-in dictionary keeps its real-world frequency, including slang and swearing, with no hidden swipe or phrase blocklists. You can optionally suggest specific words less, turn them off, or enable an offensive-word filter.</p>
+<h3>How does Cursive's autocorrect avoid changing my meaning?</h3>
+<p>Automatic correction is off by default. When enabled, its noisy-channel model weighs 2D tap positions and in-memory session touch calibration against up to 16 prior words of sentence context, revises an earlier word across two-turn look-back when helpful, and backs off permanently on any correction you undo with a single backspace.</p>
+<h3>Is Cursive a subscription or a one-time purchase?</h3>
+<p>Cursive is a $2.99 USD one-time purchase on the Apple App Store with no subscription, no ads, no account, and no in-app purchases, and its source code is open under the Apache License 2.0 on GitHub.</p>
 
 <p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">Source code (GitHub)</a> · <a href="/cursive/privacy/">Privacy policy</a> · <a href="/support/">Support</a></p>
 </main>
