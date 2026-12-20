@@ -182,6 +182,17 @@ th, td {
 
 th { font-size: 0.85rem; font-weight: 600; }
 
+th.num, td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+tr.total td {
+  font-weight: 600;
+  border-bottom: 0;
+}
+
 .shots {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));

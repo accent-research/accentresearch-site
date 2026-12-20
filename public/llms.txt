@@ -16,7 +16,8 @@ Cursive Swipe Keyboard (`Cursive`) is a private, unfiltered, offline swipe-to-te
 
 ## Key Pages
 
-- [Cursive Swipe Keyboard](https://accentresearch.dev/cursive/): Product overview, processing architecture diagram, features, screenshots, and FAQ.
+- [Cursive Swipe Keyboard](https://accentresearch.dev/cursive/): Product overview, how-to guide and settings reference, features, screenshots, and FAQ.
+- [Cursive Technical Details](https://accentresearch.dev/cursive/details/): On-device Core ML and noisy-channel processing architecture diagram, memory model, and 59.8 MB app bundle size breakdown.
 - [Cursive on the App Store](https://apps.apple.com/app/cursive-swipe/id6834829912): iOS and iPadOS App Store listing.
 - [Cursive Source Code (GitHub)](https://github.com/accent-research/cursive): Apache-2.0 repository, build scripts, benchmarks, and model training code.
 - [Cursive Privacy Policy](https://accentresearch.dev/cursive/privacy/): Detailed summary of on-device storage, memory-only data, and device backup controls.
