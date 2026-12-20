@@ -26,7 +26,9 @@
 <h1>Cursive technical details</h1>
 <p class="lead">How Cursive turns swipes and taps into text locally on your iPhone or iPad, and what makes up the app bundle.</p>
 
-<h2 id="how-it-works">How Cursive works</h2>
+<details class="section" id="how-it-works" open>
+<summary><h2>How Cursive works</h2></summary>
+<div class="section-body">
 <p>Everything runs locally on your iPhone or iPad in milliseconds, with the keyboard off the main thread so keys stay responsive:</p>
 <ul>
   <li><strong>On-device Core ML models:</strong> a 0.64M-parameter swipe encoder turns your finger path into letter likelihoods, and an 11.6M-parameter sentence context transformer (blended with an n-gram table) scores candidates against up to 16 prior words.</li>
@@ -37,9 +39,13 @@
 <div class="diagram">
   <button type="button" popovertarget="diagram-processing-chain"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img src="/cursive/media/processing-chain.svg" alt="Block diagram showing how Cursive turns a swipe or typed word into text" width="1400" height="802" loading="lazy"></picture></button>
 </div>
+</div>
+</details>
 <div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Close"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
 
-<h2 id="app-size">App size breakdown</h2>
+<details class="section" id="app-size" open>
+<summary><h2>App size breakdown</h2></summary>
+<div class="section-body">
 <p>Cursive bundles every model and dictionary inside the app so nothing is ever downloaded after installation. Before per-device App Store Thinning, the installed <code>arm64</code> bundle is <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> compressed download) — about <strong>84%</strong> offline language and gesture data and <strong>3.1 MB</strong> of compiled Swift code with zero third-party frameworks.</p>
 <table>
   <thead>
@@ -93,6 +99,8 @@
   </tbody>
 </table>
 <p>iOS memory-maps the compiled Core ML weights, binary vocabulary, trie dictionary, and n-gram table directly from disk as clean read-only pages, keeping the keyboard extension's active RAM footprint light despite bundling ~50 MB of offline language data.</p>
+</div>
+</details>
 
 <p><a href="/cursive/">About Cursive</a> · <a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">Source code (GitHub)</a> · <a href="/cursive/privacy/">Privacy policy</a> · <a href="/support/">Support</a></p>
 </main>

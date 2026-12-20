@@ -104,7 +104,9 @@
 <p>Cursive works with Full Access turned off, so iOS itself blocks it from the network, and the app contains no analytics, ads or tracking. Every word in its dictionary keeps its real-world frequency without <a href="https://swipeblocked.com">hidden swipe or phrase blocklists</a> or quietly swapping what you meant. Learning is optional, visible, and can be wiped with one tap.</p>
 <p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912"><strong>Available on the App Store</strong></a> for iPhone and iPad — $2.99 one-time purchase. No subscription, no account, no cloud, no telemetry. <a href="https://github.com/accent-research/cursive">Open source on GitHub</a> (Apache 2.0).</p>
 
-<h2 id="how-to">How-to</h2>
+<details class="section" id="how-to">
+<summary><h2>How-to</h2></summary>
+<div class="section-body">
 <h3>Enable the keyboard</h3>
 <p>Open Cursive, tap <strong>Open Cursive in Settings → Keyboards</strong>, and turn on <strong>Cursive</strong>, then hold the globe key in any text field to switch to it (no Full Access switch is needed or shown).</p>
 <h3>Swipe, capitalize &amp; use shortcuts</h3>
@@ -115,9 +117,13 @@
 <p>Tap the <strong>sliders button</strong> in the keyboard's top bar to toggle <strong>Private mode</strong> (stays on until you turn it off), switch <strong>One-handed</strong> mode on iPhone, or review and forget <strong>Learned words</strong>. Long-press a suggestion in the bar for word options (<strong>Add</strong>, <strong>Suggest less</strong>, or <strong>Forget</strong>), and manage custom vocabulary or large imported word lists under <strong>Learning → Personal dictionary</strong> and <strong>Dictionary packs</strong>.</p>
 <h3>Layouts, themes &amp; motor comfort</h3>
 <p>Switch among <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong>, and <strong>ClearFlow</strong> under <strong>Keys → Layout</strong> (and learn a layout without changing your active setting in <strong>Practice swiping</strong>). Customize Light and Dark palettes and Liquid Glass under <strong>Theme</strong>, or turn on <strong>Sticky Shift</strong>, <strong>Sticky 123</strong>, <strong>Always show uppercase keys</strong>, and a wider <strong>Swipe start distance</strong> under <strong>Keys</strong> and <strong>Swiping</strong>.</p>
-<p>For the processing architecture diagram, Core ML model details, and the app size breakdown, see <a href="/cursive/details/">Technical details</a>.</p>
+<p class="section-note">For the processing architecture diagram, Core ML model details, and the app size breakdown, see <a href="/cursive/details/">Technical details</a>.</p>
+</div>
+</details>
 
-<h2>Features</h2>
+<details class="section" id="features" open>
+<summary><h2>Features</h2></summary>
+<div class="section-body">
 <ul>
   <li><strong>Your words, under your control:</strong> slang and swearing stay at real-world frequencies with no hidden blocklists; slurs lose close-call ties by default to prevent accidental slips, and you can switch to Unfiltered, demote profanity too, or suggest less or turn off any individual word.</li>
   <li><strong>Swipe or tap with live preview:</strong> Core ML swipe decoding (built on FUTO's public swipe dataset), swipe up above the top row to capitalize a word or insert a single capital letter (with an interactive guide in the app), suggestions bar alternatives, and optional next-word predictions.</li>
@@ -128,8 +134,12 @@
   <li><strong>Built for iPhone &amp; iPad:</strong> one-handed mode on iPhone; full-width, compact, and split keyboards on iPad where both thumbs can swipe one word; fully customizable color palettes, Light/Dark themes, and Liquid Glass.</li>
   <li><strong>Accessibility &amp; motor options:</strong> VoiceOver, Voice Control, Dynamic Type &amp; Bold Text, always-uppercase keys, high-contrast adaptation, Reduce Motion, Sticky Shift and Sticky 123, and adjustable swipe-start distance.</li>
 </ul>
+</div>
+</details>
 
-<h2>Screenshots</h2>
+<details class="section" id="screenshots" open>
+<summary><h2>Screenshots</h2></summary>
+<div class="section-body">
 <div class="shots">
   <button type="button" popovertarget="shot-swiping"><picture><source srcset="/cursive/media/swiping-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/swiping-light.webp" alt="Swiping a word in the Try it field, with the swipe trail on the keys and alternatives above them" width="600" height="1304" loading="lazy"></picture></button>
   <button type="button" popovertarget="shot-practice"><picture><source srcset="/cursive/media/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/practice-light.webp" alt="Practicing the five-row KASROZ swipe layout in the timed word game, with the word's keys highlighted" width="600" height="1304" loading="lazy"></picture></button>
@@ -137,13 +147,17 @@
   <button type="button" popovertarget="shot-dictionary"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="Searching the built-in dictionary" width="600" height="1304" loading="lazy"></picture></button>
   <button type="button" popovertarget="shot-privacy"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="The About screen's privacy summary" width="600" height="1304" loading="lazy"></picture></button>
 </div>
+</div>
+</details>
 <div class="viewer" id="shot-swiping" popover><button type="button" popovertarget="shot-swiping" popovertargetaction="hide" aria-label="Close"><picture><source srcset="/cursive/media/swiping-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/swiping-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
 <div class="viewer" id="shot-practice" popover><button type="button" popovertarget="shot-practice" popovertargetaction="hide" aria-label="Close"><picture><source srcset="/cursive/media/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/practice-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
 <div class="viewer" id="shot-themes" popover><button type="button" popovertarget="shot-themes" popovertargetaction="hide" aria-label="Close"><picture><source srcset="/cursive/media/themes-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/themes-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
 <div class="viewer" id="shot-dictionary" popover><button type="button" popovertarget="shot-dictionary" popovertargetaction="hide" aria-label="Close"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
 <div class="viewer" id="shot-privacy" popover><button type="button" popovertarget="shot-privacy" popovertargetaction="hide" aria-label="Close"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
 
-<h2>Frequently asked questions</h2>
+<details class="section" id="faq">
+<summary><h2>Frequently asked questions</h2></summary>
+<div class="section-body">
 <h3>Does Cursive require Full Access on iPhone or iPad?</h3>
 <p>No. Cursive sets <code>RequestsOpenAccess = NO</code>, so iOS itself blocks the keyboard extension from using the network and does not even show an "Allow Full Access" switch in Settings.</p>
 <h3>Does Cursive censor swear words or block phrases when swiping?</h3>
@@ -152,6 +166,8 @@
 <p>Automatic correction is on by default at Balanced and fully user-controllable (Cautious, Balanced, Eager, or turned off). Its noisy-channel model weighs 2D tap positions and in-memory session touch calibration against up to 16 prior words of sentence context, revises an earlier word across two-turn look-back when helpful, and backs off permanently on any correction you undo with a single backspace.</p>
 <h3>Is Cursive a subscription or a one-time purchase?</h3>
 <p>Cursive is a $2.99 USD one-time purchase on the Apple App Store with no subscription, no ads, no account, and no in-app purchases, and its source code is open under the Apache License 2.0 on GitHub.</p>
+</div>
+</details>
 
 <p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">Source code (GitHub)</a> · <a href="/cursive/details/">Technical details</a> · <a href="/cursive/privacy/">Privacy policy</a> · <a href="/support/">Support</a></p>
 </main>
