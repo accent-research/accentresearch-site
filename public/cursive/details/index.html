@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursive Technical Details — Accent Research</title>
+<meta name="description" content="How Cursive Swipe Keyboard works on-device: Core ML swipe and context models, noisy-channel autocorrect, processing diagram, and app file-size breakdown.">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="Cursive Technical Details — Accent Research">
+<meta property="og:description" content="How Cursive turns swipes and taps into text locally on your iPhone or iPad, and what makes up the app bundle.">
+<meta property="og:url" content="https://accentresearch.dev/cursive/details/">
+<link rel="canonical" href="https://accentresearch.dev/cursive/details/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/hydroponics/">Hydroponics</a><a href="/cursive/">Cursive</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav>
+</header>
+<main>
+<h1>Cursive technical details</h1>
+<p class="lead">How Cursive turns swipes and taps into text locally on your iPhone or iPad, and what makes up the app bundle.</p>
+
+<h2 id="how-it-works">How Cursive works</h2>
+<p>Everything runs locally on your iPhone or iPad in milliseconds, with the keyboard off the main thread so keys stay responsive:</p>
+<ul>
+  <li><strong>On-device Core ML models:</strong> a 0.64M-parameter swipe encoder turns your finger path into letter likelihoods, and an 11.6M-parameter sentence context transformer (blended with an n-gram table) scores candidates against up to 16 prior words.</li>
+  <li><strong>User-controllable noisy-channel autocorrect:</strong> on by default at Balanced (adjustable to Cautious, Eager, or off), it weighs 2D tap positions against sentence context, can revise an earlier word once the next clarifies it, and backs off permanently if you undo a fix with one backspace.</li>
+  <li><strong>Dictionaries &amp; in-memory context:</strong> a ~173,000-word unfiltered built-in dictionary, your Personal dictionary, compiled Files dictionary packs, and your Contacts names and iOS Text Replacements kept strictly in memory.</li>
+  <li><strong>Privacy by construction:</strong> Cursive sets <code>RequestsOpenAccess = NO</code>, so iOS blocks the keyboard extension from the network and does not show an "Allow Full Access" toggle in Settings, and CI build checks ban networking APIs.</li>
+</ul>
+<div class="diagram">
+  <button type="button" popovertarget="diagram-processing-chain"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img src="/cursive/media/processing-chain.svg" alt="Block diagram showing how Cursive turns a swipe or typed word into text" width="1400" height="802" loading="lazy"></picture></button>
+</div>
+<div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Close"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<h2 id="app-size">App size breakdown</h2>
+<p>Cursive bundles every model and dictionary inside the app so nothing is ever downloaded after installation. Before per-device App Store Thinning, the installed <code>arm64</code> bundle is <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> compressed download) — about <strong>84%</strong> offline language and gesture data and <strong>3.1 MB</strong> of compiled Swift code with zero third-party frameworks.</p>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Component</th>
+      <th class="num" scope="col">Installed</th>
+      <th class="num" scope="col">Download</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Neural context model</strong><br><span class="muted">11.6M-parameter 256×4 Core ML transformer in fp16 and 32,768-word binary vocabulary</span></td>
+      <td class="num">24.2 MB (40.4%)</td>
+      <td class="num">21.8 MB</td>
+    </tr>
+    <tr>
+      <td><strong>3-gram context table</strong><br><span class="muted">Local backoff n-gram table blended with the neural model</span></td>
+      <td class="num">17.2 MB (28.7%)</td>
+      <td class="num">11.5 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Built-in English dictionary</strong><br><span class="muted">Memory-mapped ~173,000-word trie lexicon with real-world frequencies</span></td>
+      <td class="num">7.4 MB (12.3%)</td>
+      <td class="num">3.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Compiled app icons</strong><br><span class="muted">Pre-rendered light, dark, tinted, and Liquid Glass icon layers, thinned per device by the App Store</span></td>
+      <td class="num">6.4 MB (10.6%)</td>
+      <td class="num">6.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>All compiled Swift code</strong><br><span class="muted">Container app, keyboard extension, and shared engine; zero third-party SDKs</span></td>
+      <td class="num">3.1 MB (5.1%)</td>
+      <td class="num">1.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Swipe gesture encoder</strong><br><span class="muted">0.64M-parameter ConvNeXt CTC Core ML swipe model</span></td>
+      <td class="num">1.4 MB (2.3%)</td>
+      <td class="num">1.2 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Emoji, filters &amp; notices</strong><br><span class="muted">Offline emoji search catalog, optional tie-break word list, licenses, and code signatures</span></td>
+      <td class="num">0.3 MB (0.5%)</td>
+      <td class="num">0.1 MB</td>
+    </tr>
+    <tr class="total">
+      <td>Total (pre-thinning)</td>
+      <td class="num">59.8 MB (100%)</td>
+      <td class="num">45.4 MB</td>
+    </tr>
+  </tbody>
+</table>
+<p>iOS memory-maps the compiled Core ML weights, binary vocabulary, trie dictionary, and n-gram table directly from disk as clean read-only pages, keeping the keyboard extension's active RAM footprint light despite bundling ~50 MB of offline language data.</p>
+
+<p><a href="/cursive/">About Cursive</a> · <a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">Source code (GitHub)</a> · <a href="/cursive/privacy/">Privacy policy</a> · <a href="/support/">Support</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

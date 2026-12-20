@@ -104,17 +104,18 @@
 <p>Cursive works with Full Access turned off, so iOS itself blocks it from the network, and the app contains no analytics, ads or tracking. Every word in its dictionary keeps its real-world frequency without <a href="https://swipeblocked.com">hidden swipe or phrase blocklists</a> or quietly swapping what you meant. Learning is optional, visible, and can be wiped with one tap.</p>
 <p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912"><strong>Available on the App Store</strong></a> for iPhone and iPad — $2.99 one-time purchase. No subscription, no account, no cloud, no telemetry. <a href="https://github.com/accent-research/cursive">Open source on GitHub</a> (Apache 2.0).</p>
 
-<h2>How Cursive works</h2>
-<p>Everything runs locally on your iPhone or iPad in milliseconds, with the keyboard off the main thread so keys stay responsive:</p>
-<ul>
-  <li><strong>On-device Core ML models:</strong> a 0.64M-parameter swipe encoder turns your finger path into letter likelihoods, and an 11.6M-parameter sentence context transformer (blended with an n-gram table) scores candidates against up to 16 prior words.</li>
-  <li><strong>User-controllable noisy-channel autocorrect:</strong> on by default at Balanced (adjustable to Cautious, Eager, or off), it weighs 2D tap positions against sentence context, can revise an earlier word once the next clarifies it, and backs off permanently if you undo a fix with one backspace.</li>
-  <li><strong>Dictionaries &amp; in-memory context:</strong> a ~173,000-word unfiltered built-in dictionary, your Personal dictionary, compiled Files dictionary packs, and your Contacts names and iOS Text Replacements kept strictly in memory.</li>
-</ul>
-<div class="diagram">
-  <button type="button" popovertarget="diagram-processing-chain"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img src="/cursive/media/processing-chain.svg" alt="Block diagram showing how Cursive turns a swipe or typed word into text" width="1400" height="802" loading="lazy"></picture></button>
-</div>
-<div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Close"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<h2 id="how-to">How-to</h2>
+<h3>Enable the keyboard</h3>
+<p>Open Cursive, tap <strong>Open Cursive in Settings → Keyboards</strong>, and turn on <strong>Cursive</strong>, then hold the globe key in any text field to switch to it (no Full Access switch is needed or shown).</p>
+<h3>Swipe, capitalize &amp; use shortcuts</h3>
+<p>Glide across letters to swipe words (on split layouts or with <strong>Keys → Two-thumb swiping</strong>, both thumbs can continue one word; the number pad is swipeable too). To capitalize, slide from a word's first letter up into the suggestions bar and continue swiping — or lift above the top row for a single capital letter (practice in <strong>Swipe up to capitalize</strong>). Hold and release <code>Q</code>–<code>P</code> for <code>1</code>–<code>0</code> or other keys for symbols and accents, drag the space bar to move the cursor, and use the <code>https://</code>, <code>www.</code>, and <code>.com</code>/<code>.org</code>/<code>.net</code> chips in web address bars.</p>
+<h3>Tune corrections, undo &amp; word filtering</h3>
+<p>Tap <strong>Backspace</strong> once right after an automatic correction (or tap your original word in the bar) to restore it and prevent that fix for the rest of the session. Hold <strong>Backspace</strong> to accelerate into whole-word deletion (<strong>Keys → Delete whole words</strong>), with an <strong>Undo</strong> chip in the bar if you go too far. Adjust <strong>Typing → Corrections</strong> (<strong>Cautious</strong>, <strong>Balanced</strong>, <strong>Eager</strong>, or off) and <strong>Learning → Offensive words</strong> (<strong>Slurs less</strong> by default, <strong>Slurs and profanity less</strong>, or <strong>Unfiltered</strong>).</p>
+<h3>Quick controls, private mode &amp; dictionaries</h3>
+<p>Tap the <strong>sliders button</strong> in the keyboard's top bar to toggle <strong>Private mode</strong> (stays on until you turn it off), switch <strong>One-handed</strong> mode on iPhone, or review and forget <strong>Learned words</strong>. Long-press a suggestion in the bar for word options (<strong>Add</strong>, <strong>Suggest less</strong>, or <strong>Forget</strong>), and manage custom vocabulary or large imported word lists under <strong>Learning → Personal dictionary</strong> and <strong>Dictionary packs</strong>.</p>
+<h3>Layouts, themes &amp; motor comfort</h3>
+<p>Switch among <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong>, and <strong>ClearFlow</strong> under <strong>Keys → Layout</strong> (and learn a layout without changing your active setting in <strong>Practice swiping</strong>). Customize Light and Dark palettes and Liquid Glass under <strong>Theme</strong>, or turn on <strong>Sticky Shift</strong>, <strong>Sticky 123</strong>, <strong>Always show uppercase keys</strong>, and a wider <strong>Swipe start distance</strong> under <strong>Keys</strong> and <strong>Swiping</strong>.</p>
+<p>For the processing architecture diagram, Core ML model details, and the app size breakdown, see <a href="/cursive/details/">Technical details</a>.</p>
 
 <h2>Features</h2>
 <ul>
@@ -152,7 +153,7 @@
 <h3>Is Cursive a subscription or a one-time purchase?</h3>
 <p>Cursive is a $2.99 USD one-time purchase on the Apple App Store with no subscription, no ads, no account, and no in-app purchases, and its source code is open under the Apache License 2.0 on GitHub.</p>
 
-<p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">Source code (GitHub)</a> · <a href="/cursive/privacy/">Privacy policy</a> · <a href="/support/">Support</a></p>
+<p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">Source code (GitHub)</a> · <a href="/cursive/details/">Technical details</a> · <a href="/cursive/privacy/">Privacy policy</a> · <a href="/support/">Support</a></p>
 </main>
 <footer>
   <p>© 2026 Accent Research LLC</p>

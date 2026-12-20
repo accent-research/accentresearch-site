@@ -23,6 +23,7 @@ REQUIRED_PAGES = [
     PUBLIC / "privacy" / "index.html",
     PUBLIC / "support" / "index.html",
     PUBLIC / "cursive" / "index.html",
+    PUBLIC / "cursive" / "details" / "index.html",
     PUBLIC / "cursive" / "privacy" / "index.html",
     PUBLIC / "robots.txt",
     PUBLIC / "sitemap.xml",
