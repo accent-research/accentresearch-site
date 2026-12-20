@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Accent Research">
 <meta property="og:title" content="Cursive Swipe Keyboard — Private, Uncensored iOS Keyboard">
-<meta property="og:description" content="On-device Core ML swipe recognition and opt-in noisy-channel autocorrect that types what you mean. Works without Full Access — zero network access, zero telemetry, open source.">
+<meta property="og:description" content="On-device Core ML swipe recognition and user-controllable noisy-channel autocorrect that types what you mean. Works without Full Access — zero network access, zero telemetry, open source.">
 <meta property="og:url" content="https://accentresearch.dev/cursive/">
 <meta property="og:image" content="https://accentresearch.dev/cursive/media/swiping-dark.webp">
 <meta property="og:image:width" content="600">
@@ -68,7 +68,7 @@
           "name": "Does Cursive censor swear words or block phrases when swiping?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Every word in its ~173,000-word built-in dictionary keeps its real-world frequency, including slang and swearing, with no hidden swipe or phrase blocklists. Users can optionally suggest specific words less, turn them off, or enable an offensive-word filter."
+            "text": "No. Every word in its ~173,000-word built-in dictionary stays swipeable at its real-world frequency, including slang and swearing, with no hidden swipe or phrase blocklists. Slurs lose close-call ties by default to prevent accidental neighbor slips, and you can switch to Unfiltered, demote profanity too, or suggest less or turn off any individual word at any time."
           }
         },
         {
@@ -76,7 +76,7 @@
           "name": "How does Cursive's autocorrect avoid changing my meaning?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Automatic correction is off by default. When enabled, its noisy-channel model weighs 2D tap positions and in-memory session touch calibration against up to 16 prior words of sentence context, revises an earlier word across two-turn look-back when helpful, and backs off permanently on any correction undone with a single backspace."
+            "text": "Automatic correction is on by default at Balanced and fully user-controllable (Cautious, Balanced, Eager, or turned off). Its noisy-channel model weighs 2D tap positions and in-memory session touch calibration against up to 16 prior words of sentence context, revises an earlier word across two-turn look-back when helpful, and backs off permanently on any correction undone with a single backspace."
           }
         },
         {
@@ -108,7 +108,7 @@
 <p>Everything runs locally on your iPhone or iPad in milliseconds, with the keyboard off the main thread so keys stay responsive:</p>
 <ul>
   <li><strong>On-device Core ML models:</strong> a 0.64M-parameter swipe encoder turns your finger path into letter likelihoods, and an 11.6M-parameter sentence context transformer (blended with an n-gram table) scores candidates against up to 16 prior words.</li>
-  <li><strong>Noisy-channel opt-in autocorrect:</strong> off by default; when enabled, it weighs 2D tap positions against sentence context (Cautious, Balanced, or Eager), can revise an earlier word once the next clarifies it, and backs off permanently if you undo a fix with one backspace.</li>
+  <li><strong>User-controllable noisy-channel autocorrect:</strong> on by default at Balanced (adjustable to Cautious, Eager, or off), it weighs 2D tap positions against sentence context, can revise an earlier word once the next clarifies it, and backs off permanently if you undo a fix with one backspace.</li>
   <li><strong>Dictionaries &amp; in-memory context:</strong> a ~173,000-word unfiltered built-in dictionary, your Personal dictionary, compiled Files dictionary packs, and your Contacts names and iOS Text Replacements kept strictly in memory.</li>
 </ul>
 <div class="diagram">
@@ -118,7 +118,7 @@
 
 <h2>Features</h2>
 <ul>
-  <li><strong>Your words, unfiltered:</strong> slang and swearing stay at real-world frequencies; suggest any word less, turn it off, or opt into an offensive-word filter.</li>
+  <li><strong>Your words, under your control:</strong> slang and swearing stay at real-world frequencies with no hidden blocklists; slurs lose close-call ties by default to prevent accidental slips, and you can switch to Unfiltered, demote profanity too, or suggest less or turn off any individual word.</li>
   <li><strong>Swipe or tap with live preview:</strong> Core ML swipe decoding (built on FUTO's public swipe dataset), swipe up above the top row to capitalize a word or insert a single capital letter (with an interactive guide in the app), suggestions bar alternatives, and optional next-word predictions.</li>
   <li><strong>Personal dictionary &amp; dictionary packs:</strong> add words with one tap, maintain your personal dictionary, or compile large word lists from Files without a 10,000-word cap.</li>
   <li><strong>Contacts &amp; Text Replacements in RAM:</strong> recognizes contact names and expands your iOS Text Replacement shortcuts without Full Access or disk writes.</li>
@@ -146,9 +146,9 @@
 <h3>Does Cursive require Full Access on iPhone or iPad?</h3>
 <p>No. Cursive sets <code>RequestsOpenAccess = NO</code>, so iOS itself blocks the keyboard extension from using the network and does not even show an "Allow Full Access" switch in Settings.</p>
 <h3>Does Cursive censor swear words or block phrases when swiping?</h3>
-<p>No. Every word in its ~173,000-word built-in dictionary keeps its real-world frequency, including slang and swearing, with no hidden swipe or phrase blocklists. You can optionally suggest specific words less, turn them off, or enable an offensive-word filter.</p>
+<p>No. Every word in its ~173,000-word built-in dictionary stays swipeable at its real-world frequency, including slang and swearing, with no hidden swipe or phrase blocklists. Slurs lose close-call ties by default to prevent accidental neighbor slips, and you can switch to Unfiltered, demote profanity too, or suggest less or turn off any individual word at any time.</p>
 <h3>How does Cursive's autocorrect avoid changing my meaning?</h3>
-<p>Automatic correction is off by default. When enabled, its noisy-channel model weighs 2D tap positions and in-memory session touch calibration against up to 16 prior words of sentence context, revises an earlier word across two-turn look-back when helpful, and backs off permanently on any correction you undo with a single backspace.</p>
+<p>Automatic correction is on by default at Balanced and fully user-controllable (Cautious, Balanced, Eager, or turned off). Its noisy-channel model weighs 2D tap positions and in-memory session touch calibration against up to 16 prior words of sentence context, revises an earlier word across two-turn look-back when helpful, and backs off permanently on any correction you undo with a single backspace.</p>
 <h3>Is Cursive a subscription or a one-time purchase?</h3>
 <p>Cursive is a $2.99 USD one-time purchase on the Apple App Store with no subscription, no ads, no account, and no in-app purchases, and its source code is open under the Apache License 2.0 on GitHub.</p>
 
