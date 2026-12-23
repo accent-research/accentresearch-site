@@ -46,7 +46,7 @@
 <details class="section" id="app-size">
 <summary><h2>App size breakdown</h2></summary>
 <div class="section-body">
-<p>Cursive bundles every model and dictionary inside the app so nothing is ever downloaded after installation. Before per-device App Store Thinning, the installed <code>arm64</code> bundle is <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> compressed download) — about <strong>84%</strong> offline language and gesture data and <strong>3.1 MB</strong> of compiled Swift code with zero third-party frameworks.</p>
+<p>Cursive bundles the core models and English (<code>en-US</code>) dictionary inside the base app so English works offline out of the box; optional additional language packs are hosted by Apple (Managed Background Assets) and downloaded strictly on demand in <strong>Settings → Languages</strong> (excluded from backups). Before per-device App Store Thinning, the installed <code>arm64</code> base bundle is <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> compressed download) — about <strong>84%</strong> offline language and gesture data and <strong>3.1 MB</strong> of compiled Swift code with zero third-party frameworks.</p>
 <table>
   <thead>
     <tr>
