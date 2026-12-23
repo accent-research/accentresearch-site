@@ -26,7 +26,7 @@
 <h1>Cursive technical details</h1>
 <p class="lead">How Cursive turns swipes and taps into text locally on your iPhone or iPad, and what makes up the app bundle.</p>
 
-<details class="section" id="how-it-works" open>
+<details class="section" id="how-it-works">
 <summary><h2>How Cursive works</h2></summary>
 <div class="section-body">
 <p>Everything runs locally on your iPhone or iPad in milliseconds, with the keyboard off the main thread so keys stay responsive:</p>
@@ -43,7 +43,7 @@
 </details>
 <div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Close"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
 
-<details class="section" id="app-size" open>
+<details class="section" id="app-size">
 <summary><h2>App size breakdown</h2></summary>
 <div class="section-body">
 <p>Cursive bundles every model and dictionary inside the app so nothing is ever downloaded after installation. Before per-device App Store Thinning, the installed <code>arm64</code> bundle is <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> compressed download) — about <strong>84%</strong> offline language and gesture data and <strong>3.1 MB</strong> of compiled Swift code with zero third-party frameworks.</p>

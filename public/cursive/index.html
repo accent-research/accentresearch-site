@@ -101,7 +101,7 @@
 <main>
 <h1 class="app"><img src="/cursive/media/icon.svg" alt="" width="76" height="76">Cursive</h1>
 <p class="lead">A private, uncensored swipe keyboard for iPhone and iPad that keeps what you type on your device.</p>
-<p>Cursive works with Full Access turned off, so iOS itself blocks it from the network, and the app contains no analytics, ads or tracking. Every word in its dictionary keeps its real-world frequency without <a href="https://swipeblocked.com">hidden swipe or phrase blocklists</a> or quietly swapping what you meant. Learning is optional, visible, and can be wiped with one tap.</p>
+<p>Cursive works with Full Access turned off, so iOS itself blocks it from the network, and the app contains no analytics, ads or tracking. Every word in its dictionary keeps its real-world frequency without <a href="https://swipeblocked.com">hidden swipe or phrase blocklists</a> or quietly swapping what you meant. Learning is optional, visible, and can be wiped with one tap. See <a href="/cursive/details/">Technical details</a> for how the on-device models work and the app size breakdown.</p>
 <p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912"><strong>Available on the App Store</strong></a> for iPhone and iPad — $2.99 one-time purchase. No subscription, no account, no cloud, no telemetry. <a href="https://github.com/accent-research/cursive">Open source on GitHub</a> (Apache 2.0).</p>
 
 <details class="section" id="how-to">
@@ -113,15 +113,40 @@
 <p>Glide across letters to swipe words (on split layouts or with <strong>Keys → Two-thumb swiping</strong>, both thumbs can continue one word; the number pad is swipeable too). To capitalize, slide from a word's first letter up into the suggestions bar and continue swiping — or lift above the top row for a single capital letter (practice in <strong>Swipe up to capitalize</strong>). Hold and release <code>Q</code>–<code>P</code> for <code>1</code>–<code>0</code> or other keys for symbols and accents, drag the space bar to move the cursor, and use the <code>https://</code>, <code>www.</code>, and <code>.com</code>/<code>.org</code>/<code>.net</code> chips in web address bars.</p>
 <h3>Tune corrections, undo &amp; word filtering</h3>
 <p>Tap <strong>Backspace</strong> once right after an automatic correction (or tap your original word in the bar) to restore it and prevent that fix for the rest of the session. Hold <strong>Backspace</strong> to accelerate into whole-word deletion (<strong>Keys → Delete whole words</strong>), with an <strong>Undo</strong> chip in the bar if you go too far. Adjust <strong>Typing → Corrections</strong> (<strong>Cautious</strong>, <strong>Balanced</strong>, <strong>Eager</strong>, or off) and <strong>Learning → Offensive words</strong> (<strong>Slurs less</strong> by default, <strong>Slurs and profanity less</strong>, or <strong>Unfiltered</strong>).</p>
-<h3>Quick controls, private mode &amp; dictionaries</h3>
-<p>Tap the <strong>sliders button</strong> in the keyboard's top bar to toggle <strong>Private mode</strong> (stays on until you turn it off), switch <strong>One-handed</strong> mode on iPhone, or review and forget <strong>Learned words</strong>. Long-press a suggestion in the bar for word options (<strong>Add</strong>, <strong>Suggest less</strong>, or <strong>Forget</strong>), and manage custom vocabulary or large imported word lists under <strong>Learning → Personal dictionary</strong> and <strong>Dictionary packs</strong>.</p>
+<h3>Private mode</h3>
+<ul>
+  <li><strong>What it is:</strong> pauses word and pair learning, stops using learned words for ranking, disables autocorrect, and hides typed-word echoes, completions, next-word predictions, recalled swipes, and undo chips from the suggestions bar. Your <strong>Personal dictionary</strong> still works. While active, a crossed-out eye icon appears beside the top-bar menu icon.</li>
+  <li><strong>Why it exists:</strong> even though Cursive is completely offline (<code>RequestsOpenAccess = NO</code>), you may not want sensitive words, codes, or private chats added to your local learned-words list or shown in the bar where someone nearby could see them.</li>
+  <li><strong>When it activates:</strong> turns on <strong>automatically</strong> in sensitive fields (passwords, one-time codes, credit card numbers, usernames, email, URL, numeric/phone, and web search fields — iOS itself uses the system keyboard in standard password and phone fields). You can also toggle it <strong>manually</strong> in the keyboard's top-bar menu, where it stays on across fields until you turn it off — helpful in remote-desktop, terminal, or custom fields that apps do not mark as sensitive.</li>
+</ul>
+<h3>The keyboard's top-bar menu (sliders / hamburger button)</h3>
+<p>Located in the top-right corner of the keyboard (top-left if <strong>Keys → Hand</strong> is set to <strong>Left</strong>), shown as three horizontal slider bars.</p>
+<ul>
+  <li><strong>Why it's separate from the Cursive app:</strong> because Cursive runs without Full Access (<code>RequestsOpenAccess = NO</code>), iOS keeps the keyboard extension and the Cursive app in separate sandboxes. The keyboard can read your app settings and Personal dictionary, but cannot write back to them — and the app cannot browse the keyboard's learned-word lists directly (it can only queue a full <strong>Delete learned data</strong> wipe).</li>
+  <li><strong>What it controls:</strong> toggling <strong>Private mode</strong>; toggling <strong>One-handed</strong> mode on iPhone (portrait) or <strong>Split keyboard</strong> on iPad and unfolded wide-screen phones (temporarily overriding the app setting until you change it in the app); hiding the keyboard on iPhone; and managing <strong>Learned words</strong> stored inside the keyboard (search with the keyboard's own keys, sort A–Z or by use, forget <strong>Swipeable</strong> words, promote or forget <strong>Not swipeable yet</strong> words, restore <strong>Suggested less</strong> words, review <strong>My added words</strong> and <strong>Type</strong> them into the app's Personal dictionary, or <strong>Delete all learned data</strong> with two taps).</li>
+  <li><strong>What it does not control or access:</strong> app-wide settings (theme, letter layout, autocorrect strength, offensive-word preference, haptics, keyboard height, one-handed width percentage, and learning toggles) and your <strong>Personal dictionary</strong> or <strong>Dictionary packs</strong> — change those in the <strong>Cursive app</strong>.</li>
+</ul>
+<h3>Manage your personal dictionary</h3>
+<p>Found in the <strong>Cursive app → Learning → Personal dictionary</strong> (holds up to <strong>10,000 words</strong>, always swipeable even in Private mode, never autocorrected, and available to the keyboard immediately).</p>
+<ul>
+  <li><strong>Add words:</strong> tap <strong>Add words</strong> (<code>+</code>) and enter words one per line or separated by spaces or commas (capitalize only words that should always stay capitalized, like names). To bring over words you tapped <strong>Add “word”</strong> on in the keyboard's suggestions bar, open <strong>Personal dictionary → Add words</strong>, then open the keyboard's top-bar menu → <strong>Learned words → My added words → Type</strong> (tap any word first to skip it), and tap <strong>Add</strong>.</li>
+  <li><strong>Edit, search, or delete:</strong> filter with the search field, tap a word to edit or delete it, swipe left on a word to remove it, or tap <strong>Delete all words</strong> (export first if you want a backup).</li>
+  <li><strong>Import &amp; export via Files:</strong> <strong>Import from Files</strong> reads plain word lists, frequency lists, Android (AOSP, HeliBoard), Hunspell <code>.dic</code>, and Gboard files (including inside <code>.zip</code>, <code>.gz</code>, and <code>.tar.gz</code>, up to 200 MB) and previews what will be added; <strong>Export to Files</strong> saves a plain one-word-per-line file for backups or moving devices.</li>
+  <li><strong>Built-in dictionary &amp; Dictionary packs:</strong> from the same screen you can search or disable individual words in the <strong>Built-in dictionary</strong> or browse <strong>Where to find word lists</strong>. For lists larger than 10,000 words, compile them under <strong>Learning → Dictionary packs</strong> with no 10,000-word cap.</li>
+</ul>
+<h3>Narrower-width (one-handed) keyboard &amp; iPad layouts</h3>
+<ul>
+  <li><strong>iPhone (portrait):</strong> turn <strong>One-handed</strong> mode on or off from the keyboard's top-bar menu (the one-handed icon next to Hide keyboard) to narrow the keys toward your chosen hand (<strong>Keys → Hand</strong>, Left or Right).</li>
+  <li><strong>Adjust the width:</strong> in the Cursive app under <strong>Keys → Hand → One-handed width</strong>, set the narrowed keyboard anywhere from <strong>65% to 90%</strong> of screen width (default <strong>80%</strong>, in 5% steps).</li>
+  <li><strong>Switch sides or return to full width:</strong> in the empty margin beside the narrowed keys, tap the arrow to shift the keys to the opposite side, or tap the expand button to return to full width.</li>
+  <li><strong>iPad:</strong> choose <strong>Full width</strong>, <strong>Compact</strong> (a narrower centered block that is shorter to swipe across), or <strong>Split</strong> (half at each edge for two-thumb swiping) under <strong>Keys → iPad keys</strong>, with a quick <strong>Split</strong> shortcut in the keyboard's top-bar menu.</li>
+</ul>
 <h3>Layouts, themes &amp; motor comfort</h3>
 <p>Switch among <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong>, and <strong>ClearFlow</strong> under <strong>Keys → Layout</strong> (and learn a layout without changing your active setting in <strong>Practice swiping</strong>). Customize Light and Dark palettes and Liquid Glass under <strong>Theme</strong>, or turn on <strong>Sticky Shift</strong>, <strong>Sticky 123</strong>, <strong>Always show uppercase keys</strong>, and a wider <strong>Swipe start distance</strong> under <strong>Keys</strong> and <strong>Swiping</strong>.</p>
-<p class="section-note">For the processing architecture diagram, Core ML model details, and the app size breakdown, see <a href="/cursive/details/">Technical details</a>.</p>
 </div>
 </details>
 
-<details class="section" id="features" open>
+<details class="section" id="features">
 <summary><h2>Features</h2></summary>
 <div class="section-body">
 <ul>
@@ -137,7 +162,7 @@
 </div>
 </details>
 
-<details class="section" id="screenshots" open>
+<details class="section" id="screenshots">
 <summary><h2>Screenshots</h2></summary>
 <div class="section-body">
 <div class="shots">
