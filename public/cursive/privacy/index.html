@@ -18,12 +18,12 @@
 </header>
 <main>
 <h1>Cursive privacy policy</h1>
-<p class="muted">Last updated 20 December 2026. Accent Research LLC (“we”) publishes Cursive.</p>
+<p class="muted">Last updated 23 December 2026. Accent Research LLC (“we”) publishes Cursive.</p>
 
 <p class="lead"><strong>Cursive collects no data.</strong> Nothing you type, and nothing about how you use the app, is sent to us or to anyone else.</p>
 
 <h2>No network access</h2>
-<p>The Cursive keyboard never asks for <strong>Full Access</strong>, so iOS prevents it from using the network. The Cursive app contains no networking code: no analytics, no crash reporting, no ads, no tracking, and no third-party SDKs. Dictionaries and models are built into the app; nothing is downloaded after you install it. Cursive’s source code — including the build check that forbids networking APIs — is open under the Apache License 2.0 on <a href="https://github.com/accent-research/cursive">GitHub</a>.</p>
+<p>The Cursive keyboard never asks for <strong>Full Access</strong>, so iOS prevents it from using the network. The Cursive app contains no custom networking code: no analytics, no crash reporting, no ads, no tracking, no third-party SDKs, and no custom servers. English (<code>en-US</code>) and the core models are built into the app; the app’s only network activity is optional, strictly on-demand downloads of Apple-hosted language packs when you explicitly tap <strong>Download</strong> in <strong>Settings → Languages</strong>. Cursive’s source code — including the build check that forbids general networking APIs — is open under the Apache License 2.0 on <a href="https://github.com/accent-research/cursive">GitHub</a>.</p>
 <p>In password fields iOS uses its own keyboard, so Cursive never sees them.</p>
 
 <h2>What stays on your device</h2>
@@ -31,6 +31,7 @@
   <li><strong>Settings and themes</strong> you choose in the app.</li>
   <li><strong>Your personal dictionary</strong>: words you add or import yourself.</li>
   <li><strong>Dictionary packs</strong>: word lists you import from Files and compile in the app for the keyboard to read.</li>
+  <li><strong>Language packs</strong>: static dictionary and context files you choose to download on demand from Apple in <strong>Settings → Languages</strong> (excluded from backups; nothing typed or personal).</li>
   <li><strong>Learned words</strong> (on by default, can be turned off): words you finish typing and how often you use them, never sentences. Optional <strong>word pairs</strong> (off by default) keep which word you used right after which, never more than two words together. Nothing is learned in private mode or in fields an app marks as sensitive, such as passwords, codes, card numbers, email addresses and web addresses.</li>
   <li><strong>Recent emoji</strong> you picked in the keyboard.</li>
 </ul>
@@ -38,7 +39,7 @@
 <p>While active, the keyboard also reads your Contacts names and iOS System Text Replacement shortcuts from iOS (<code>UILexicon</code>) without Full Access. Both stay strictly in memory for the current keyboard session and are never written to disk.</p>
 
 <h2>Backups</h2>
-<p>Settings, themes, your personal dictionary and any dictionary packs you imported are included in your iPhone and iPad backups like any app's settings. Learned words, word pairs and recent emoji are kept out of backups unless you turn on <strong>Include in device backups</strong>. iCloud Backup is end-to-end encrypted only with Advanced Data Protection turned on; otherwise Apple holds the keys. Turn that option on only if your backups are end-to-end encrypted.</p>
+<p>Settings, themes, your personal dictionary and any dictionary packs you imported are included in your iPhone and iPad backups like any app's settings. Optional downloaded language packs are excluded from backups because they can be re-downloaded from Apple anytime. Learned words, word pairs and recent emoji are kept out of backups unless you turn on <strong>Include in device backups</strong>. iCloud Backup is end-to-end encrypted only with Advanced Data Protection turned on; otherwise Apple holds the keys. Turn that option on only if your backups are end-to-end encrypted.</p>
 
 <h2>Your control</h2>
 <p>You can see, switch off and delete what Cursive has learned, in the app or in the keyboard's settings. Deleting the app removes everything it stored on the device.</p>
