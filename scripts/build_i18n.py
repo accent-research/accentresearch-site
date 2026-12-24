@@ -102,7 +102,13 @@ def render_lang_picker(current_lang: str, rel_dir: str, link_to_home: bool = Fal
     joined = "".join(items)
     return (
         f'<details class="lang-picker">'
-        f'<summary>{esc(current_label)}</summary>'
+        f'<summary>'
+        f'<svg class="lang-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">'
+        f'<circle cx="12" cy="12" r="9"></circle>'
+        f'<path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path>'
+        f'</svg>'
+        f'{esc(current_label)}'
+        f'</summary>'
         f'<div class="lang-menu">{joined}</div>'
         f'</details>'
     )
