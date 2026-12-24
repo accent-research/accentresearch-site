@@ -61,6 +61,7 @@ header, main, footer {
 }
 
 header {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem 1.25rem;
@@ -120,6 +121,15 @@ nav a {
   display: none;
 }
 
+.lang-icon {
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .lang-picker > summary::after {
   content: "";
   width: 0.35rem;
@@ -168,6 +178,18 @@ nav a {
   background: var(--surface);
   color: var(--accent);
   font-weight: 600;
+}
+
+@media (max-width: 40rem) {
+  .lang-picker {
+    position: static;
+  }
+
+  .lang-menu {
+    inset-block-start: calc(100% + 0.25rem);
+    inset-inline: 1.25rem;
+    grid-template-columns: repeat(auto-fill, minmax(7.25rem, 1fr));
+  }
 }
 
 main { padding-top: 1.75rem; padding-bottom: 3rem; }
