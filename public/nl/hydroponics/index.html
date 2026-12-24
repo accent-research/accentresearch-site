@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hydroponische regeling — Accent Research</title>
+<meta name="description" content="Een geautomatiseerd hydroponisch regelsysteem dat draait op het eigen netwerk van de kwekerij.">
+<link rel="canonical" href="https://accentresearch.dev/nl/hydroponics/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/nl/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/nl/hydroponics/">Hydroponie</a><a href="/nl/cursive/">Cursive</a><a href="/nl/support/">Ondersteuning</a><a href="/nl/privacy/">Privacy</a></nav>
+  <details class="lang-picker"><summary>Nederlands</summary><div class="lang-menu"><a href="/hydroponics/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/hydroponics/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/hydroponics/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/hydroponics/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/hydroponics/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/hydroponics/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/hydroponics/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/hydroponics/" hreflang="nl" lang="nl" dir="ltr" aria-current="page">Nederlands</a><a href="/pl/hydroponics/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/hydroponics/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/hydroponics/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/hydroponics/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/hydroponics/" hreflang="uk" lang="uk" dir="ltr">Українська</a></div></details>
+</header>
+<main>
+<h1>Hydroponische regeling</h1>
+<p class="lead">Een geautomatiseerd regelsysteem voor hydroponische teelt dat draait op het eigen netwerk van de kwekerij, zonder clouddienst.</p>
+<p>Het bemonstert het water van elke kweekzone, berekent wat nodig is en doseert voedingsstoffen en pH-correctie om het weer op de streefwaarde te brengen. Het houdt reservoirs op hun ingestelde niveau en stuurt ventilatoren, kleppen en verlichting in elke kweekruimte aan. De teler bekijkt en past alles aan vanuit een webbrowser op elke computer, tablet of telefoon op het netwerk van de kwekerij.</p>
+<p class="status">In ontwikkeling, met een praktijkproef gepland op een commerciële kwekerij.</p>
+
+<h2>Wat het doet</h2>
+<ul>
+  <li><strong>Voedingsstoffen:</strong> neemt uit elke zone een monster naar een centraal meetvat, meet pH, geleidbaarheid, temperatuur en opgeloste zuurstof en doseert elk concentraat om de beurt. Deel A en Deel B blijven gescheiden totdat ze de zone bereiken, zodat calcium niet neerslaat.</li>
+  <li><strong>Water:</strong> houdt de centrale tank en elk zonereservoir op het ingestelde peil, met een dode band zodat kleppen niet gaan klapperen. Elke klep is normaal gesloten, zodat het systeem bij een stroom- of netwerkstoring dicht blijft in plaats van te overstromen of leeg te lopen.</li>
+  <li><strong>Klimaat:</strong> temperatuur, luchtvochtigheid, CO₂ en licht in elke kweekruimte, met ventilatoren, kleppen en groeilampen volgens de tijdschema’s van de regelaar.</li>
+  <li><strong>Teeltmethoden:</strong> NFT, diepwatercultuur (stilstaand en stromend), eb en vloed en Dutch buckets, per zone gekozen, plus een zaailingenzone met rustigere stroming en lagere voedingsstreefwaarden.</li>
+  <li><strong>Hygiëne:</strong> spoelt de doseerleiding tussen zones door met water en lucht en steriliseert een zone tussen teelten in afzonderlijke chemische stappen met een waterspoeling tussen elke stap.</li>
+</ul>
+
+<h2>Hoe het gebouwd is</h2>
+<ul>
+  <li>Een Raspberry Pi 4 met Home Assistant, het veelgebruikte open-source automatiseringsplatform, als centrale regelaar.</li>
+  <li>Sensoren, kleppen, pompen en lampen op een draadloos Zigbee-meshnetwerk, zodat in het bedrijf geen nieuwe signaalbekabeling nodig is.</li>
+  <li>Eigen sensoren waar standaardonderdelen tekortschieten, zoals een contactloze capacitieve sensor die water van lucht onderscheidt in 3/8″-slangen om elke dosering en spoeling te bevestigen.</li>
+</ul>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Технічні деталі Cursive — Accent Research</title>
+<meta name="description" content="Як Cursive Swipe Keyboard працює на пристрої: моделі Core ML для свайпу й контексту, автокорекція зашумленого каналу, схема обробки та розбивка розміру файлів програми.">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="Технічні деталі Cursive — Accent Research">
+<meta property="og:description" content="Як Cursive локально перетворює свайпи й дотики на текст на вашому iPhone чи iPad і з чого складається пакет програми.">
+<meta property="og:url" content="https://accentresearch.dev/uk/cursive/details/">
+<link rel="canonical" href="https://accentresearch.dev/uk/cursive/details/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/uk/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/uk/hydroponics/">Гідропоніка</a><a href="/uk/cursive/">Cursive</a><a href="/uk/support/">Підтримка</a><a href="/uk/privacy/">Приватність</a></nav>
+  <details class="lang-picker"><summary>Українська</summary><div class="lang-menu"><a href="/cursive/details/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/details/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/cursive/details/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/details/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/details/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/cursive/details/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/cursive/details/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/details/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/details/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/details/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/details/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/cursive/details/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/details/" hreflang="uk" lang="uk" dir="ltr" aria-current="page">Українська</a></div></details>
+</header>
+<main>
+<h1>Технічні деталі Cursive</h1>
+<p class="lead">Як Cursive локально перетворює свайпи й дотики на текст на вашому iPhone чи iPad і з чого складається пакет програми.</p>
+
+<details class="section" id="how-it-works">
+<summary><h2>Як працює Cursive</h2></summary>
+<div class="section-body">
+<p>Усе виконується локально на вашому iPhone або iPad за мілісекунди, причому клавіатура працює поза головним потоком, щоб клавіші залишалися чуйними:</p>
+<ul>
+  <li><strong>Моделі Core ML на пристрої:</strong> кодер свайпів на 0.64M параметрів перетворює траєкторію пальця на ймовірності літер, а трансформер контексту речення на 11.6M параметрів (поєднаний із таблицею n-грам) оцінює кандидатів з урахуванням до 16 попередніх слів.</li>
+  <li><strong>Керована користувачем автокорекція зашумленого каналу:</strong> за замовчуванням увімкнена на рівні «Збалансовано» (налаштовується на «Обережно», «Активно» або вимикається), зважує 2D-позиції дотиків проти контексту речення, може переглянути попереднє слово, коли наступне його уточнює, і назавжди відступає, якщо скасувати виправлення одним натисканням Backspace.</li>
+  <li><strong>Словники й контекст у пам’яті:</strong> нефільтрований вбудований словник на ~173,000 слів, ваш Власний словник, скомпільовані пакети словників із Файлів, а також імена з Контактів і скорочення системної Заміни тексту iOS, які зберігаються виключно в оперативній пам’яті.</li>
+  <li><strong>Приватність за конструкцією:</strong> Cursive встановлює <code>RequestsOpenAccess = NO</code>, тому iOS блокує розширенню клавіатури доступ до мережі й не показує перемикач «Дозволити повний доступ» у Параметрах, а перевірки збирання в CI забороняють мережеві API.</li>
+</ul>
+<div class="diagram">
+  <button type="button" popovertarget="diagram-processing-chain"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img src="/cursive/media/processing-chain.svg" alt="Блок-схема, що показує, як Cursive перетворює свайп або набране слово на текст" width="1400" height="802" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Закрити"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="app-size">
+<summary><h2>Розбивка розміру програми</h2></summary>
+<div class="section-body">
+<p>Cursive включає базові моделі та англійський словник (<code>en-US</code>) всередину базової програми, щоб англійська працювала офлайн одразу після встановлення; додаткові мовні пакети розміщуються Apple (Managed Background Assets) і завантажуються виключно за запитом у розділі <strong>Параметри → Мови</strong> (виключені з резервних копій). До попристроєвого App Store Thinning установлений базовий пакет <code>arm64</code> займає <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> стисненого завантаження) — приблизно <strong>84%</strong> припадає на офлайнові мовні й жестові дані та <strong>3.1 MB</strong> на скомпільований код Swift без жодних сторонніх фреймворків.</p>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Компонент</th>
+      <th class="num" scope="col">Установлено</th>
+      <th class="num" scope="col">Завантаження</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Нейронна модель контексту</strong><br><span class="muted">Трансформер Core ML 256×4 на 11.6M параметрів у fp16 та бінарний словник на 32,768 слів</span></td>
+      <td class="num">24.2 MB (40.4%)</td>
+      <td class="num">21.8 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Таблиця контексту 3-грам</strong><br><span class="muted">Локальна таблиця n-грам із відкатом, поєднана з нейронною моделлю</span></td>
+      <td class="num">17.2 MB (28.7%)</td>
+      <td class="num">11.5 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Вбудований англійський словник</strong><br><span class="muted">Відображений у пам’яті префіксний словник trie на ~173,000 слів із реальними частотами</span></td>
+      <td class="num">7.4 MB (12.3%)</td>
+      <td class="num">3.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Скомпільовані іконки програми</strong><br><span class="muted">Попередньо відрендерені шари світлих, темних, тонованих іконок та Liquid Glass, оптимізовані під пристрій в App Store</span></td>
+      <td class="num">6.4 MB (10.6%)</td>
+      <td class="num">6.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Увесь скомпільований код Swift</strong><br><span class="muted">Контейнерна програма, розширення клавіатури та спільний рушій; нуль сторонніх SDK</span></td>
+      <td class="num">3.1 MB (5.1%)</td>
+      <td class="num">1.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Кодер жестів свайпу</strong><br><span class="muted">Модель свайпів ConvNeXt CTC Core ML на 0.64M параметрів</span></td>
+      <td class="num">1.4 MB (2.3%)</td>
+      <td class="num">1.2 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Емодзі, фільтри й примітки</strong><br><span class="muted">Офлайновий каталог пошуку емодзі, додатковий список слів для розв’язання збігів, ліцензії та підписи коду</span></td>
+      <td class="num">0.3 MB (0.5%)</td>
+      <td class="num">0.1 MB</td>
+    </tr>
+    <tr class="total">
+      <td>Разом (до оптимізації)</td>
+      <td class="num">59.8 MB (100%)</td>
+      <td class="num">45.4 MB</td>
+    </tr>
+  </tbody>
+</table>
+<p>iOS відображає в пам’яті скомпільовані ваги Core ML, бінарний словник, префіксний словник trie та таблицю n-грам безпосередньо з диска як чисті сторінки лише для читання, зберігаючи низьке активне споживання оперативної пам’яті розширенням клавіатури попри ~50 MB вбудованих офлайнових мовних даних.</p>
+</div>
+</details>
+
+<p><a href="/uk/cursive/">Про Cursive</a> · <a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">Вихідний код (GitHub)</a> · <a href="/uk/cursive/privacy/">Політика приватності</a> · <a href="/uk/support/">Підтримка</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

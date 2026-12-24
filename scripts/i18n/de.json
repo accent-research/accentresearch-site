@@ -1,0 +1,240 @@
+{
+  "nav": {
+    "hydroponics": "Hydroponik",
+    "cursive": "Cursive",
+    "support": "Support",
+    "privacy": "Datenschutz"
+  },
+  "footer": "© 2026 Accent Research LLC",
+  "common": {
+    "close": "Schließen",
+    "app_store": "App Store",
+    "github": "GitHub",
+    "source_github": "Quellcode (GitHub)",
+    "about_cursive": "Über Cursive",
+    "technical_details": "Technische Details",
+    "privacy_policy": "Datenschutzerklärung",
+    "cursive_privacy_policy": "Datenschutzerklärung von Cursive",
+    "how_to": "Anleitung",
+    "support": "Support"
+  },
+  "home": {
+    "title": "Accent Research — Datenschutzorientierte Software & lokale Systeme",
+    "description": "Accent Research LLC entwickelt datenschutzorientierte Software und Systeme, die deine Daten auf deinen eigenen Geräten behalten.",
+    "lead": "Accent Research LLC entwickelt Software und Systeme, die deine Daten auf deinen eigenen Geräten behalten.",
+    "hydro_h2": "Hydroponik-Steuerung",
+    "hydro_p": "Ein automatisiertes System für Hydroponik-Farmen, das die Nährlösung misst, dosiert und das Klima steuert – direkt im eigenen Netzwerk der Farm, ganz ohne Cloud-Dienst. In Entwicklung.",
+    "hydro_link": "Über das Hydroponik-Steuerungssystem",
+    "cursive_h2": "Cursive",
+    "cursive_p": "<strong>Cursive Swipe Keyboard</strong> ist eine ungefilterte Open-Source-Wisch- und Tipptastatur für iPhone und iPad, die niemals etwas irgendwohin sendet ($2.99 Einmalkauf). Sie funktioniert mit deaktiviertem Vollzugriff, sodass iOS selbst jede Netzwerkverbindung blockiert.",
+    "contact_h2": "Kontakt",
+    "contact_p": "Hilfe zu Cursive findest du unter <a href=\"/support/\">Support</a>. Fragen zum Datenschutz beantwortet die Seite <a href=\"/privacy/\">Datenschutz</a>."
+  },
+  "cursive": {
+    "title": "Cursive Swipe Keyboard — Private, unzensierte iOS-Tastatur",
+    "description": "Cursive ist eine private, unzensierte Offline-Wisch- und Tipptastatur für iPhone und iPad. Funktioniert ohne Vollzugriff, null Telemetrie, Open Source.",
+    "og_description": "Lokale Core ML-Wischerkennung und benutzergesteuerte Noisy-Channel-Autokorrektur, die genau das schreibt, was du meinst. Funktioniert ohne Vollzugriff — null Netzwerkzugriff, null Telemetrie, Open Source.",
+    "og_image_alt": "Wischen eines Wortes im Cursive Swipe Keyboard auf dem iPhone im Dunkelmodus",
+    "ld_os": "iOS 26.0 oder neuer, iPadOS 26.0 oder neuer",
+    "lead": "Eine private, unzensierte Wischtastatur für iPhone und iPad, die alles, was du eingibst, auf deinem Gerät behält.",
+    "intro_p1": "Cursive arbeitet mit deaktiviertem Vollzugriff, sodass iOS selbst die Tastatur vom Netzwerk trennt. Die App enthält keinerlei Analysen, Werbung, Tracking oder eigene Server (optionale zusätzliche Sprachpakete werden von Apple gehostet und ausschließlich auf Abruf unter <strong>Einstellungen → Sprachen</strong> geladen). Jedes Wort im Wörterbuch behält seine reale Häufigkeit ohne <a href=\"https://swipeblocked.com\">versteckte Wisch- oder Phrasen-Sperrlisten</a> oder stilles Ersetzen dessen, was du gemeint hast. Das Lernen ist optional, einsehbar und lässt sich mit einem Tipp löschen. Unter <a href=\"/cursive/details/\">Technische Details</a> erfährst du, wie die lokalen Modelle arbeiten und wie sich die App-Größe zusammensetzt.",
+    "intro_p2": "<a href=\"https://apps.apple.com/app/cursive-swipe/id6834829912\"><strong>Verfügbar im App Store</strong></a> für iPhone und iPad — $2.99 Einmalkauf. Kein Abo, kein Konto, keine Cloud, keine Telemetrie. <a href=\"https://github.com/accent-research/cursive\">Open Source auf GitHub</a> (Apache 2.0).",
+    "howto_summary": "Anleitung",
+    "howto_enable_h3": "Tastatur aktivieren",
+    "howto_enable_p": "Öffne Cursive, tippe auf <strong>Cursive in Einstellungen öffnen → Tastaturen</strong> und aktiviere <strong>Cursive</strong>. Halte dann in einem beliebigen Textfeld die Globus-Taste gedrückt, um zu Cursive zu wechseln (ein Schalter für Vollzugriff wird weder benötigt noch angezeigt).",
+    "howto_swipe_h3": "Wischen, Großschreibung & Kürzel",
+    "howto_swipe_p": "Fahre zum Wischen von Wörtern über die Buchstaben (bei geteilten Belegungen oder mit <strong>Tasten → Zweidaumen-Wischen</strong> können beide Daumen ein Wort gemeinsam fortsetzen; auch das Ziffernfeld ist wischbar). Für Großschreibung streiche vom ersten Buchstaben eines Wortes nach oben in die Vorschlagsleiste und wische weiter – oder hebe über der obersten Reihe ab für einen einzelnen Großbuchstaben (üben unter <strong>Hochwischen für Großschreibung</strong>). Halte <code>Q</code>–<code>P</code> für <code>1</code>–<code>0</code> oder andere Tasten für Symbole und Akzente gedrückt, ziehe über die Leertaste zum Bewegen des Cursors und nutze in Web-Adressleisten die Chips <code>https://</code>, <code>www.</code> sowie <code>.com</code>/<code>.org</code>/<code>.net</code>.",
+    "howto_tune_h3": "Korrekturen, Rückgängig & Wortfilter anpassen",
+    "howto_tune_p": "Tippe direkt nach einer automatischen Korrektur einmal auf die <strong>Rücktaste</strong> (oder tippe in der Leiste auf dein ursprüngliches Wort), um es wiederherzustellen und diese Korrektur für den Rest der Sitzung zu verhindern. Halte die <strong>Rücktaste</strong> gedrückt, um Löschungen ab dem ersten Berühren zu verfolgen und in das Löschen ganzer Wörter überzugehen (<strong>Tasten → Ganze Wörter löschen</strong>), mit einem Chip für <strong>Rückgängig</strong> in der Leiste beim Loslassen; durch Herunterziehen von der <strong>Rücktaste</strong> auf zwei Buchstaben wird die Geste nahtlos als Wischbewegung interpretiert. Eindeutige Eigennamen und 2–3-Wort-Phrasen werden sauber automatisch großgeschrieben, und Tippvorschläge bieten Wortfamilien-Präfixergänzungen selbst bei kleineren Tippfehlern. Passe <strong>Tippen → Korrekturen</strong> (<strong>Vorsichtig</strong>, <strong>Ausgewogen</strong>, <strong>Aktiv</strong> oder aus) und <strong>Lernen → Anstößige Wörter</strong> (standardmäßig <strong>Beleidigungen seltener</strong>, <strong>Beleidigungen &amp; Schimpfwörter seltener</strong> oder <strong>Ungefiltert</strong>) an.",
+    "howto_langs_h3": "Sprachen & Belegungen",
+    "howto_langs_p": "Englisch (US) ist offline integriert. Unter <strong>Einstellungen → Sprachen</strong> kannst du optionale, von Apple gehostete Sprachpakete ausschließlich auf Abruf herunterladen: <strong>Englisch (Großbritannien, Kanada, Australien)</strong>, <strong>Spanisch</strong>, <strong>Französisch (Frankreich, Kanada)</strong>, <strong>Deutsch</strong>, <strong>Portugiesisch</strong>, <strong>Italienisch</strong>, <strong>Niederländisch</strong>, <strong>Türkisch</strong>, <strong>Polnisch</strong>, <strong>Schwedisch</strong>, <strong>Norwegisch</strong>, <strong>Dänisch</strong>, <strong>Finnisch</strong>, <strong>Tschechisch</strong>, <strong>Slowakisch</strong>, <strong>Ungarisch</strong>, <strong>Rumänisch</strong>, <strong>Katalanisch</strong>, <strong>Indonesisch</strong>, <strong>Vietnamesisch</strong> und <strong>Malaiisch</strong> (24 optionale Pakete; von Backups ausgeschlossen; werden nie automatisch geladen). Jede Sprache zeigt nur ihre authentischen regionalen und ergonomischen Belegungen – insgesamt 21, darunter <strong>QWERTY (Ñ)</strong>, <strong>Türkçe Q</strong>, <strong>Türkçe F</strong>, <strong>QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)</strong>, <strong>QWERTZ</strong>, <strong>QWERTZ (ÄÖÜ)</strong>, <strong>AZERTY</strong> (mit <code>'</code>), <strong>BÉPO</strong>, <strong>Neo 2</strong>, <strong>Dvorak (DE)</strong>, <strong>Dvorak (Ñ)</strong> und <strong>Nativo</strong> – mit Apple-konformer Zeichensetzung (<code>¿</code>/<code>¡</code> unter <code>123</code> sowie per langem Druck auf <code>V</code>/<code>B</code> auf spanischen/katalanischen Buchstabenbelegungen, lokalisierten <code>.com</code>-TLDs, türkischer Groß-/Kleinschreibung für <code>i</code>/<code>İ</code> und <code>ı</code>/<code>I</code>). App- und Tastaturmenüs sind in 7 Sprachen lokalisiert und folgen automatisch der aktiven Sprache (mit Rückfall auf die Gerätesprache, falls unübersetzt).",
+    "howto_private_h3": "Privatmodus",
+    "howto_private_items": [
+      "<strong>Was er tut:</strong> pausiert das Lernen von Wörtern und Wortpaaren, nutzt keine gelernten Wörter für die Sortierung, deaktiviert die Autokorrektur und blendet Echo-Wörter, Vervollständigungen, Nächstes-Wort-Vorhersagen, abgerufene Wischgesten sowie Rückgängig-Chips in der Vorschlagsleiste aus. Dein <strong>Persönliches Wörterbuch</strong> funktioniert weiterhin. Solange er aktiv ist, erscheint neben dem Menüsymbol in der oberen Leiste ein durchgestrichenes Augensymbol.",
+      "<strong>Warum es ihn gibt:</strong> auch wenn Cursive vollständig offline arbeitet (<code>RequestsOpenAccess = NO</code>), möchtest du sensible Wörter, Codes oder private Chats vielleicht nicht in deiner lokalen Liste gelernter Wörter speichern oder in der Leiste anzeigen lassen, wo jemand neben dir mitlesen könnte.",
+      "<strong>Wann er aktiv wird:</strong> schaltet sich <strong>automatisch</strong> in sensiblen Feldern ein (Passwörter, Einmalcodes, Kreditkartennummern, Benutzernamen, E-Mail-, URL-, Zahlen-/Telefon- und Websuchfelder – in Standard-Passwort- und Telefonfeldern verwendet iOS ohnehin die Systemtastatur). Du kannst ihn auch <strong>manuell</strong> im oberen Menü der Tastatur umschalten; dann bleibt er über Felder hinweg aktiv, bis du ihn wieder ausschaltest – praktisch in Remote-Desktop-, Terminal- oder benutzerdefinierten Feldern, die Apps nicht als sensibel markieren."
+    ],
+    "howto_menu_h3": "Das obere Tastaturmenü (Regler- / Hamburger-Symbol)",
+    "howto_menu_p": "Befindet sich oben rechts auf der Tastatur (oben links, wenn <strong>Tasten → Hand</strong> auf <strong>Links</strong> gestellt ist), dargestellt als drei waagerechte Reglerbalken.",
+    "howto_menu_items": [
+      "<strong>Warum es von der Cursive-App getrennt ist:</strong> da Cursive ohne Vollzugriff läuft (<code>RequestsOpenAccess = NO</code>), hält iOS die Tastaturerweiterung und die Cursive-App in getrennten Sandboxes. Die Tastatur kann deine App-Einstellungen und dein Persönliches Wörterbuch lesen, aber nicht zurückschreiben – und die App kann die gelernten Wortlisten der Tastatur nicht direkt durchsuchen (sie kann nur ein vollständiges Löschen über <strong>Gelernte Daten löschen</strong> vormerken).",
+      "<strong>Was es steuert:</strong> Wechsel der aktiven Sprache über das Auswahlmenü <strong>Sprache</strong> (jede installierte Sprache erscheint automatisch, sobald mehr als eine installiert ist); Umschalten von <strong>Privatmodus</strong>; Umschalten des Modus <strong>Einhändig</strong> auf dem iPhone (Hochformat) oder <strong>Geteilte Tastatur</strong> auf dem iPad und aufgeklappten Breitbild-Telefonen (überschreibt vorübergehend die App-Einstellung, bis du sie in der App änderst); Ausblenden der Tastatur auf dem iPhone; sowie Verwalten von <strong>Gelernte Wörter</strong> innerhalb der Tastatur (Suchen mit den eigenen Tasten, Sortieren von A–Z oder nach Nutzung, <strong>Wischbar</strong>-Wörter vergessen, Wörter unter <strong>Noch nicht wischbar</strong> hochstufen oder vergessen, Wörter unter <strong>Seltener vorgeschlagen</strong> wiederherstellen, <strong>Meine hinzugefügten Wörter</strong> prüfen und sie mit <strong>Tippen</strong> in das Persönliche Wörterbuch der App übernehmen oder <strong>Alle gelernten Daten löschen</strong> mit zwei Tipps).",
+      "<strong>Was es nicht steuert oder einsieht:</strong> App-weite Einstellungen (Thema, Buchstabenbelegung, Stärke der Autokorrektur, Einstellung für anstößige Wörter, Haptik, Tastaturhöhe, einhändige Breite in Prozent und Lern-Schalter) sowie dein <strong>Persönliches Wörterbuch</strong> oder <strong>Wörterbuchpakete</strong> – ändere diese direkt in der <strong>Cursive-App</strong>."
+    ],
+    "howto_dict_h3": "Persönliches Wörterbuch verwalten",
+    "howto_dict_p": "Zu finden in der <strong>Cursive-App → Lernen → Persönliches Wörterbuch</strong> (fasst bis zu <strong>10,000 Wörter</strong>, ist selbst im Privatmodus immer wischbar, wird nie automatisch korrigiert und steht der Tastatur sofort zur Verfügung).",
+    "howto_dict_items": [
+      "<strong>Wörter hinzufügen:</strong> tippe auf <strong>Wörter hinzufügen</strong> (<code>+</code>) und gib Wörter zeilenweise oder getrennt durch Leerzeichen bzw. Kommas ein (schreibe nur Wörter groß, die immer groß bleiben sollen, wie Namen). Um Wörter zu übernehmen, bei denen du in der Vorschlagsleiste auf <strong>„Wort“ hinzufügen</strong> getippt hast, öffne <strong>Persönliches Wörterbuch → Wörter hinzufügen</strong>, öffne dann das obere Tastaturmenü → <strong>Gelernte Wörter → Meine hinzugefügten Wörter → Tippen</strong> (tippe zuerst auf ein Wort, um es zu überspringen) und tippe auf <strong>Hinzufügen</strong>.",
+      "<strong>Bearbeiten, suchen oder löschen:</strong> filtere mit dem Suchfeld, tippe auf ein Wort zum Bearbeiten oder Löschen, wische auf einem Wort nach links zum Entfernen oder tippe auf <strong>Alle Wörter löschen</strong> (exportiere vorher, wenn du eine Sicherung möchtest).",
+      "<strong>Import &amp; Export über Dateien:</strong> <strong>Aus Dateien importieren</strong> liest einfache Wortlisten, Häufigkeitslisten, Android- (AOSP, HeliBoard), Hunspell-<code>.dic</code>- und Gboard-Dateien (auch in <code>.zip</code>, <code>.gz</code> und <code>.tar.gz</code>, bis zu 200 MB) und zeigt eine Vorschau der neuen Einträge; <strong>In Dateien exportieren</strong> speichert eine einfache Datei mit einem Wort pro Zeile für Backups oder einen Gerätewechsel.",
+      "<strong>Integriertes Wörterbuch &amp; Wörterbuchpakete:</strong> auf demselben Bildschirm kannst du einzelne Wörter im <strong>Integrierten Wörterbuch</strong> suchen oder deaktivieren oder <strong>Wo Wortlisten zu finden sind</strong> durchsuchen. Für Listen mit mehr als 10,000 Wörtern kompiliere sie unter <strong>Lernen → Wörterbuchpakete</strong> ohne die 10,000-Wort-Grenze."
+    ],
+    "howto_width_h3": "Schmalere (einhändige) Tastatur & iPad-Belegungen",
+    "howto_width_items": [
+      "<strong>iPhone (Hochformat):</strong> schalte den Modus <strong>Einhändig</strong> im oberen Menü der Tastatur ein oder aus (das Einhand-Symbol neben Tastatur ausblenden), um die Tasten zu deiner gewählten Hand hin zu verschmälern (<strong>Tasten → Hand</strong>, Links oder Rechts).",
+      "<strong>Breite anpassen:</strong> stelle in der Cursive-App unter <strong>Tasten → Hand → Einhändige Breite</strong> die verschmälerte Tastatur beliebig zwischen <strong>65% und 90%</strong> der Bildschirmbreite ein (Standard <strong>80%</strong>, in 5%-Schritten).",
+      "<strong>Seite wechseln oder zur vollen Breite zurückkehren:</strong> tippe im freien Rand neben den verschmälerten Tasten auf den Pfeil, um die Tasten auf die andere Seite zu verschieben, oder auf das Vergrößern-Symbol, um zur vollen Breite zurückzukehren.",
+      "<strong>iPad:</strong> wähle unter <strong>Tasten → iPad-Tasten</strong> zwischen <strong>Volle Breite</strong>, <strong>Kompakt</strong> (ein schmalerer, zentrierter Block mit kürzeren Wischwegen) oder <strong>Geteilt</strong> (je eine Hälfte am Rand für Zweidaumen-Wischen), mit einer schnellen Umschaltmöglichkeit für <strong>Geteilt</strong> im oberen Tastaturmenü."
+    ],
+    "howto_layouts_h3": "Belegungen, Themen & motorischer Komfort",
+    "howto_layouts_p": "Wechsle unter <strong>Tasten → Belegung</strong> zwischen <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong> und <strong>ClearFlow</strong> (und lerne eine Belegung unter <strong>Wischen üben</strong>, ohne deine aktive Einstellung zu ändern). Passe helle und dunkle Farbpaletten sowie Liquid Glass unter <strong>Thema</strong> an oder aktiviere <strong>Einrast-Umschalt</strong>, <strong>Einrast-123</strong>, <strong>Tasten immer in Großbuchstaben</strong> sowie einen größeren <strong>Wisch-Startabstand</strong> unter <strong>Tasten</strong> und <strong>Wischen</strong>.",
+    "features_summary": "Funktionen",
+    "features_items": [
+      "<strong>Deine Wörter unter deiner Kontrolle:</strong> Slang und Schimpfwörter behalten ihre reale Häufigkeit ohne versteckte Sperrlisten; Beleidigungen verlieren bei Gleichstand standardmäßig, um versehentliche Ausrutscher zu vermeiden, und du kannst jederzeit auf Ungefiltert umschalten, auch Schimpfwörter herabstufen oder einzelne Wörter seltener vorschlagen bzw. abschalten.",
+      "<strong>Wischen oder tippen mit Live-Vorschau:</strong> Core ML-Wischdekodierung (auf Basis von FUTOs öffentlichem Wischdatensatz), Hochwischen über die oberste Reihe zum Großschreiben eines Wortes oder Eingeben eines einzelnen Großbuchstabens (mit interaktiver Anleitung in der App), Alternativen in der Vorschlagsleiste und optionale Nächstes-Wort-Vorhersagen.",
+      "<strong>Persönliches Wörterbuch &amp; Wörterbuchpakete:</strong> Wörter mit einem Tipp hinzufügen, dein persönliches Wörterbuch pflegen oder große Wortlisten aus Dateien ohne 10,000-Wort-Limit kompilieren.",
+      "<strong>Kontakte &amp; Textersetzungen im RAM:</strong> erkennt Kontaktnamen und erweitert deine iOS-Textersetzungskürzel ohne Vollzugriff und ohne Schreibvorgänge auf den Speicher.",
+      "<strong>Optionales Lernen &amp; Privatmodus:</strong> lernt Wörter (und optional Wortpaare) lokal auf dem Gerät mit Tippfehlerschutz, pausiert im Privatmodus und lernt niemals in sensiblen Feldern.",
+      "<strong>25 Sprachen &amp; 21 Belegungen mit lokalisierter Oberfläche:</strong> Englisch (US) offline integriert plus 24 optionale, von Apple gehostete Abruf-Pakete (Englisch UK/CA/AU, Spanisch, Französisch FR/CA, Deutsch, Portugiesisch, Italienisch, Niederländisch, Türkisch, Polnisch, Schwedisch, Norwegisch, Dänisch, Finnisch, Tschechisch, Slowakisch, Ungarisch, Rumänisch, Katalanisch, Indonesisch, Vietnamesisch und Malaiisch); 21 regionale und ergonomische Belegungen darunter QWERTY, QWERTY (Ñ), Türkçe Q, Türkçe F, QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ), QWERTZ, QWERTZ (ÄÖÜ), AZERTY, BÉPO, Neo 2, Dvorak, Dvorak (DE), Dvorak (Ñ), Nativo, Colemak, Colemak-DH, Workman sowie KASROZ und ClearFlow mit einem Spiel zum Erlernen neuer Tastaturbelegungen; Apple-konforme Zeichensetzung und Menüs in 7 Sprachen, die der aktiven Sprache folgen.",
+      "<strong>Entwickelt für iPhone &amp; iPad:</strong> Einhändiger Modus auf dem iPhone; volle Breite, kompakt und geteilt auf dem iPad, wo beide Daumen ein Wort wischen können; frei anpassbare Farbpaletten, helle/dunkle Themen und Liquid Glass.",
+      "<strong>Bedienungshilfen &amp; motorische Optionen:</strong> VoiceOver, Voice Control, Dynamic Type &amp; Fetter Text, Tasten immer in Großbuchstaben, Anpassung für hohen Kontrast, Bewegung reduzieren, Einrast-Umschalt und Einrast-123 sowie einstellbarer Wisch-Startabstand."
+    ],
+    "screenshots_summary": "Bildschirmfotos",
+    "shot_swiping_alt": "Wischen eines Wortes im Ausprobieren-Feld mit Wischspur auf den Tasten und Alternativen darüber",
+    "shot_practice_alt": "Üben der fünfreihigen KASROZ-Wischbelegung im zeitgesteuerten Wortspiel mit hervorgehobenen Tasten des Wortes",
+    "shot_themes_alt": "Auswahl eines Tastaturthemas mit aktiviertem Liquid Glass",
+    "shot_dictionary_alt": "Suchen im integrierten Wörterbuch",
+    "shot_privacy_alt": "Datenschutz-Zusammenfassung im Über-Bildschirm",
+    "faq_summary": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Benötigt Cursive auf iPhone oder iPad Vollzugriff?",
+        "a_html": "Nein. Cursive setzt <code>RequestsOpenAccess = NO</code>, sodass iOS selbst der Tastaturerweiterung den Netzwerkzugriff sperrt und in den Einstellungen gar keinen Schalter „Vollzugriff erlauben“ anzeigt.",
+        "a_text": "Nein. Cursive setzt RequestsOpenAccess auf NO, sodass iOS selbst der Tastaturerweiterung den Netzwerkzugriff sperrt und in den Einstellungen gar keinen Schalter für Vollzugriff anzeigt."
+      },
+      {
+        "q": "Zensiert Cursive Schimpfwörter oder blockiert Phrasen beim Wischen?",
+        "a_html": "Nein. Jedes Wort im ~173,000 Wörter umfassenden integrierten Wörterbuch bleibt mit seiner realen Häufigkeit wischbar, einschließlich Slang und Schimpfwörtern, ohne versteckte Wisch- oder Phrasen-Sperrlisten. Beleidigungen verlieren bei knappen Entscheidungen standardmäßig, um versehentliche Nachbartasten-Ausrutscher zu verhindern, und du kannst jederzeit auf Ungefiltert umschalten, auch Schimpfwörter herabstufen oder einzelne Wörter seltener vorschlagen bzw. ganz ausschalten.",
+        "a_text": "Nein. Jedes Wort im ~173,000 Wörter umfassenden integrierten Wörterbuch bleibt mit seiner realen Häufigkeit wischbar, einschließlich Slang und Schimpfwörtern, ohne versteckte Wisch- oder Phrasen-Sperrlisten. Beleidigungen verlieren bei knappen Entscheidungen standardmäßig, um versehentliche Nachbartasten-Ausrutscher zu verhindern, und du kannst jederzeit auf Ungefiltert umschalten, auch Schimpfwörter herabstufen oder einzelne Wörter seltener vorschlagen bzw. ganz ausschalten."
+      },
+      {
+        "q": "Wie vermeidet die Autokorrektur von Cursive, meine Aussage zu verändern?",
+        "a_html": "Die automatische Korrektur ist standardmäßig auf Ausgewogen aktiviert und vollständig durch dich steuerbar (Vorsichtig, Ausgewogen, Aktiv oder ausgeschaltet). Ihr Noisy-Channel-Modell wägt 2D-Tipppositionen und die im Arbeitsspeicher gehaltene Berührungskalibrierung der Sitzung gegen bis zu 16 vorhergehende Wörter Satzkontext ab, korrigiert bei Bedarf ein früheres Wort über einen Zwei-Wort-Rückblick nach und zieht sich dauerhaft zurück, sobald du eine Korrektur mit einer einzelnen Rücktaste rückgängig machst.",
+        "a_text": "Die automatische Korrektur ist standardmäßig auf Ausgewogen aktiviert und vollständig durch dich steuerbar (Vorsichtig, Ausgewogen, Aktiv oder ausgeschaltet). Ihr Noisy-Channel-Modell wägt 2D-Tipppositionen und die im Arbeitsspeicher gehaltene Berührungskalibrierung der Sitzung gegen bis zu 16 vorhergehende Wörter Satzkontext ab, korrigiert bei Bedarf ein früheres Wort über einen Zwei-Wort-Rückblick nach und zieht sich dauerhaft zurück, sobald du eine Korrektur mit einer einzelnen Rücktaste rückgängig machst."
+      },
+      {
+        "q": "Ist Cursive ein Abo oder ein Einmalkauf?",
+        "a_html": "Cursive ist ein Einmalkauf für $2.99 USD im Apple App Store ohne Abo, ohne Werbung, ohne Konto und ohne In-App-Käufe, und der Quellcode ist unter der Apache License 2.0 auf GitHub offen.",
+        "a_text": "Cursive ist ein Einmalkauf für $2.99 USD im Apple App Store ohne Abo, ohne Werbung, ohne Konto und ohne In-App-Käufe, und der Quellcode ist unter der Apache License 2.0 auf GitHub offen."
+      }
+    ]
+  },
+  "details": {
+    "title": "Cursive Technische Details — Accent Research",
+    "description": "Wie Cursive Swipe Keyboard lokal auf dem Gerät arbeitet: Core ML-Wisch- und Kontextmodelle, Noisy-Channel-Autokorrektur, Verarbeitungsdiagramm und Aufschlüsselung der App-Dateigröße.",
+    "og_description": "Wie Cursive Wischgesten und Tippvorgänge lokal auf deinem iPhone oder iPad in Text umwandelt und woraus das App-Paket besteht.",
+    "h1": "Cursive – Technische Details",
+    "lead": "Wie Cursive Wischgesten und Tippvorgänge lokal auf deinem iPhone oder iPad in Text umwandelt und woraus das App-Paket besteht.",
+    "how_summary": "So funktioniert Cursive",
+    "how_p": "Alles läuft in Millisekunden lokal auf deinem iPhone oder iPad ab, wobei die Tastatur außerhalb des Hauptthreads arbeitet, damit die Tasten reaktionsschnell bleiben:",
+    "how_items": [
+      "<strong>Lokale Core ML-Modelle:</strong> ein Wisch-Encoder mit 0.64M Parametern wandelt deinen Fingerpfad in Buchstaben-Wahrscheinlichkeiten um, und ein Satzkontext-Transformer mit 11.6M Parametern (kombiniert mit einer n-Gramm-Tabelle) bewertet Kandidaten anhand von bis zu 16 vorhergehenden Wörtern.",
+      "<strong>Benutzergesteuerte Noisy-Channel-Autokorrektur:</strong> standardmäßig auf Ausgewogen aktiviert (einstellbar auf Vorsichtig, Aktiv oder aus), wägt sie 2D-Tipppositionen gegen den Satzkontext ab, kann ein früheres Wort überarbeiten, sobald das nächste Wort es klärt, und zieht sich dauerhaft zurück, wenn du eine Korrektur mit einmaligem Drücken der Rücktaste rückgängig machst.",
+      "<strong>Wörterbücher &amp; Kontext im Arbeitsspeicher:</strong> ein ungefiltertes integriertes Wörterbuch mit ~173,000 Wörtern, dein Persönliches Wörterbuch, kompilierte Wörterbuchpakete aus Dateien sowie deine Kontaktnamen und iOS-Textersetzungen, die ausschließlich im Arbeitsspeicher gehalten werden.",
+      "<strong>Datenschutz durch Konstruktion:</strong> Cursive setzt <code>RequestsOpenAccess = NO</code>, sodass iOS der Tastaturerweiterung den Netzwerkzugriff sperrt und in den Einstellungen keinen Schalter „Vollzugriff erlauben“ anzeigt, und CI-Buildprüfungen verbieten Netzwerk-APIs."
+    ],
+    "diagram_alt": "Blockdiagramm zur Darstellung, wie Cursive eine Wischgeste oder ein getipptes Wort in Text umwandelt",
+    "size_summary": "Aufschlüsselung der App-Größe",
+    "size_p1": "Cursive bündelt die Kernmodelle und das englische Wörterbuch (<code>en-US</code>) direkt in der Basis-App, sodass Englisch sofort offline funktioniert; optionale zusätzliche Sprachpakete werden von Apple gehostet (Managed Background Assets) und ausschließlich auf Abruf unter <strong>Einstellungen → Sprachen</strong> geladen (von Backups ausgeschlossen). Vor dem gerätespezifischen App Store Thinning beträgt die installierte <code>arm64</code>-Basisgröße <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> komprimierter Download) – rund <strong>84%</strong> Offline-Sprach- und Gestendaten sowie <strong>3.1 MB</strong> kompilierter Swift-Code ohne Drittanbieter-Frameworks.",
+    "th_component": "Komponente",
+    "th_installed": "Installiert",
+    "th_download": "Download",
+    "rows": [
+      ["Neuronales Kontextmodell", "Core ML-Transformer mit 11.6M Parametern (256×4) in fp16 und binärem Vokabular mit 32,768 Wörtern", "24.2 MB (40.4%)", "21.8 MB"],
+      ["3-Gramm-Kontexttabelle", "Lokale Backoff-n-Gramm-Tabelle, kombiniert mit dem neuronalen Modell", "17.2 MB (28.7%)", "11.5 MB"],
+      ["Integriertes englisches Wörterbuch", "Memory-mapped Trie-Lexikon mit ~173,000 Wörtern und realen Häufigkeiten", "7.4 MB (12.3%)", "3.3 MB"],
+      ["Kompilierte App-Symbole", "Vorgerenderte helle, dunkle, getönte und Liquid Glass-Symbolebenen, pro Gerät durch den App Store verschlankt", "6.4 MB (10.6%)", "6.3 MB"],
+      ["Gesamter kompilierter Swift-Code", "Container-App, Tastaturerweiterung und gemeinsame Engine; null Drittanbieter-SDKs", "3.1 MB (5.1%)", "1.3 MB"],
+      ["Wischgesten-Encoder", "ConvNeXt-CTC-Core ML-Wischmodell mit 0.64M Parametern", "1.4 MB (2.3%)", "1.2 MB"],
+      ["Emoji, Filter & Hinweise", "Offline-Emoji-Suchkatalog, optionale Tie-Break-Wortliste, Lizenzen und Code-Signaturen", "0.3 MB (0.5%)", "0.1 MB"]
+    ],
+    "total_label": "Gesamt (vor Thinning)",
+    "total_installed": "59.8 MB (100%)",
+    "total_download": "45.4 MB",
+    "size_p2": "iOS bildet die kompilierten Core ML-Gewichte, das binäre Vokabular, das Trie-Wörterbuch und die n-Gramm-Tabelle über Memory-Mapping direkt als unveränderliche Read-Only-Speicherseiten vom Datenträger ab. So bleibt der aktive RAM-Bedarf der Tastaturerweiterung gering, obwohl rund ~50 MB an Offline-Sprachdaten gebündelt sind."
+  },
+  "cursive_privacy": {
+    "title": "Cursive Datenschutzerklärung — Accent Research",
+    "description": "Cursive erhebt keinerlei Daten. Alles, was gespeichert wird, bleibt auf deinem Gerät.",
+    "h1": "Datenschutzerklärung von Cursive",
+    "updated": "Zuletzt aktualisiert am 23. Dezember 2026. Accent Research LLC („wir“) veröffentlicht Cursive.",
+    "lead": "<strong>Cursive erhebt keinerlei Daten.</strong> Nichts von dem, was du tippst, und nichts über deine Nutzung der App wird an uns oder an Dritte gesendet.",
+    "net_h2": "Kein Netzwerkzugriff",
+    "net_p1": "Die Cursive-Tastatur fragt niemals nach <strong>Vollzugriff</strong>, sodass iOS ihr jede Netzwerknutzung verwehrt. Die Cursive-App enthält keinen eigenen Netzwerkcode: keine Analysen, keine Absturzberichte, keine Werbung, kein Tracking, keine Drittanbieter-SDKs und keine eigenen Server. Englisch (<code>en-US</code>) und die Kernmodelle sind fest in die App integriert; die einzige Netzwerkaktivität der App sind optionale Downloads von Apple-gehosteten Sprachpaketen ausschließlich auf Abruf, wenn du unter <strong>Einstellungen → Sprachen</strong> ausdrücklich auf <strong>Laden</strong> tippst. Der Quellcode von Cursive – einschließlich der Build-Prüfung, die allgemeine Netzwerk-APIs verbietet – ist unter der Apache License 2.0 auf <a href=\"https://github.com/accent-research/cursive\">GitHub</a> öffentlich einsehbar.",
+    "net_p2": "In Passwortfeldern verwendet iOS seine eigene Tastatur, sodass Cursive diese Felder niemals sieht.",
+    "stays_h2": "Was auf deinem Gerät bleibt",
+    "stays_items": [
+      "<strong>Einstellungen und Themen</strong>, die du in der App auswählst.",
+      "<strong>Dein persönliches Wörterbuch</strong>: Wörter, die du selbst hinzufügst oder importierst.",
+      "<strong>Wörterbuchpakete</strong>: Wortlisten, die du aus Dateien importierst und in der App für die Tastatur kompilierst.",
+      "<strong>Sprachpakete</strong>: statische Wörterbuch- und Kontextdateien, die du unter <strong>Einstellungen → Sprachen</strong> auf Abruf von Apple lädst (von Backups ausgeschlossen; nichts Getipptes oder Persönliches).",
+      "<strong>Gelernte Wörter</strong> (standardmäßig aktiviert, abschaltbar): Wörter, die du zu Ende eingibst, und wie oft du sie nutzt, niemals ganze Sätze. Optionale <strong>Wortpaare</strong> (standardmäßig deaktiviert) merken sich, welches Wort du direkt nach einem anderen verwendet hast, niemals mehr als zwei Wörter zusammen. Im Privatmodus oder in Feldern, die eine App als sensibel markiert – etwa Passwörter, Codes, Kartennummern, E-Mail-Adressen und Webadressen – wird nichts gelernt.",
+      "<strong>Zuletzt verwendete Emoji</strong>, die du auf der Tastatur ausgewählt hast."
+    ],
+    "stays_p1": "Die Formen deiner Wischgesten werden nicht gespeichert. Während die Tastatur geöffnet ist, werden die Wörter vor dem Cursor – sowie bei aktiviertem Lernen eine kurze Zählung kürzlicher Wörter und optionaler Wortpaare aus dem aktuellen Textfeld – ausschließlich im Arbeitsspeicher gehalten, um Vorschläge und Korrekturen zu ordnen, und gelöscht, sobald du das Feld wechselst, den Privatmodus einschaltest, gelernte Daten löschst oder die Tastatur schließt. Solange <strong>Automatische Korrektur</strong> eingeschaltet ist (standardmäßig an und jederzeit in der App abschaltbar), werden Tipppositionen für das aktuelle Wort und einen Ein-Wort-Rückblick ebenfalls nur im Arbeitsspeicher gehalten und verworfen, sobald das Wort abgeschlossen ist oder du den Cursor bewegst, das Feld wechselst oder die Tastatur schließt.",
+    "stays_p2": "Während sie aktiv ist, liest die Tastatur außerdem deine Kontaktnamen und iOS-System-Textersetzungskürzel über iOS (<code>UILexicon</code>) ohne Vollzugriff aus. Beide bleiben strikt im Arbeitsspeicher für die laufende Tastatursitzung und werden niemals auf den Datenträger geschrieben.",
+    "backups_h2": "Backups",
+    "backups_p": "Einstellungen, Themen, dein persönliches Wörterbuch und alle von dir importierten Wörterbuchpakete sind wie die Einstellungen jeder App in deinen iPhone- und iPad-Backups enthalten. Optional heruntergeladene Sprachpakete sind von Backups ausgeschlossen, da sie jederzeit erneut von Apple geladen werden können. Gelernte Wörter, Wortpaare und zuletzt verwendete Emoji bleiben aus Backups ausgeschlossen, sofern du nicht <strong>In Geräte-Backups aufnehmen</strong> aktivierst. iCloud-Backups sind nur mit aktivierter „Erweiterter Datenschutz“-Funktion Ende-zu-Ende-verschlüsselt; andernfalls hält Apple die Schlüssel. Aktiviere diese Option nur, wenn deine Backups Ende-zu-Ende-verschlüsselt sind.",
+    "control_h2": "Deine Kontrolle",
+    "control_p": "Du kannst in der App oder in den Tastatureinstellungen jederzeit einsehen, abschalten und löschen, was Cursive gelernt hat. Beim Löschen der App wird alles entfernt, was sie auf dem Gerät gespeichert hat.",
+    "children_h2": "Kinder",
+    "children_p": "Cursive erhebt von niemandem Daten, auch nicht von Kindern.",
+    "changes_h2": "Änderungen",
+    "changes_p": "Wenn sich diese Erklärung ändert, wird die neue Fassung mit neuem Datum auf dieser Seite veröffentlicht. Wir planen nicht, jemals Daten zu erheben.",
+    "contact_h2": "Kontakt"
+  },
+  "support": {
+    "title": "Cursive Support — Accent Research",
+    "description": "Einrichtungsschritte, häufige Fragen und Support für Cursive Swipe Keyboard auf iPhone und iPad.",
+    "h1": "Support",
+    "intro": "Fragen, Probleme oder Ideen zu Cursive: schreibe an <a href=\"mailto:support@accentresearch.dev\">support@accentresearch.dev</a> oder <a href=\"https://github.com/accent-research/cursive/issues\">öffne ein Issue auf GitHub</a>. Bitte gib dein Gerätemodell und deine iOS-Version an.",
+    "setup_h2": "Tastatur einrichten",
+    "setup_steps": [
+      "Tippe in der Cursive-App auf <strong>Cursive in Einstellungen öffnen → Tastaturen</strong> und aktiviere <strong>Cursive</strong> (oder öffne <strong>Einstellungen → Allgemein → Tastatur → Tastaturen → Tastatur hinzufügen…</strong> und wähle <strong>Cursive</strong>).",
+      "Halte in einem beliebigen Textfeld die Globus-Taste gedrückt und wähle Cursive."
+    ],
+    "setup_p": "Cursive benötigt keinen Vollzugriff, und iOS bietet diesen Schalter dafür gar nicht an.",
+    "faq_h2": "Häufige Fragen",
+    "q1": "<strong>Warum erscheint in manchen Feldern die Tastatur von Apple?</strong> iOS verwendet bei Passwort- und Telefonnummernfeldern immer seine eigene Tastatur.",
+    "q2": "<strong>Wie lösche ich, was Cursive gelernt hat?</strong> Öffne in der Cursive-App <strong>Lernen → Gelernte Daten löschen</strong> oder nutze <strong>Alle gelernten Daten löschen</strong> in den Einstellungen der Tastatur."
+  },
+  "hydroponics": {
+    "title": "Hydroponik-Steuerung — Accent Research",
+    "description": "Ein automatisiertes Hydroponik-Steuerungssystem, das im eigenen Netzwerk der Farm läuft.",
+    "h1": "Hydroponik-Steuerung",
+    "lead": "Ein automatisiertes Steuerungssystem für den hydroponischen Anbau, das im eigenen Netzwerk der Farm läuft – ganz ohne Cloud-Dienst.",
+    "p1": "Es entnimmt dem Wasser jeder Anbauzone Proben, berechnet den Bedarf und dosiert Nährstoffe sowie pH-Korrektur, um die Werte wieder auf den Sollwert zu bringen. Es hält Vorratsbehälter auf ihren Sollständen und steuert Lüfter, Klappen und Beleuchtung in jedem Anbaubereich. Die Bedienung erfolgt zur Überwachung und Anpassung bequem über einen Webbrowser auf jedem Computer, Tablet oder Telefon im Netzwerk der Farm.",
+    "status": "In Entwicklung, mit einem geplanten Feldversuch auf einer kommerziellen Farm.",
+    "does_h2": "Was es leistet",
+    "does_items": [
+      "<strong>Nährstoffe:</strong> zieht aus jeder Zone eine Probe in ein zentrales Messgefäß, misst pH, Leitfähigkeit, Temperatur und gelösten Sauerstoff und dosiert jedes Konzentrat nacheinander. Komponente A und Komponente B bleiben getrennt, bis sie die Zone erreichen, damit Kalzium nicht ausfällt.",
+      "<strong>Wasser:</strong> hält den Zentraltank und jeden Zonenbehälter auf ihren Sollständen, mit einer Totzone, damit Ventile nicht flattern. Jedes Ventil ist stromlos geschlossen, sodass das System bei einem Strom- oder Netzwerkausfall geschlossen bleibt, statt überzulaufen oder leerzulaufen.",
+      "<strong>Umgebung:</strong> Temperatur, Luftfeuchtigkeit, CO₂ und Licht in jedem Anbaubereich, wobei Lüfter, Klappen und Pflanzenlampen nach den Zeitplänen der Steuerung laufen.",
+      "<strong>Anbaumethoden:</strong> NFT, Tiefwasserkultur (stehend und fließend), Ebbe-und-Flut sowie Dutch Buckets, je Zone wählbar, plus eine Jungpflanzenzone mit sanfterem Durchfluss und niedrigeren Nährstoff-Sollwerten.",
+      "<strong>Hygiene:</strong> spült die Dosierleitung zwischen den Zonen mit Wasser und Luft frei und sterilisiert eine Zone zwischen zwei Kulturen in getrennten chemischen Schritten mit einer Wasserspülung dazwischen."
+    ],
+    "built_h2": "Wie es aufgebaut ist",
+    "built_items": [
+      "Ein Raspberry Pi 4 mit Home Assistant, der weit verbreiteten Open-Source-Automatisierungsplattform, als zentrale Steuerung.",
+      "Sensoren, Ventile, Pumpen und Leuchten in einem drahtlosen Zigbee-Mesh, sodass im Betrieb keine neuen Signalleitungen verlegt werden müssen.",
+      "Eigene Sensoren dort, wo Standardkomponenten nicht ausreichen – etwa ein berührungsloser kapazitiver Sensor, der in 3/8″-Schläuchen Wasser von Luft unterscheidet, um jede Dosierung und Spülung zu bestätigen."
+    ]
+  },
+  "privacy": {
+    "title": "Datenschutz — Accent Research",
+    "description": "Datenschutz bei Accent Research und auf dieser Website.",
+    "h1": "Datenschutz",
+    "apps_p": "<strong>Unsere Apps:</strong> siehe die <a href=\"/cursive/privacy/\">Datenschutzerklärung von Cursive</a>. Cursive erhebt keinerlei Daten.",
+    "site_h2": "Diese Website",
+    "site_p1": "Diese Website besteht aus reinen statischen Seiten: keine Analysen, kein Tracking und keine eigenen Skripte oder Cookies. Sie wird über Cloudflare gehostet, das zur Auslieferung und Absicherung der Seite übliche Anfrageinformationen wie IP-Adressen verarbeitet; wir nutzen diese Informationen nicht, um Besucher zu identifizieren oder zu verfolgen.",
+    "site_p2": "Im Rahmen des Betriebs und Schutzes der Website:",
+    "site_items": [
+      "kann Cloudflare einen Besucher, dessen Datenverkehr automatisiert wirkt, zu einer Prüfung auffordern und anschließend ein Cookie (<code>cf_clearance</code>) setzen, das das Bestehen der Prüfung festhält.",
+      "bittet Cloudflare Browser darum, fehlgeschlagene Verbindungen zur Website an Cloudflare zu melden, damit Netzwerkprobleme erkannt werden können. Erfolgreiche Besuche werden nicht gemeldet.",
+      "bittet Cloudflare den Browser bei manchen Seitenaufrufen darum, zu melden, welche Skripte die Seite ausführt, zusammen mit der Seitenadresse, um unerwünschte Skripte zu erkennen. Diese Berichte gehen an Cloudflare und verändern das Verhalten der Seite nicht."
+    ],
+    "email_h2": "E-Mail",
+    "email_p": "Wenn du uns eine E-Mail schreibst, verwenden wir deine Nachricht und Adresse ausschließlich, um dir zu antworten.",
+    "contact_h2": "Kontakt"
+  }
+}

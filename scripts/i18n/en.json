@@ -1,0 +1,240 @@
+{
+  "nav": {
+    "hydroponics": "Hydroponics",
+    "cursive": "Cursive",
+    "support": "Support",
+    "privacy": "Privacy"
+  },
+  "footer": "© 2026 Accent Research LLC",
+  "common": {
+    "close": "Close",
+    "app_store": "App Store",
+    "github": "GitHub",
+    "source_github": "Source code (GitHub)",
+    "about_cursive": "About Cursive",
+    "technical_details": "Technical details",
+    "privacy_policy": "Privacy policy",
+    "cursive_privacy_policy": "Cursive privacy policy",
+    "how_to": "How-to",
+    "support": "Support"
+  },
+  "home": {
+    "title": "Accent Research — Privacy-First Software & On-Device Systems",
+    "description": "Accent Research LLC makes privacy-first software and systems that keep your data on your own devices.",
+    "lead": "Accent Research LLC makes software and systems that keep your data on your own devices.",
+    "hydro_h2": "Hydroponic control",
+    "hydro_p": "An automated system for hydroponic farms that samples, doses and controls the growing environment, running on the farm’s own network with no cloud service. In development.",
+    "hydro_link": "About the hydroponic control system",
+    "cursive_h2": "Cursive",
+    "cursive_p": "<strong>Cursive Swipe Keyboard</strong> is an unfiltered, open-source swipe and tap keyboard for iPhone and iPad that never sends anything anywhere ($2.99 one-time purchase). It works with Full Access turned off, so iOS itself blocks it from the network.",
+    "contact_h2": "Contact",
+    "contact_p": "For help with Cursive, see <a href=\"/support/\">Support</a>. For privacy questions, see <a href=\"/privacy/\">Privacy</a>."
+  },
+  "cursive": {
+    "title": "Cursive Swipe Keyboard — Private, Uncensored iOS Keyboard",
+    "description": "Cursive is a private, uncensored, offline swipe and tap keyboard for iPhone and iPad. Works without Full Access, zero telemetry, open source.",
+    "og_description": "On-device Core ML swipe recognition and user-controllable noisy-channel autocorrect that types what you mean. Works without Full Access — zero network access, zero telemetry, open source.",
+    "og_image_alt": "Swiping a word in Cursive Swipe Keyboard on iPhone in Dark Mode",
+    "ld_os": "iOS 26.0 or later, iPadOS 26.0 or later",
+    "lead": "A private, uncensored swipe keyboard for iPhone and iPad that keeps what you type on your device.",
+    "intro_p1": "Cursive works with Full Access turned off, so iOS itself blocks it from the network, and the app contains no analytics, ads, tracking, or custom servers (optional additional language packs are hosted by Apple and downloaded strictly on demand in <strong>Settings → Languages</strong>). Every word in its dictionary keeps its real-world frequency without <a href=\"https://swipeblocked.com\">hidden swipe or phrase blocklists</a> or quietly swapping what you meant. Learning is optional, visible, and can be wiped with one tap. See <a href=\"/cursive/details/\">Technical details</a> for how the on-device models work and the app size breakdown.",
+    "intro_p2": "<a href=\"https://apps.apple.com/app/cursive-swipe/id6834829912\"><strong>Available on the App Store</strong></a> for iPhone and iPad — $2.99 one-time purchase. No subscription, no account, no cloud, no telemetry. <a href=\"https://github.com/accent-research/cursive\">Open source on GitHub</a> (Apache 2.0).",
+    "howto_summary": "How-to",
+    "howto_enable_h3": "Enable the keyboard",
+    "howto_enable_p": "Open Cursive, tap <strong>Open Cursive in Settings → Keyboards</strong>, and turn on <strong>Cursive</strong>, then hold the globe key in any text field to switch to it (no Full Access switch is needed or shown).",
+    "howto_swipe_h3": "Swipe, capitalize & use shortcuts",
+    "howto_swipe_p": "Glide across letters to swipe words (on split layouts or with <strong>Keys → Two-thumb swiping</strong>, both thumbs can continue one word; the number pad is swipeable too). To capitalize, slide from a word’s first letter up into the suggestions bar and continue swiping — or lift above the top row for a single capital letter (practice in <strong>Swipe up to capitalize</strong>). Hold and release <code>Q</code>–<code>P</code> for <code>1</code>–<code>0</code> or other keys for symbols and accents, drag the space bar to move the cursor, and use the <code>https://</code>, <code>www.</code>, and <code>.com</code>/<code>.org</code>/<code>.net</code> chips in web address bars.",
+    "howto_tune_h3": "Tune corrections, undo & word filtering",
+    "howto_tune_p": "Tap <strong>Backspace</strong> once right after an automatic correction (or tap your original word in the bar) to restore it and prevent that fix for the rest of the session. Hold <strong>Backspace</strong> to track deletions from initial touch-down and accelerate into whole-word deletion (<strong>Keys → Delete whole words</strong>), with an <strong>Undo</strong> chip in the bar on lift; sliding off <strong>Backspace</strong> onto two letters seamlessly reinterprets the gesture as a swipe. Unambiguous proper nouns and 2–3 word phrases auto-capitalize cleanly, and typing suggestions offer word-family prefix completions even with minor typos. Adjust <strong>Typing → Corrections</strong> (<strong>Cautious</strong>, <strong>Balanced</strong>, <strong>Eager</strong>, or off) and <strong>Learning → Offensive words</strong> (<strong>Slurs less</strong> by default, <strong>Slurs and profanity less</strong>, or <strong>Unfiltered</strong>).",
+    "howto_langs_h3": "Languages & layouts",
+    "howto_langs_p": "English (US) is bundled offline. In <strong>Settings → Languages</strong>, download optional Apple-hosted language packs strictly on demand for <strong>English (UK, Canada, Australia)</strong>, <strong>Spanish</strong>, <strong>French (France, Canada)</strong>, <strong>German</strong>, <strong>Portuguese</strong>, <strong>Italian</strong>, <strong>Dutch</strong>, <strong>Turkish</strong>, <strong>Polish</strong>, <strong>Swedish</strong>, <strong>Norwegian</strong>, <strong>Danish</strong>, <strong>Finnish</strong>, <strong>Czech</strong>, <strong>Slovak</strong>, <strong>Hungarian</strong>, <strong>Romanian</strong>, <strong>Catalan</strong>, <strong>Indonesian</strong>, <strong>Vietnamese</strong>, and <strong>Malay</strong> (24 optional packs; excluded from backups; never downloaded automatically). Each language shows only its authentic regional and ergonomic layouts — 21 total including <strong>QWERTY (Ñ)</strong>, <strong>Türkçe Q</strong>, <strong>Türkçe F</strong>, <strong>QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)</strong>, <strong>QWERTZ</strong>, <strong>QWERTZ (ÄÖÜ)</strong>, <strong>AZERTY</strong> (with <code>'</code>), <strong>BÉPO</strong>, <strong>Neo 2</strong>, <strong>Dvorak (DE)</strong>, <strong>Dvorak (Ñ)</strong>, and <strong>Nativo</strong> — with Apple-template punctuation (<code>¿</code>/<code>¡</code> on <code>123</code> and via long-press on <code>V</code>/<code>B</code> on Spanish/Catalan letter layouts, localized <code>.com</code> TLDs, Turkish <code>i</code>/<code>İ</code> and <code>ı</code>/<code>I</code> casing). App and keyboard menus are localized in 7 languages and follow the active language automatically (falling back to your device language when untranslated).",
+    "howto_private_h3": "Private mode",
+    "howto_private_items": [
+      "<strong>What it is:</strong> pauses word and pair learning, stops using learned words for ranking, disables autocorrect, and hides typed-word echoes, completions, next-word predictions, recalled swipes, and undo chips from the suggestions bar. Your <strong>Personal dictionary</strong> still works. While active, a crossed-out eye icon appears beside the top-bar menu icon.",
+      "<strong>Why it exists:</strong> even though Cursive is completely offline (<code>RequestsOpenAccess = NO</code>), you may not want sensitive words, codes, or private chats added to your local learned-words list or shown in the bar where someone nearby could see them.",
+      "<strong>When it activates:</strong> turns on <strong>automatically</strong> in sensitive fields (passwords, one-time codes, credit card numbers, usernames, email, URL, numeric/phone, and web search fields — iOS itself uses the system keyboard in standard password and phone fields). You can also toggle it <strong>manually</strong> in the keyboard’s top-bar menu, where it stays on across fields until you turn it off — helpful in remote-desktop, terminal, or custom fields that apps do not mark as sensitive."
+    ],
+    "howto_menu_h3": "The keyboard’s top-bar menu (sliders / hamburger button)",
+    "howto_menu_p": "Located in the top-right corner of the keyboard (top-left if <strong>Keys → Hand</strong> is set to <strong>Left</strong>), shown as three horizontal slider bars.",
+    "howto_menu_items": [
+      "<strong>Why it’s separate from the Cursive app:</strong> because Cursive runs without Full Access (<code>RequestsOpenAccess = NO</code>), iOS keeps the keyboard extension and the Cursive app in separate sandboxes. The keyboard can read your app settings and Personal dictionary, but cannot write back to them — and the app cannot browse the keyboard’s learned-word lists directly (it can only queue a full <strong>Delete learned data</strong> wipe).",
+      "<strong>What it controls:</strong> switching active languages via the <strong>Language</strong> dropdown (every installed language appears automatically when more than one is installed); toggling <strong>Private mode</strong>; toggling <strong>One-handed</strong> mode on iPhone (portrait) or <strong>Split keyboard</strong> on iPad and unfolded wide-screen phones (temporarily overriding the app setting until you change it in the app); hiding the keyboard on iPhone; and managing <strong>Learned words</strong> stored inside the keyboard (search with the keyboard’s own keys, sort A–Z or by use, forget <strong>Swipeable</strong> words, promote or forget <strong>Not swipeable yet</strong> words, restore <strong>Suggested less</strong> words, review <strong>My added words</strong> and <strong>Type</strong> them into the app’s Personal dictionary, or <strong>Delete all learned data</strong> with two taps).",
+      "<strong>What it does not control or access:</strong> app-wide settings (theme, letter layout, autocorrect strength, offensive-word preference, haptics, keyboard height, one-handed width percentage, and learning toggles) and your <strong>Personal dictionary</strong> or <strong>Dictionary packs</strong> — change those in the <strong>Cursive app</strong>."
+    ],
+    "howto_dict_h3": "Manage your personal dictionary",
+    "howto_dict_p": "Found in the <strong>Cursive app → Learning → Personal dictionary</strong> (holds up to <strong>10,000 words</strong>, always swipeable even in Private mode, never autocorrected, and available to the keyboard immediately).",
+    "howto_dict_items": [
+      "<strong>Add words:</strong> tap <strong>Add words</strong> (<code>+</code>) and enter words one per line or separated by spaces or commas (capitalize only words that should always stay capitalized, like names). To bring over words you tapped <strong>Add “word”</strong> on in the keyboard’s suggestions bar, open <strong>Personal dictionary → Add words</strong>, then open the keyboard’s top-bar menu → <strong>Learned words → My added words → Type</strong> (tap any word first to skip it), and tap <strong>Add</strong>.",
+      "<strong>Edit, search, or delete:</strong> filter with the search field, tap a word to edit or delete it, swipe left on a word to remove it, or tap <strong>Delete all words</strong> (export first if you want a backup).",
+      "<strong>Import &amp; export via Files:</strong> <strong>Import from Files</strong> reads plain word lists, frequency lists, Android (AOSP, HeliBoard), Hunspell <code>.dic</code>, and Gboard files (including inside <code>.zip</code>, <code>.gz</code>, and <code>.tar.gz</code>, up to 200 MB) and previews what will be added; <strong>Export to Files</strong> saves a plain one-word-per-line file for backups or moving devices.",
+      "<strong>Built-in dictionary &amp; Dictionary packs:</strong> from the same screen you can search or disable individual words in the <strong>Built-in dictionary</strong> or browse <strong>Where to find word lists</strong>. For lists larger than 10,000 words, compile them under <strong>Learning → Dictionary packs</strong> with no 10,000-word cap."
+    ],
+    "howto_width_h3": "Narrower-width (one-handed) keyboard & iPad layouts",
+    "howto_width_items": [
+      "<strong>iPhone (portrait):</strong> turn <strong>One-handed</strong> mode on or off from the keyboard’s top-bar menu (the one-handed icon next to Hide keyboard) to narrow the keys toward your chosen hand (<strong>Keys → Hand</strong>, Left or Right).",
+      "<strong>Adjust the width:</strong> in the Cursive app under <strong>Keys → Hand → One-handed width</strong>, set the narrowed keyboard anywhere from <strong>65% to 90%</strong> of screen width (default <strong>80%</strong>, in 5% steps).",
+      "<strong>Switch sides or return to full width:</strong> in the empty margin beside the narrowed keys, tap the arrow to shift the keys to the opposite side, or tap the expand button to return to full width.",
+      "<strong>iPad:</strong> choose <strong>Full width</strong>, <strong>Compact</strong> (a narrower centered block that is shorter to swipe across), or <strong>Split</strong> (half at each edge for two-thumb swiping) under <strong>Keys → iPad keys</strong>, with a quick <strong>Split</strong> shortcut in the keyboard’s top-bar menu."
+    ],
+    "howto_layouts_h3": "Layouts, themes & motor comfort",
+    "howto_layouts_p": "Switch among <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong>, and <strong>ClearFlow</strong> under <strong>Keys → Layout</strong> (and learn a layout without changing your active setting in <strong>Practice swiping</strong>). Customize Light and Dark palettes and Liquid Glass under <strong>Theme</strong>, or turn on <strong>Sticky Shift</strong>, <strong>Sticky 123</strong>, <strong>Always show uppercase keys</strong>, and a wider <strong>Swipe start distance</strong> under <strong>Keys</strong> and <strong>Swiping</strong>.",
+    "features_summary": "Features",
+    "features_items": [
+      "<strong>Your words, under your control:</strong> slang and swearing stay at real-world frequencies with no hidden blocklists; slurs lose close-call ties by default to prevent accidental slips, and you can switch to Unfiltered, demote profanity too, or suggest less or turn off any individual word.",
+      "<strong>Swipe or tap with live preview:</strong> Core ML swipe decoding (built on FUTO’s public swipe dataset), swipe up above the top row to capitalize a word or insert a single capital letter (with an interactive guide in the app), suggestions bar alternatives, and optional next-word predictions.",
+      "<strong>Personal dictionary &amp; dictionary packs:</strong> add words with one tap, maintain your personal dictionary, or compile large word lists from Files without a 10,000-word cap.",
+      "<strong>Contacts &amp; Text Replacements in RAM:</strong> recognizes contact names and expands your iOS Text Replacement shortcuts without Full Access or disk writes.",
+      "<strong>Optional learning &amp; private mode:</strong> learns words (and optional word pairs) on-device with a typo guard, pauses in private mode, and never learns in sensitive fields.",
+      "<strong>25 languages &amp; 21 layouts with localized UI:</strong> English (US) bundled offline plus 24 optional on-demand Apple-hosted packs (English UK/CA/AU, Spanish, French FR/CA, German, Portuguese, Italian, Dutch, Turkish, Polish, Swedish, Norwegian, Danish, Finnish, Czech, Slovak, Hungarian, Romanian, Catalan, Indonesian, Vietnamese, and Malay); 21 regional and ergonomic layouts including QWERTY, QWERTY (Ñ), Türkçe Q, Türkçe F, QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ), QWERTZ, QWERTZ (ÄÖÜ), AZERTY, BÉPO, Neo 2, Dvorak, Dvorak (DE), Dvorak (Ñ), Nativo, Colemak, Colemak-DH, Workman, plus KASROZ and ClearFlow with a game that helps you learn new keyboard layouts; Apple-template punctuation and 7-language UI menus that follow the active language.",
+      "<strong>Built for iPhone &amp; iPad:</strong> one-handed mode on iPhone; full-width, compact, and split keyboards on iPad where both thumbs can swipe one word; fully customizable color palettes, Light/Dark themes, and Liquid Glass.",
+      "<strong>Accessibility &amp; motor options:</strong> VoiceOver, Voice Control, Dynamic Type &amp; Bold Text, always-uppercase keys, high-contrast adaptation, Reduce Motion, Sticky Shift and Sticky 123, and adjustable swipe-start distance."
+    ],
+    "screenshots_summary": "Screenshots",
+    "shot_swiping_alt": "Swiping a word in the Try it field, with the swipe trail on the keys and alternatives above them",
+    "shot_practice_alt": "Practicing the five-row KASROZ swipe layout in the timed word game, with the word’s keys highlighted",
+    "shot_themes_alt": "Choosing a keyboard theme, with Liquid Glass on",
+    "shot_dictionary_alt": "Searching the built-in dictionary",
+    "shot_privacy_alt": "The About screen’s privacy summary",
+    "faq_summary": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Does Cursive require Full Access on iPhone or iPad?",
+        "a_html": "No. Cursive sets <code>RequestsOpenAccess = NO</code>, so iOS itself blocks the keyboard extension from using the network and does not even show an “Allow Full Access” switch in Settings.",
+        "a_text": "No. Cursive sets RequestsOpenAccess to NO, so iOS itself blocks the keyboard extension from using the network and does not even show an Allow Full Access switch in Settings."
+      },
+      {
+        "q": "Does Cursive censor swear words or block phrases when swiping?",
+        "a_html": "No. Every word in its ~173,000-word built-in dictionary stays swipeable at its real-world frequency, including slang and swearing, with no hidden swipe or phrase blocklists. Slurs lose close-call ties by default to prevent accidental neighbor slips, and you can switch to Unfiltered, demote profanity too, or suggest less or turn off any individual word at any time.",
+        "a_text": "No. Every word in its ~173,000-word built-in dictionary stays swipeable at its real-world frequency, including slang and swearing, with no hidden swipe or phrase blocklists. Slurs lose close-call ties by default to prevent accidental neighbor slips, and you can switch to Unfiltered, demote profanity too, or suggest less or turn off any individual word at any time."
+      },
+      {
+        "q": "How does Cursive’s autocorrect avoid changing my meaning?",
+        "a_html": "Automatic correction is on by default at Balanced and fully user-controllable (Cautious, Balanced, Eager, or turned off). Its noisy-channel model weighs 2D tap positions and in-memory session touch calibration against up to 16 prior words of sentence context, revises an earlier word across two-turn look-back when helpful, and backs off permanently on any correction you undo with a single backspace.",
+        "a_text": "Automatic correction is on by default at Balanced and fully user-controllable (Cautious, Balanced, Eager, or turned off). Its noisy-channel model weighs 2D tap positions and in-memory session touch calibration against up to 16 prior words of sentence context, revises an earlier word across two-turn look-back when helpful, and backs off permanently on any correction undone with a single backspace."
+      },
+      {
+        "q": "Is Cursive a subscription or a one-time purchase?",
+        "a_html": "Cursive is a $2.99 USD one-time purchase on the Apple App Store with no subscription, no ads, no account, and no in-app purchases, and its source code is open under the Apache License 2.0 on GitHub.",
+        "a_text": "Cursive is a $2.99 USD one-time purchase on the Apple App Store with no subscription, no ads, no account, and no in-app purchases, and its source code is open under the Apache License 2.0 on GitHub."
+      }
+    ]
+  },
+  "details": {
+    "title": "Cursive Technical Details — Accent Research",
+    "description": "How Cursive Swipe Keyboard works on-device: Core ML swipe and context models, noisy-channel autocorrect, processing diagram, and app file-size breakdown.",
+    "og_description": "How Cursive turns swipes and taps into text locally on your iPhone or iPad, and what makes up the app bundle.",
+    "h1": "Cursive technical details",
+    "lead": "How Cursive turns swipes and taps into text locally on your iPhone or iPad, and what makes up the app bundle.",
+    "how_summary": "How Cursive works",
+    "how_p": "Everything runs locally on your iPhone or iPad in milliseconds, with the keyboard off the main thread so keys stay responsive:",
+    "how_items": [
+      "<strong>On-device Core ML models:</strong> a 0.64M-parameter swipe encoder turns your finger path into letter likelihoods, and an 11.6M-parameter sentence context transformer (blended with an n-gram table) scores candidates against up to 16 prior words.",
+      "<strong>User-controllable noisy-channel autocorrect:</strong> on by default at Balanced (adjustable to Cautious, Eager, or off), it weighs 2D tap positions against sentence context, can revise an earlier word once the next clarifies it, and backs off permanently if you undo a fix with one backspace.",
+      "<strong>Dictionaries &amp; in-memory context:</strong> a ~173,000-word unfiltered built-in dictionary, your Personal dictionary, compiled Files dictionary packs, and your Contacts names and iOS Text Replacements kept strictly in memory.",
+      "<strong>Privacy by construction:</strong> Cursive sets <code>RequestsOpenAccess = NO</code>, so iOS blocks the keyboard extension from the network and does not show an “Allow Full Access” toggle in Settings, and CI build checks ban networking APIs."
+    ],
+    "diagram_alt": "Block diagram showing how Cursive turns a swipe or typed word into text",
+    "size_summary": "App size breakdown",
+    "size_p1": "Cursive bundles the core models and English (<code>en-US</code>) dictionary inside the base app so English works offline out of the box; optional additional language packs are hosted by Apple (Managed Background Assets) and downloaded strictly on demand in <strong>Settings → Languages</strong> (excluded from backups). Before per-device App Store Thinning, the installed <code>arm64</code> base bundle is <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> compressed download) — about <strong>84%</strong> offline language and gesture data and <strong>3.1 MB</strong> of compiled Swift code with zero third-party frameworks.",
+    "th_component": "Component",
+    "th_installed": "Installed",
+    "th_download": "Download",
+    "rows": [
+      ["Neural context model", "11.6M-parameter 256×4 Core ML transformer in fp16 and 32,768-word binary vocabulary", "24.2 MB (40.4%)", "21.8 MB"],
+      ["3-gram context table", "Local backoff n-gram table blended with the neural model", "17.2 MB (28.7%)", "11.5 MB"],
+      ["Built-in English dictionary", "Memory-mapped ~173,000-word trie lexicon with real-world frequencies", "7.4 MB (12.3%)", "3.3 MB"],
+      ["Compiled app icons", "Pre-rendered light, dark, tinted, and Liquid Glass icon layers, thinned per device by the App Store", "6.4 MB (10.6%)", "6.3 MB"],
+      ["All compiled Swift code", "Container app, keyboard extension, and shared engine; zero third-party SDKs", "3.1 MB (5.1%)", "1.3 MB"],
+      ["Swipe gesture encoder", "0.64M-parameter ConvNeXt CTC Core ML swipe model", "1.4 MB (2.3%)", "1.2 MB"],
+      ["Emoji, filters & notices", "Offline emoji search catalog, optional tie-break word list, licenses, and code signatures", "0.3 MB (0.5%)", "0.1 MB"]
+    ],
+    "total_label": "Total (pre-thinning)",
+    "total_installed": "59.8 MB (100%)",
+    "total_download": "45.4 MB",
+    "size_p2": "iOS memory-maps the compiled Core ML weights, binary vocabulary, trie dictionary, and n-gram table directly from disk as clean read-only pages, keeping the keyboard extension’s active RAM footprint light despite bundling ~50 MB of offline language data."
+  },
+  "cursive_privacy": {
+    "title": "Cursive Privacy Policy — Accent Research",
+    "description": "Cursive collects no data. Everything it keeps stays on your device.",
+    "h1": "Cursive privacy policy",
+    "updated": "Last updated 23 December 2026. Accent Research LLC (“we”) publishes Cursive.",
+    "lead": "<strong>Cursive collects no data.</strong> Nothing you type, and nothing about how you use the app, is sent to us or to anyone else.",
+    "net_h2": "No network access",
+    "net_p1": "The Cursive keyboard never asks for <strong>Full Access</strong>, so iOS prevents it from using the network. The Cursive app contains no custom networking code: no analytics, no crash reporting, no ads, no tracking, no third-party SDKs, and no custom servers. English (<code>en-US</code>) and the core models are built into the app; the app’s only network activity is optional, strictly on-demand downloads of Apple-hosted language packs when you explicitly tap <strong>Download</strong> in <strong>Settings → Languages</strong>. Cursive’s source code — including the build check that forbids general networking APIs — is open under the Apache License 2.0 on <a href=\"https://github.com/accent-research/cursive\">GitHub</a>.",
+    "net_p2": "In password fields iOS uses its own keyboard, so Cursive never sees them.",
+    "stays_h2": "What stays on your device",
+    "stays_items": [
+      "<strong>Settings and themes</strong> you choose in the app.",
+      "<strong>Your personal dictionary</strong>: words you add or import yourself.",
+      "<strong>Dictionary packs</strong>: word lists you import from Files and compile in the app for the keyboard to read.",
+      "<strong>Language packs</strong>: static dictionary and context files you choose to download on demand from Apple in <strong>Settings → Languages</strong> (excluded from backups; nothing typed or personal).",
+      "<strong>Learned words</strong> (on by default, can be turned off): words you finish typing and how often you use them, never sentences. Optional <strong>word pairs</strong> (off by default) keep which word you used right after which, never more than two words together. Nothing is learned in private mode or in fields an app marks as sensitive, such as passwords, codes, card numbers, email addresses and web addresses.",
+      "<strong>Recent emoji</strong> you picked in the keyboard."
+    ],
+    "stays_p1": "The shapes of your swipes are not stored. While the keyboard is open, the words before the cursor — and, while learning is on, a short count of recent words and optional word pairs from the current text field — are held only in memory to rank suggestions and corrections, and are cleared when you switch fields, turn on private mode, delete learned data, or close the keyboard. While <strong>Automatic correction</strong> is on (on by default, and switchable off at any time in the app), tap positions for the current word and one-word look-back are likewise held only in memory and dropped as soon as the word finishes or you move the cursor, switch fields, or close the keyboard.",
+    "stays_p2": "While active, the keyboard also reads your Contacts names and iOS System Text Replacement shortcuts from iOS (<code>UILexicon</code>) without Full Access. Both stay strictly in memory for the current keyboard session and are never written to disk.",
+    "backups_h2": "Backups",
+    "backups_p": "Settings, themes, your personal dictionary and any dictionary packs you imported are included in your iPhone and iPad backups like any app’s settings. Optional downloaded language packs are excluded from backups because they can be re-downloaded from Apple anytime. Learned words, word pairs and recent emoji are kept out of backups unless you turn on <strong>Include in device backups</strong>. iCloud Backup is end-to-end encrypted only with Advanced Data Protection turned on; otherwise Apple holds the keys. Turn that option on only if your backups are end-to-end encrypted.",
+    "control_h2": "Your control",
+    "control_p": "You can see, switch off and delete what Cursive has learned, in the app or in the keyboard’s settings. Deleting the app removes everything it stored on the device.",
+    "children_h2": "Children",
+    "children_p": "Cursive collects no information from anyone, including children.",
+    "changes_h2": "Changes",
+    "changes_p": "If this policy changes, the new version will be posted on this page with a new date. We don’t plan to ever collect data.",
+    "contact_h2": "Contact"
+  },
+  "support": {
+    "title": "Cursive Support — Accent Research",
+    "description": "Setup steps, common questions, and support for Cursive Swipe Keyboard on iPhone and iPad.",
+    "h1": "Support",
+    "intro": "Questions, problems or ideas about Cursive: email <a href=\"mailto:support@accentresearch.dev\">support@accentresearch.dev</a> or <a href=\"https://github.com/accent-research/cursive/issues\">open an issue on GitHub</a>. Please include your device model and iOS version.",
+    "setup_h2": "Setting up the keyboard",
+    "setup_steps": [
+      "In the Cursive app, tap <strong>Open Cursive in Settings → Keyboards</strong> and turn on <strong>Cursive</strong> (or open <strong>Settings → General → Keyboard → Keyboards → Add New Keyboard…</strong> and choose <strong>Cursive</strong>).",
+      "In any text field, hold the globe key and pick Cursive."
+    ],
+    "setup_p": "Cursive doesn’t need Full Access, and iOS won’t offer that switch for it.",
+    "faq_h2": "Common questions",
+    "q1": "<strong>Why does Apple’s keyboard appear in some fields?</strong> iOS always uses its own keyboard for passwords and phone-number fields.",
+    "q2": "<strong>How do I delete what Cursive learned?</strong> In the Cursive app open <strong>Learning → Delete learned data</strong>, or use <strong>Delete all learned data</strong> in the keyboard’s settings."
+  },
+  "hydroponics": {
+    "title": "Hydroponic control — Accent Research",
+    "description": "An automated hydroponic control system that runs on the farm’s own network.",
+    "h1": "Hydroponic control",
+    "lead": "An automated control system for hydroponic growing that runs on the farm’s own network, with no cloud service.",
+    "p1": "It samples each grow zone’s water, works out what it needs, and doses nutrients and pH correction to bring it back on target. It keeps reservoirs at their set levels and runs fans, vents and lights in each grow area. The operator watches and adjusts everything from a web browser on any computer, tablet or phone on the farm’s network.",
+    "status": "In development, with a field trial planned at a commercial farm.",
+    "does_h2": "What it does",
+    "does_items": [
+      "<strong>Nutrients:</strong> draws a sample from each zone into a central sampling pot, measures pH, conductivity, temperature and dissolved oxygen, and doses each concentrate in turn. Part A and Part B stay separate until they reach the zone, so calcium doesn’t precipitate.",
+      "<strong>Water:</strong> keeps the central tank and each zone reservoir at their set levels, with a deadband so valves don’t chatter. Every valve is normally closed, so a power or network failure leaves the system closed rather than flooding or draining.",
+      "<strong>Environment:</strong> temperature, humidity, CO₂ and light in each grow area, with fans, vents and grow lights under the controller’s schedules.",
+      "<strong>Growing methods:</strong> NFT, deep water culture (still and running), ebb and flow, and Dutch buckets, chosen per zone, plus a seedling zone with gentler flows and lower nutrient targets.",
+      "<strong>Hygiene:</strong> purges the dosing line with water and air between zones, and sterilizes a zone between crops in separate chemical steps with a water purge between each."
+    ],
+    "built_h2": "How it’s built",
+    "built_items": [
+      "A Raspberry Pi 4 running Home Assistant, the widely used open-source automation platform, as the central controller.",
+      "Sensors, valves, pumps and lights on a Zigbee wireless mesh, so the facility needs no new signal wiring.",
+      "Our own sensors where off-the-shelf parts fall short, such as a non-contact capacitive sensor that tells water from air inside 3/8″ tubing, to confirm each dose and purge has arrived."
+    ]
+  },
+  "privacy": {
+    "title": "Privacy — Accent Research",
+    "description": "Privacy at Accent Research and on this website.",
+    "h1": "Privacy",
+    "apps_p": "<strong>Our apps:</strong> see the <a href=\"/cursive/privacy/\">Cursive privacy policy</a>. Cursive collects no data.",
+    "site_h2": "This website",
+    "site_p1": "This site is plain pages: no analytics, no tracking, and no scripts or cookies of our own. It is hosted by Cloudflare, which processes standard request information, such as IP addresses, to deliver and protect the site; we don’t use that information to identify or track visitors.",
+    "site_p2": "As part of operating and protecting the site, Cloudflare:",
+    "site_items": [
+      "may ask a visitor whose traffic looks automated to complete a check, and then sets a cookie (<code>cf_clearance</code>) recording that they passed.",
+      "asks browsers to report failed connections to the site to Cloudflare, so it can find network problems. Successful visits aren’t reported.",
+      "on some page loads, asks the browser to report which scripts the page runs, with the page’s address, so it can spot scripts that shouldn’t be there. These reports go to Cloudflare and don’t change what the page does."
+    ],
+    "email_h2": "Email",
+    "email_p": "If you email us, we use your message and address only to answer you.",
+    "contact_h2": "Contact"
+  }
+}

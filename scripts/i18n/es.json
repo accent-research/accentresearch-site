@@ -1,0 +1,240 @@
+{
+  "nav": {
+    "hydroponics": "Hidroponía",
+    "cursive": "Cursive",
+    "support": "Soporte",
+    "privacy": "Privacidad"
+  },
+  "footer": "© 2026 Accent Research LLC",
+  "common": {
+    "close": "Cerrar",
+    "app_store": "App Store",
+    "github": "GitHub",
+    "source_github": "Código fuente (GitHub)",
+    "about_cursive": "Acerca de Cursive",
+    "technical_details": "Detalles técnicos",
+    "privacy_policy": "Política de privacidad",
+    "cursive_privacy_policy": "Política de privacidad de Cursive",
+    "how_to": "Guía de uso",
+    "support": "Soporte"
+  },
+  "home": {
+    "title": "Accent Research — Software privado y sistemas locales",
+    "description": "Accent Research LLC desarrolla software y sistemas centrados en la privacidad que mantienen tus datos en tus propios dispositivos.",
+    "lead": "Accent Research LLC crea software y sistemas que mantienen tus datos en tus propios dispositivos.",
+    "hydro_h2": "Control hidropónico",
+    "hydro_p": "Un sistema automatizado para granjas hidropónicas que toma muestras, dosifica y controla el entorno de cultivo, funcionando en la propia red de la granja sin ningún servicio en la nube. En desarrollo.",
+    "hydro_link": "Acerca del sistema de control hidropónico",
+    "cursive_h2": "Cursive",
+    "cursive_p": "<strong>Cursive Swipe Keyboard</strong> es un teclado sin filtros y de código abierto para deslizar y pulsar en iPhone y iPad que nunca envía nada a ningún sitio (compra única de $2.99). Funciona con el acceso total desactivado, por lo que el propio iOS lo bloquea de la red.",
+    "contact_h2": "Contacto",
+    "contact_p": "Para obtener ayuda con Cursive, consulta <a href=\"/support/\">Soporte</a>. Para dudas sobre privacidad, consulta <a href=\"/privacy/\">Privacidad</a>."
+  },
+  "cursive": {
+    "title": "Cursive Swipe Keyboard — Teclado privado y sin censura para iOS",
+    "description": "Cursive es un teclado privado, sin censura y sin conexión para deslizar y pulsar en iPhone y iPad. Funciona sin acceso total, con cero telemetría y es de código abierto.",
+    "og_description": "Reconocimiento de deslizamiento con Core ML en el dispositivo y autocorrección de canal ruidoso controlable por el usuario que escribe lo que quieres decir. Funciona sin acceso total: cero acceso a la red, cero telemetría, código abierto.",
+    "og_image_alt": "Deslizando una palabra en Cursive Swipe Keyboard en iPhone en modo oscuro",
+    "ld_os": "iOS 26.0 o posterior, iPadOS 26.0 o posterior",
+    "lead": "Un teclado privado y sin censura para deslizar en iPhone y iPad que mantiene todo lo que escribes en tu dispositivo.",
+    "intro_p1": "Cursive funciona con el acceso total desactivado, por lo que el propio iOS lo bloquea de la red, y la app no contiene analíticas, anuncios, rastreo ni servidores propios (los paquetes de idiomas adicionales opcionales están alojados por Apple y se descargan estrictamente bajo demanda en <strong>Ajustes → Idiomas</strong>). Cada palabra de su diccionario conserva su frecuencia real sin <a href=\"https://swipeblocked.com\">listas ocultas de palabras o frases bloqueadas al deslizar</a> ni sustituciones silenciosas de lo que querías decir. El aprendizaje es opcional, visible y se puede borrar con un solo toque. Consulta <a href=\"/cursive/details/\">Detalles técnicos</a> para saber cómo funcionan los modelos en el dispositivo y el desglose de tamaño de la app.",
+    "intro_p2": "<a href=\"https://apps.apple.com/app/cursive-swipe/id6834829912\"><strong>Disponible en App Store</strong></a> para iPhone y iPad — compra única de $2.99. Sin suscripción, sin cuenta, sin nube, sin telemetría. <a href=\"https://github.com/accent-research/cursive\">Código abierto en GitHub</a> (Apache 2.0).",
+    "howto_summary": "Guía de uso",
+    "howto_enable_h3": "Activar el teclado",
+    "howto_enable_p": "Abre Cursive, toca <strong>Abrir Cursive en Ajustes → Teclados</strong> y activa <strong>Cursive</strong>; luego mantén pulsada la tecla del globo en cualquier campo de texto para cambiar a él (no hace falta ni se muestra el interruptor de Acceso total).",
+    "howto_swipe_h3": "Deslizar, poner mayúsculas y usar atajos",
+    "howto_swipe_p": "Desliza el dedo por las letras para escribir palabras (en distribuciones divididas o con <strong>Teclas → Deslizamiento con dos pulgares</strong>, ambos pulgares pueden continuar una misma palabra; el teclado numérico también se puede deslizar). Para poner mayúsculas, desliza desde la primera letra de una palabra hacia arriba hasta la barra de sugerencias y sigue deslizando — o levanta el dedo por encima de la fila superior para una sola letra mayúscula (practícalo en <strong>Desliza arriba para mayúsculas</strong>). Mantén pulsada y suelta <code>Q</code>–<code>P</code> para <code>1</code>–<code>0</code> u otras teclas para símbolos y acentos, arrastra la barra espaciadora para mover el cursor y usa los botones <code>https://</code>, <code>www.</code> y <code>.com</code>/<code>.org</code>/<code>.net</code> en las barras de direcciones web.",
+    "howto_tune_h3": "Ajustar correcciones, deshacer y filtrado de palabras",
+    "howto_tune_p": "Pulsa <strong>Retroceso</strong> una vez justo después de una corrección automática (o toca tu palabra original en la barra) para restaurarla y evitar esa corrección durante el resto de la sesión. Mantén pulsado <strong>Retroceso</strong> para seguir las eliminaciones desde el toque inicial y acelerar hacia el borrado de palabras completas (<strong>Teclas → Borrar palabras completas</strong>), con un botón <strong>Deshacer</strong> en la barra al soltar; si deslizas desde <strong>Retroceso</strong> sobre dos letras, el gesto se reinterpreta sin cortes como un deslizamiento. Los nombres propios inequívocos y las frases de 2 o 3 palabras se ponen en mayúscula automáticamente con precisión, y las sugerencias de escritura ofrecen completados por prefijo de familia de palabras incluso con errores tipográficos leves. Ajusta <strong>Escritura → Correcciones</strong> (<strong>Prudente</strong>, <strong>Equilibrado</strong>, <strong>Rápido</strong> o desactivado) y <strong>Aprendizaje → Palabras ofensivas</strong> (<strong>Menos insultos</strong> por defecto, <strong>Menos insultos y palabrotas</strong> o <strong>Sin filtro</strong>).",
+    "howto_langs_h3": "Idiomas y distribuciones",
+    "howto_langs_p": "El inglés (EE. UU.) viene integrado sin conexión. En <strong>Ajustes → Idiomas</strong>, descarga paquetes de idiomas opcionales alojados por Apple estrictamente bajo demanda para <strong>inglés (Reino Unido, Canadá, Australia)</strong>, <strong>español</strong>, <strong>francés (Francia, Canadá)</strong>, <strong>alemán</strong>, <strong>portugués</strong>, <strong>italiano</strong>, <strong>neerlandés</strong>, <strong>turco</strong>, <strong>polaco</strong>, <strong>sueco</strong>, <strong>noruego</strong>, <strong>danés</strong>, <strong>finés</strong>, <strong>checo</strong>, <strong>eslovaco</strong>, <strong>húngaro</strong>, <strong>rumano</strong>, <strong>catalán</strong>, <strong>indonesio</strong>, <strong>vietnamita</strong> y <strong>malayo</strong> (24 paquetes opcionales; excluidos de las copias de seguridad; nunca se descargan automáticamente). Cada idioma muestra únicamente sus distribuciones regionales y ergonómicas auténticas — 21 en total, incluidas <strong>QWERTY (Ñ)</strong>, <strong>Türkçe Q</strong>, <strong>Türkçe F</strong>, <strong>QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)</strong>, <strong>QWERTZ</strong>, <strong>QWERTZ (ÄÖÜ)</strong>, <strong>AZERTY</strong> (con <code>'</code>), <strong>BÉPO</strong>, <strong>Neo 2</strong>, <strong>Dvorak (DE)</strong>, <strong>Dvorak (Ñ)</strong> y <strong>Nativo</strong> — con puntuación según la plantilla de Apple (<code>¿</code>/<code>¡</code> en <code>123</code> y mediante pulsación larga en <code>V</code>/<code>B</code> en distribuciones de letras en español y catalán, dominios <code>.com</code> localizados y distinción turca entre <code>i</code>/<code>İ</code> e <code>ı</code>/<code>I</code>). Los menús de la app y del teclado están traducidos a 7 idiomas y siguen automáticamente el idioma activo (recurriendo al idioma de tu dispositivo si no está traducido).",
+    "howto_private_h3": "Modo privado",
+    "howto_private_items": [
+      "<strong>Qué es:</strong> pausa el aprendizaje de palabras y pares, deja de usar palabras aprendidas en la clasificación, desactiva la autocorrección y oculta de la barra de sugerencias los ecos de la palabra escrita, los completados, las predicciones de la siguiente palabra, los deslizamientos recuperados y los botones para deshacer. Tu <strong>Diccionario personal</strong> sigue funcionando. Mientras está activo, aparece un icono de ojo tachado junto al icono del menú en la barra superior.",
+      "<strong>Por qué existe:</strong> aunque Cursive funciona completamente sin conexión (<code>RequestsOpenAccess = NO</code>), es posible que no quieras que palabras sensibles, códigos o chats privados se añadan a tu lista local de palabras aprendidas ni se muestren en la barra donde alguien cercano pueda verlos.",
+      "<strong>Cuándo se activa:</strong> se enciende <strong>automáticamente</strong> en campos sensibles (contraseñas, códigos de un solo uso, números de tarjetas de crédito, nombres de usuario, correo electrónico, URL, campos numéricos o de teléfono y campos de búsqueda web; el propio iOS usa el teclado del sistema en los campos estándar de contraseña y teléfono). También puedes activarlo o desactivarlo <strong>manualmente</strong> en el menú de la barra superior del teclado, donde permanece activo entre campos hasta que lo apagues — útil en escritorio remoto, terminal o campos personalizados que las apps no marcan como sensibles."
+    ],
+    "howto_menu_h3": "El menú de la barra superior del teclado (reguladores / botón hamburguesa)",
+    "howto_menu_p": "Ubicado en la esquina superior derecha del teclado (superior izquierda si <strong>Teclas → Mano</strong> está configurado en <strong>Izquierda</strong>), mostrado como tres barras deslizantes horizontales.",
+    "howto_menu_items": [
+      "<strong>Por qué está separado de la app de Cursive:</strong> como Cursive funciona sin acceso total (<code>RequestsOpenAccess = NO</code>), iOS mantiene la extensión del teclado y la app de Cursive en entornos aislados separados. El teclado puede leer los ajustes de la app y tu Diccionario personal, pero no puede escribir en ellos — y la app no puede explorar directamente las listas de palabras aprendidas del teclado (solo puede poner en cola un borrado completo con <strong>Borrar datos aprendidos</strong>).",
+      "<strong>Qué controla:</strong> cambiar el idioma activo mediante el desplegable <strong>Idioma</strong> (cada idioma instalado aparece automáticamente cuando hay más de uno instalado); activar o desactivar el <strong>Modo privado</strong>; activar o desactivar el modo <strong>Con una mano</strong> en iPhone (vertical) o el <strong>Teclado dividido</strong> en iPad y teléfonos de pantalla ancha desplegados (anulando temporalmente el ajuste de la app hasta que lo cambies en la app); ocultar el teclado en iPhone; y gestionar las <strong>Palabras aprendidas</strong> almacenadas dentro del teclado (buscar con las propias teclas del teclado, ordenar de la A a la Z o por uso, olvidar palabras <strong>Deslizables</strong>, promover u olvidar palabras <strong>Aún no deslizables</strong>, restaurar palabras de <strong>Sugeridas menos</strong>, revisar <strong>Mis palabras añadidas</strong> y pulsar <strong>Escribir</strong> para llevarlas al Diccionario personal de la app, o <strong>Borrar todos los datos aprendidos</strong> en dos toques).",
+      "<strong>Qué no controla ni accede:</strong> ajustes globales de la app (tema, distribución de letras, nivel de autocorrección, preferencia de palabras ofensivas, háptica, altura del teclado, porcentaje de ancho con una mano e interruptores de aprendizaje) ni tu <strong>Diccionario personal</strong> o los <strong>Paquetes de diccionarios</strong> — cámbialos en la <strong>app de Cursive</strong>."
+    ],
+    "howto_dict_h3": "Gestionar tu diccionario personal",
+    "howto_dict_p": "Se encuentra en la <strong>app de Cursive → Aprendizaje → Diccionario personal</strong> (admite hasta <strong>10,000 palabras</strong>, siempre deslizable incluso en Modo privado, nunca se autocorrige y está disponible en el teclado de inmediato).",
+    "howto_dict_items": [
+      "<strong>Añadir palabras:</strong> toca <strong>Añadir palabras</strong> (<code>+</code>) e introduce palabras una por línea o separadas por espacios o comas (pon en mayúscula solo las palabras que deban mantenerse siempre en mayúscula, como los nombres propios). Para traer palabras sobre las que pulsaste <strong>Añadir “palabra”</strong> en la barra de sugerencias del teclado, abre <strong>Diccionario personal → Añadir palabras</strong>, luego abre el menú de la barra superior del teclado → <strong>Palabras aprendidas → Mis palabras añadidas → Escribir</strong> (toca antes cualquier palabra para omitirla) y pulsa <strong>Añadir</strong>.",
+      "<strong>Editar, buscar o eliminar:</strong> filtra con el campo de búsqueda, toca una palabra para editarla o eliminarla, desliza hacia la izquierda sobre una palabra para quitarla o toca <strong>Eliminar todas las palabras</strong> (exporta primero si quieres una copia de seguridad).",
+      "<strong>Importar y exportar mediante Archivos:</strong> <strong>Importar desde Archivos</strong> lee listas de palabras sin formato, listas de frecuencia, archivos de Android (AOSP, HeliBoard), Hunspell <code>.dic</code> y Gboard (incluso dentro de <code>.zip</code>, <code>.gz</code> y <code>.tar.gz</code>, hasta 200 MB) y muestra una vista previa de lo que se añadirá; <strong>Exportar a Archivos</strong> guarda un archivo de texto plano con una palabra por línea para copias de seguridad o cambios de dispositivo.",
+      "<strong>Diccionario integrado y Paquetes de diccionarios:</strong> desde la misma pantalla puedes buscar o desactivar palabras individuales del <strong>Diccionario integrado</strong> o consultar <strong>Dónde encontrar listas de palabras</strong>. Para listas de más de 10,000 palabras, compílalas en <strong>Aprendizaje → Paquetes de diccionarios</strong> sin límite de 10,000 palabras."
+    ],
+    "howto_width_h3": "Teclado más estrecho (con una mano) y distribuciones para iPad",
+    "howto_width_items": [
+      "<strong>iPhone (vertical):</strong> activa o desactiva el modo <strong>Con una mano</strong> desde el menú de la barra superior del teclado (el icono de una mano junto a Ocultar teclado) para estrechar las teclas hacia la mano elegida (<strong>Teclas → Mano</strong>, Izquierda o Derecha).",
+      "<strong>Ajustar el ancho:</strong> en la app de Cursive, en <strong>Teclas → Mano → Ancho con una mano</strong>, ajusta el teclado estrechado entre el <strong>65% y el 90%</strong> del ancho de la pantalla (por defecto <strong>80%</strong>, en pasos del 5%).",
+      "<strong>Cambiar de lado o volver al ancho completo:</strong> en el margen vacío junto a las teclas estrechadas, toca la flecha para mover las teclas al lado opuesto o toca el botón de expandir para volver al ancho completo.",
+      "<strong>iPad:</strong> elige <strong>Ancho completo</strong>, <strong>Compacto</strong> (un bloque centrado más estrecho con recorridos de deslizamiento más cortos) o <strong>Dividido</strong> (la mitad en cada borde para deslizar con dos pulgares) en <strong>Teclas → Teclas en iPad</strong>, con un atajo rápido de <strong>Dividido</strong> en el menú de la barra superior del teclado."
+    ],
+    "howto_layouts_h3": "Distribuciones, temas y comodidad motora",
+    "howto_layouts_p": "Cambia entre <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong> y <strong>ClearFlow</strong> en <strong>Teclas → Distribución</strong> (y aprende una distribución sin cambiar tu ajuste activo en <strong>Practicar deslizamiento</strong>). Personaliza las paletas claras y oscuras y Liquid Glass en <strong>Tema</strong>, o activa <strong>Mayúsculas fijas</strong>, <strong>123 fijo</strong>, <strong>Mostrar siempre teclas en mayúsculas</strong> y una mayor <strong>Distancia inicial de deslizamiento</strong> en <strong>Teclas</strong> y <strong>Deslizamiento</strong>.",
+    "features_summary": "Características",
+    "features_items": [
+      "<strong>Tus palabras, bajo tu control:</strong> la jerga y las palabras malsonantes conservan sus frecuencias reales sin listas de bloqueo ocultas; los insultos pierden por defecto en empates ajustados para evitar errores accidentales, y puedes cambiar a Sin filtro, degradar también las palabrotas, o sugerir menos o desactivar cualquier palabra individual.",
+      "<strong>Desliza o pulsa con vista previa en vivo:</strong> decodificación de deslizamiento con Core ML (entrenada con el conjunto público de deslizamientos de FUTO), desliza hacia arriba por encima de la fila superior para poner una palabra en mayúscula o insertar una sola mayúscula (con una guía interactiva en la app), alternativas en la barra de sugerencias y predicciones opcionales de la siguiente palabra.",
+      "<strong>Diccionario personal y paquetes de diccionarios:</strong> añade palabras con un toque, mantén tu diccionario personal o compila listas grandes de palabras desde Archivos sin límite de 10,000 palabras.",
+      "<strong>Contactos y reemplazos de texto en RAM:</strong> reconoce nombres de tus contactos y expande tus atajos de Reemplazo de texto de iOS sin acceso total ni escrituras en disco.",
+      "<strong>Aprendizaje opcional y modo privado:</strong> aprende palabras (y opcionalmente pares de palabras) en el dispositivo con protección contra errores tipográficos, se pausa en modo privado y nunca aprende en campos sensibles.",
+      "<strong>25 idiomas y 21 distribuciones con interfaz localizada:</strong> inglés (EE. UU.) integrado sin conexión más 24 paquetes opcionales bajo demanda alojados por Apple (inglés UK/CA/AU, español, francés FR/CA, alemán, portugués, italiano, neerlandés, turco, polaco, sueco, noruego, danés, finés, checo, eslovaco, húngaro, rumano, catalán, indonesio, vietnamita y malayo); 21 distribuciones regionales y ergonómicas incluyendo QWERTY, QWERTY (Ñ), Türkçe Q, Türkçe F, QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ), QWERTZ, QWERTZ (ÄÖÜ), AZERTY, BÉPO, Neo 2, Dvorak, Dvorak (DE), Dvorak (Ñ), Nativo, Colemak, Colemak-DH, Workman, además de KASROZ y ClearFlow con un juego que te ayuda a aprender nuevas distribuciones de teclado; puntuación según la plantilla de Apple y menús en 7 idiomas que siguen al idioma activo.",
+      "<strong>Diseñado para iPhone y iPad:</strong> modo con una mano en iPhone; teclados de ancho completo, compacto y dividido en iPad donde ambos pulgares pueden deslizar una palabra; paletas de colores totalmente personalizables, temas Claro/Oscuro y Liquid Glass.",
+      "<strong>Accesibilidad y opciones motoras:</strong> VoiceOver, Voice Control, Dynamic Type y texto en negrita, teclas siempre en mayúsculas, adaptación de alto contraste, Reducir movimiento, Mayúsculas fijas y 123 fijo, y distancia inicial de deslizamiento ajustable."
+    ],
+    "screenshots_summary": "Capturas de pantalla",
+    "shot_swiping_alt": "Deslizando una palabra en el campo Pruébalo, con la estela del deslizamiento sobre las teclas y alternativas encima",
+    "shot_practice_alt": "Practicando la distribución de deslizamiento KASROZ de cinco filas en el juego de palabras contrarreloj, con las teclas de la palabra resaltadas",
+    "shot_themes_alt": "Eligiendo un tema para el teclado, con Liquid Glass activado",
+    "shot_dictionary_alt": "Buscando en el diccionario integrado",
+    "shot_privacy_alt": "Resumen de privacidad de la pantalla Acerca de",
+    "faq_summary": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Requiere Cursive acceso total en iPhone o iPad?",
+        "a_html": "No. Cursive establece <code>RequestsOpenAccess = NO</code>, por lo que el propio iOS impide que la extensión del teclado use la red y ni siquiera muestra el interruptor “Permitir acceso total” en Ajustes.",
+        "a_text": "No. Cursive establece RequestsOpenAccess en NO, por lo que el propio iOS impide que la extensión del teclado use la red y ni siquiera muestra el interruptor Permitir acceso total en Ajustes."
+      },
+      {
+        "q": "¿Censura Cursive palabrotas o bloquea frases al deslizar?",
+        "a_html": "No. Todas las palabras de su diccionario integrado de ~173,000 palabras siguen siendo deslizables con su frecuencia real, incluidas jerga y palabrotas, sin listas ocultas de palabras o frases bloqueadas. Los insultos pierden por defecto en empates ajustados para evitar errores accidentales con teclas vecinas, y puedes cambiar a Sin filtro, degradar también las palabrotas, o sugerir menos o desactivar cualquier palabra individual en cualquier momento.",
+        "a_text": "No. Todas las palabras de su diccionario integrado de ~173,000 palabras siguen siendo deslizables con su frecuencia real, incluidas jerga y palabrotas, sin listas ocultas de palabras o frases bloqueadas. Los insultos pierden por defecto en empates ajustados para evitar errores accidentales con teclas vecinas, y puedes cambiar a Sin filtro, degradar también las palabrotas, o sugerir menos o desactivar cualquier palabra individual en cualquier momento."
+      },
+      {
+        "q": "¿Cómo evita la autocorrección de Cursive cambiar lo que quiero decir?",
+        "a_html": "La corrección automática está activada por defecto en Equilibrado y es totalmente controlable por el usuario (Prudente, Equilibrado, Rápido o desactivada). Su modelo de canal ruidoso pondera las posiciones táctiles 2D y la calibración táctil de sesión en memoria frente a hasta 16 palabras anteriores del contexto de la frase, revisa una palabra previa con una mirada atrás de dos turnos cuando ayuda, y se retira de forma permanente ante cualquier corrección que deshagas con un solo retroceso.",
+        "a_text": "La corrección automática está activada por defecto en Equilibrado y es totalmente controlable por el usuario (Prudente, Equilibrado, Rápido o desactivada). Su modelo de canal ruidoso pondera las posiciones táctiles 2D y la calibración táctil de sesión en memoria frente a hasta 16 palabras anteriores del contexto de la frase, revisa una palabra previa con una mirada atrás de dos turnos cuando ayuda, y se retira de forma permanente ante cualquier corrección que deshagas con un solo retroceso."
+      },
+      {
+        "q": "¿Es Cursive una suscripción o una compra única?",
+        "a_html": "Cursive es una compra única de $2.99 USD en el App Store de Apple, sin suscripción, sin anuncios, sin cuenta y sin compras dentro de la app, y su código fuente es abierto bajo la licencia Apache 2.0 en GitHub.",
+        "a_text": "Cursive es una compra única de $2.99 USD en el App Store de Apple, sin suscripción, sin anuncios, sin cuenta y sin compras dentro de la app, y su código fuente es abierto bajo la licencia Apache 2.0 en GitHub."
+      }
+    ]
+  },
+  "details": {
+    "title": "Detalles técnicos de Cursive — Accent Research",
+    "description": "Cómo funciona Cursive Swipe Keyboard en el dispositivo: modelos Core ML de deslizamiento y contexto, autocorrección de canal ruidoso, diagrama de procesamiento y desglose del tamaño de la app.",
+    "og_description": "Cómo Cursive convierte los deslizamientos y toques en texto localmente en tu iPhone o iPad, y qué compone el paquete de la app.",
+    "h1": "Detalles técnicos de Cursive",
+    "lead": "Cómo Cursive convierte los deslizamientos y toques en texto localmente en tu iPhone o iPad, y qué compone el paquete de la app.",
+    "how_summary": "Cómo funciona Cursive",
+    "how_p": "Todo se ejecuta localmente en tu iPhone o iPad en milisegundos, con el teclado fuera del hilo principal para que las teclas sigan respondiendo con fluidez:",
+    "how_items": [
+      "<strong>Modelos Core ML en el dispositivo:</strong> un codificador de deslizamiento de 0.64M de parámetros transforma el trazo de tu dedo en probabilidades de letras, y un transformer de contexto de frase de 11.6M de parámetros (combinado con una tabla de n-gramas) puntúa los candidatos frente a hasta 16 palabras anteriores.",
+      "<strong>Autocorrección de canal ruidoso controlable por el usuario:</strong> activada por defecto en Equilibrado (ajustable a Prudente, Rápido o desactivada), pondera las posiciones táctiles 2D frente al contexto de la frase, puede revisar una palabra anterior cuando la siguiente la aclara, y se retira de forma permanente si deshaces una corrección con un retroceso.",
+      "<strong>Diccionarios y contexto en memoria:</strong> un diccionario integrado sin filtros de ~173,000 palabras, tu Diccionario personal, paquetes de diccionarios compilados desde Archivos y los nombres de tus Contactos y Reemplazos de texto de iOS mantenidos estrictamente en memoria.",
+      "<strong>Privacidad por diseño:</strong> Cursive establece <code>RequestsOpenAccess = NO</code>, por lo que iOS bloquea el acceso a la red de la extensión del teclado y no muestra el interruptor “Permitir acceso total” en Ajustes, y las comprobaciones de compilación de CI prohíben las APIs de red."
+    ],
+    "diagram_alt": "Diagrama de bloques que muestra cómo Cursive convierte un deslizamiento o una palabra tecleada en texto",
+    "size_summary": "Desglose del tamaño de la app",
+    "size_p1": "Cursive incluye los modelos principales y el diccionario en inglés (<code>en-US</code>) dentro de la app base para que el inglés funcione sin conexión desde el primer momento; los paquetes de idiomas adicionales opcionales están alojados por Apple (Managed Background Assets) y se descargan estrictamente bajo demanda en <strong>Ajustes → Idiomas</strong> (excluidos de las copias de seguridad). Antes del adelgazamiento por dispositivo del App Store, el paquete base <code>arm64</code> instalado ocupa <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> de descarga comprimida): alrededor de un <strong>84%</strong> de datos de idioma y gestos sin conexión y <strong>3.1 MB</strong> de código Swift compilado sin ningún framework de terceros.",
+    "th_component": "Componente",
+    "th_installed": "Instalado",
+    "th_download": "Descarga",
+    "rows": [
+      ["Modelo neuronal de contexto", "Transformer Core ML de 11.6M de parámetros y 256×4 en fp16 y vocabulario binario de 32,768 palabras", "24.2 MB (40.4%)", "21.8 MB"],
+      ["Tabla de contexto de 3-gramas", "Tabla local de n-gramas con retroceso combinada con el modelo neuronal", "17.2 MB (28.7%)", "11.5 MB"],
+      ["Diccionario integrado en inglés", "Léxico en trie de ~173,000 palabras mapeado en memoria con frecuencias reales", "7.4 MB (12.3%)", "3.3 MB"],
+      ["Iconos compilados de la app", "Capas de iconos prerenderizadas claro, oscuro, tintado y Liquid Glass, reducidas por dispositivo en el App Store", "6.4 MB (10.6%)", "6.3 MB"],
+      ["Todo el código Swift compilado", "App contenedora, extensión del teclado y motor compartido; cero SDKs de terceros", "3.1 MB (5.1%)", "1.3 MB"],
+      ["Codificador de gestos de deslizamiento", "Modelo de deslizamiento Core ML ConvNeXt CTC de 0.64M de parámetros", "1.4 MB (2.3%)", "1.2 MB"],
+      ["Emojis, filtros y avisos", "Catálogo de búsqueda de emojis sin conexión, lista opcional de desempate, licencias y firmas de código", "0.3 MB (0.5%)", "0.1 MB"]
+    ],
+    "total_label": "Total (antes del adelgazamiento)",
+    "total_installed": "59.8 MB (100%)",
+    "total_download": "45.4 MB",
+    "size_p2": "iOS mapea en memoria los pesos compilados de Core ML, el vocabulario binario, el diccionario trie y la tabla de n-gramas directamente desde el disco como páginas limpias de solo lectura, manteniendo ligero el uso activo de RAM de la extensión del teclado a pesar de incluir ~50 MB de datos lingüísticos sin conexión."
+  },
+  "cursive_privacy": {
+    "title": "Política de privacidad de Cursive — Accent Research",
+    "description": "Cursive no recopila ningún dato. Todo lo que guarda permanece en tu dispositivo.",
+    "h1": "Política de privacidad de Cursive",
+    "updated": "Última actualización: 23 de diciembre de 2026. Accent Research LLC (“nosotros”) publica Cursive.",
+    "lead": "<strong>Cursive no recopila ningún dato.</strong> Nada de lo que escribes, ni nada sobre cómo usas la app, se nos envía a nosotros ni a nadie más.",
+    "net_h2": "Sin acceso a la red",
+    "net_p1": "El teclado Cursive nunca solicita <strong>Acceso total</strong>, por lo que iOS le impide usar la red. La app de Cursive no contiene código de red propio: sin analíticas, sin informes de fallos, sin anuncios, sin rastreo, sin SDKs de terceros y sin servidores propios. El inglés (<code>en-US</code>) y los modelos principales están integrados en la app; la única actividad de red de la app son descargas opcionales y estrictamente bajo demanda de paquetes de idiomas alojados por Apple cuando tocas explícitamente <strong>Descargar</strong> en <strong>Ajustes → Idiomas</strong>. El código fuente de Cursive — incluida la comprobación de compilación que prohíbe las APIs generales de red — es abierto bajo la licencia Apache 2.0 en <a href=\"https://github.com/accent-research/cursive\">GitHub</a>.",
+    "net_p2": "En campos de contraseña, iOS usa su propio teclado, por lo que Cursive nunca los ve.",
+    "stays_h2": "Qué permanece en tu dispositivo",
+    "stays_items": [
+      "<strong>Ajustes y temas</strong> que eliges en la app.",
+      "<strong>Tu diccionario personal</strong>: palabras que añades o importas tú mismo.",
+      "<strong>Paquetes de diccionarios</strong>: listas de palabras que importas desde Archivos y compilas en la app para que el teclado las lea.",
+      "<strong>Paquetes de idiomas</strong>: archivos estáticos de diccionario y contexto que eliges descargar bajo demanda desde Apple en <strong>Ajustes → Idiomas</strong> (excluidos de las copias de seguridad; nada escrito ni personal).",
+      "<strong>Palabras aprendidas</strong> (activado por defecto, se puede desactivar): palabras que terminas de escribir y la frecuencia con que las usas, nunca frases. Los <strong>pares de palabras</strong> opcionales (desactivados por defecto) guardan qué palabra usaste justo después de cuál, nunca más de dos palabras juntas. No se aprende nada en modo privado ni en campos que una app marca como sensibles, como contraseñas, códigos, números de tarjeta, direcciones de correo electrónico y direcciones web.",
+      "<strong>Emojis recientes</strong> que elegiste en el teclado."
+    ],
+    "stays_p1": "Las formas de tus deslizamientos no se almacenan. Mientras el teclado está abierto, las palabras anteriores al cursor — y, mientras el aprendizaje está activado, un breve recuento de palabras recientes y pares de palabras opcionales del campo de texto actual — se mantienen solo en memoria para clasificar sugerencias y correcciones, y se borran cuando cambias de campo, activas el modo privado, borras los datos aprendidos o cierras el teclado. Mientras <strong>Corrección automática</strong> está activada (activada por defecto y desactivable en cualquier momento en la app), las posiciones de toque de la palabra actual y una mirada atrás de una palabra también se mantienen solo en memoria y se descartan en cuanto termina la palabra o mueves el cursor, cambias de campo o cierras el teclado.",
+    "stays_p2": "Mientras está activo, el teclado también lee los nombres de tus Contactos y los atajos de Reemplazo de texto del sistema de iOS desde iOS (<code>UILexicon</code>) sin Acceso total. Ambos permanecen estrictamente en memoria durante la sesión actual del teclado y nunca se escriben en disco.",
+    "backups_h2": "Copias de seguridad",
+    "backups_p": "Los ajustes, temas, tu diccionario personal y cualquier paquete de diccionarios que hayas importado se incluyen en las copias de seguridad de tu iPhone y iPad como los ajustes de cualquier app. Los paquetes de idiomas descargados opcionalmente se excluyen de las copias de seguridad porque se pueden volver a descargar de Apple en cualquier momento. Las palabras aprendidas, los pares de palabras y los emojis recientes quedan fuera de las copias de seguridad a menos que actives <strong>Incluir en copias de seguridad del dispositivo</strong>. La copia de seguridad en iCloud solo está cifrada de extremo a extremo con la Protección avanzada de datos activada; de lo contrario, Apple conserva las claves. Activa esa opción únicamente si tus copias de seguridad están cifradas de extremo a extremo.",
+    "control_h2": "Tu control",
+    "control_p": "Puedes ver, desactivar y borrar lo que Cursive ha aprendido, en la app o en los ajustes del teclado. Eliminar la app borra todo lo que almacenaba en el dispositivo.",
+    "children_h2": "Menores",
+    "children_p": "Cursive no recopila información de nadie, incluidos los menores.",
+    "changes_h2": "Cambios",
+    "changes_p": "Si esta política cambia, la nueva versión se publicará en esta página con una nueva fecha. No tenemos previsto recopilar datos nunca.",
+    "contact_h2": "Contacto"
+  },
+  "support": {
+    "title": "Soporte de Cursive — Accent Research",
+    "description": "Pasos de configuración, preguntas frecuentes y soporte para Cursive Swipe Keyboard en iPhone y iPad.",
+    "h1": "Soporte",
+    "intro": "Dudas, problemas o ideas sobre Cursive: escribe a <a href=\"mailto:support@accentresearch.dev\">support@accentresearch.dev</a> o <a href=\"https://github.com/accent-research/cursive/issues\">abre una incidencia en GitHub</a>. Por favor, incluye el modelo de tu dispositivo y la versión de iOS.",
+    "setup_h2": "Configurar el teclado",
+    "setup_steps": [
+      "En la app de Cursive, toca <strong>Abrir Cursive en Ajustes → Teclados</strong> y activa <strong>Cursive</strong> (o abre <strong>Ajustes → General → Teclado → Teclados → Añadir nuevo teclado…</strong> y elige <strong>Cursive</strong>).",
+      "En cualquier campo de texto, mantén pulsada la tecla del globo y selecciona Cursive."
+    ],
+    "setup_p": "Cursive no necesita Acceso total, e iOS no mostrará ese interruptor para él.",
+    "faq_h2": "Preguntas frecuentes",
+    "q1": "<strong>¿Por qué aparece el teclado de Apple en algunos campos?</strong> iOS siempre usa su propio teclado para campos de contraseñas y números de teléfono.",
+    "q2": "<strong>¿Cómo borro lo que ha aprendido Cursive?</strong> En la app de Cursive abre <strong>Aprendizaje → Borrar datos aprendidos</strong>, o usa <strong>Borrar todos los datos aprendidos</strong> en los ajustes del teclado."
+  },
+  "hydroponics": {
+    "title": "Control hidropónico — Accent Research",
+    "description": "Un sistema automatizado de control hidropónico que funciona en la propia red de la granja.",
+    "h1": "Control hidropónico",
+    "lead": "Un sistema de control automatizado para cultivo hidropónico que funciona en la propia red de la granja, sin ningún servicio en la nube.",
+    "p1": "Toma muestras del agua de cada zona de cultivo, calcula lo que necesita y dosifica nutrientes y corrección de pH para devolverla al valor objetivo. Mantiene los depósitos en sus niveles fijados y controla ventiladores, compuertas de ventilación y luces en cada área de cultivo. El operador supervisa y ajusta todo desde un navegador web en cualquier ordenador, tableta o teléfono conectado a la red de la granja.",
+    "status": "En desarrollo, con una prueba de campo prevista en una granja comercial.",
+    "does_h2": "Qué hace",
+    "does_items": [
+      "<strong>Nutrientes:</strong> extrae una muestra de cada zona hacia un depósito central de muestreo, mide pH, conductividad, temperatura y oxígeno disuelto, y dosifica cada concentrado por turno. La Parte A y la Parte B se mantienen separadas hasta llegar a la zona, para que el calcio no precipite.",
+      "<strong>Agua:</strong> mantiene el tanque central y el depósito de cada zona en sus niveles fijados, con una banda muerta para que las válvulas no oscilen. Todas las válvulas son normalmente cerradas, de modo que un corte de energía o de red deja el sistema cerrado en lugar de inundar o vaciar.",
+      "<strong>Entorno:</strong> temperatura, humedad, CO₂ e iluminación en cada área de cultivo, con ventiladores, compuertas y luces de cultivo bajo las programaciones del controlador.",
+      "<strong>Métodos de cultivo:</strong> NFT, cultivo en aguas profundas (estático y recirculante), flujo y reflujo y cubos holandeses, elegidos por zona, además de una zona de plántulas con caudales más suaves y objetivos de nutrientes más bajos.",
+      "<strong>Higiene:</strong> purga la línea de dosificación con agua y aire entre zonas, y esteriliza una zona entre cosechas en pasos químicos separados con una purga de agua entre cada uno."
+    ],
+    "built_h2": "Cómo está construido",
+    "built_items": [
+      "Una Raspberry Pi 4 ejecutando Home Assistant, la extendida plataforma de automatización de código abierto, como controlador central.",
+      "Sensores, válvulas, bombas y luces sobre una malla inalámbrica Zigbee, de modo que la instalación no necesita nuevo cableado de señal.",
+      "Nuestros propios sensores donde los componentes comerciales se quedan cortos, como un sensor capacitivo sin contacto que distingue agua de aire dentro de tubos de 3/8″, para confirmar que cada dosis y purga ha llegado."
+    ]
+  },
+  "privacy": {
+    "title": "Privacidad — Accent Research",
+    "description": "La privacidad en Accent Research y en este sitio web.",
+    "h1": "Privacidad",
+    "apps_p": "<strong>Nuestras apps:</strong> consulta la <a href=\"/cursive/privacy/\">Política de privacidad de Cursive</a>. Cursive no recopila ningún dato.",
+    "site_h2": "Este sitio web",
+    "site_p1": "Este sitio consta de páginas estáticas sencillas: sin analíticas, sin rastreo y sin scripts ni cookies propias. Está alojado en Cloudflare, que procesa información estándar de las solicitudes, como las direcciones IP, para entregar y proteger el sitio; no usamos esa información para identificar ni rastrear a los visitantes.",
+    "site_p2": "Como parte de la operación y protección del sitio, Cloudflare:",
+    "site_items": [
+      "puede pedir a un visitante cuyo tráfico parezca automatizado que complete una verificación y luego establece una cookie (<code>cf_clearance</code>) que registra que la superó.",
+      "pide a los navegadores que informen a Cloudflare de las conexiones fallidas al sitio, para poder detectar problemas de red. Las visitas exitosas no se reportan.",
+      "en algunas cargas de página, pide al navegador que informe qué scripts ejecuta la página, junto con la dirección de la página, para detectar scripts que no deberían estar ahí. Estos informes van a Cloudflare y no cambian lo que hace la página."
+    ],
+    "email_h2": "Correo electrónico",
+    "email_p": "Si nos envías un correo electrónico, usamos tu mensaje y tu dirección únicamente para responderte.",
+    "contact_h2": "Contacto"
+  }
+}

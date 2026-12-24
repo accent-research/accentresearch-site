@@ -32,6 +32,9 @@ REQUIRED_PAGES = [
     PUBLIC / "style.css",
 ]
 
+SITE_LOCALES = ("en", "ar", "de", "es", "fr", "it", "ko", "nl", "pl", "pt", "ru", "tr", "uk")
+EXPECTED_HREFLANGS = set(SITE_LOCALES) | {"x-default"}
+
 ALLOWED_PUBLIC_SUFFIXES = {".html", ".css", ".png", ".svg", ".ico", ".webp", ".txt", ".xml"}
 VOID_ELEMENTS = {
     "area", "base", "br", "col", "embed", "hr", "img", "input",
@@ -62,6 +65,7 @@ class StrictSiteHTMLParser(HTMLParser):
         self.in_json_ld = False
         self.json_ld_chunks: list[str] = []
         self.canonical_hrefs: list[tuple[str, int]] = []
+        self.alternate_links: list[tuple[str, str, int]] = []
         self.stack: list[tuple[str, int]] = []
         self.links: list[tuple[str, str, int]] = []
 
@@ -106,8 +110,15 @@ class StrictSiteHTMLParser(HTMLParser):
             self.in_title = True
 
         is_canonical = lower == "link" and attr_map.get("rel", "").lower() == "canonical"
+        is_alternate_hreflang = (
+            lower == "link"
+            and attr_map.get("rel", "").lower() == "alternate"
+            and "hreflang" in attr_map
+        )
         if is_canonical:
             self.canonical_hrefs.append((attr_map.get("href", ""), line))
+        elif is_alternate_hreflang:
+            self.alternate_links.append((attr_map.get("hreflang", ""), attr_map.get("href", ""), line))
         else:
             for url_attr in ("href", "src"):
                 if url_attr in attr_map:
@@ -248,6 +259,21 @@ def check_html_and_links(errors: list[str]) -> None:
                 errors.append(
                     f"{rel}: expected canonical {expected_canonical!r}, found {[href for href, _ in parser.canonical_hrefs]!r}"
                 )
+            seen_hreflangs: set[str] = set()
+            for hreflang, alt_href, alt_line in parser.alternate_links:
+                if hreflang in seen_hreflangs:
+                    errors.append(f"{rel}:{alt_line}: duplicate alternate hreflang {hreflang!r}")
+                seen_hreflangs.add(hreflang)
+                if not alt_href.startswith("https://accentresearch.dev/"):
+                    errors.append(f"{rel}:{alt_line}: unexpected alternate href {alt_href!r}")
+                else:
+                    path_part = "/" + alt_href.removeprefix("https://accentresearch.dev/")
+                    if not resolve_internal_target(path_part):
+                        errors.append(f"{rel}:{alt_line}: broken alternate target {alt_href!r}")
+            if seen_hreflangs != EXPECTED_HREFLANGS:
+                missing_hl = sorted(EXPECTED_HREFLANGS - seen_hreflangs)
+                extra_hl = sorted(seen_hreflangs - EXPECTED_HREFLANGS)
+                errors.append(f"{rel}: hreflang mismatch missing={missing_hl} extra={extra_hl}")
 
         for tag, target, line in parser.links:
             lower_target = target.lower().strip()

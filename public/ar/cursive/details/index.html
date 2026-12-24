@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>التفاصيل التقنية لـ Cursive — Accent Research</title>
+<meta name="description" content="كيف تعمل Cursive Swipe Keyboard على الجهاز: نماذج Core ML للسحب والسياق، والتصحيح التلقائي بنموذج القناة المشوّشة، ومخطط المعالجة، وتفصيل حجم ملفات التطبيق.">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="التفاصيل التقنية لـ Cursive — Accent Research">
+<meta property="og:description" content="كيف تحوّل Cursive السحبات والنقرات إلى نص محليًا على جهاز iPhone أو iPad، وممّ تتكون حزمة التطبيق.">
+<meta property="og:url" content="https://accentresearch.dev/ar/cursive/details/">
+<link rel="canonical" href="https://accentresearch.dev/ar/cursive/details/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/ar/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/ar/hydroponics/">الزراعة المائية</a><a href="/ar/cursive/">Cursive</a><a href="/ar/support/">الدعم</a><a href="/ar/privacy/">الخصوصية</a></nav>
+  <details class="lang-picker"><summary>العربية</summary><div class="lang-menu"><a href="/cursive/details/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/details/" hreflang="ar" lang="ar" dir="rtl" aria-current="page">العربية</a><a href="/de/cursive/details/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/details/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/details/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/cursive/details/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/cursive/details/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/details/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/details/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/details/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/details/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/cursive/details/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/details/" hreflang="uk" lang="uk" dir="ltr">Українська</a></div></details>
+</header>
+<main>
+<h1>التفاصيل التقنية لـ Cursive</h1>
+<p class="lead">كيف تحوّل Cursive السحبات والنقرات إلى نص محليًا على جهاز iPhone أو iPad، وممّ تتكون حزمة التطبيق.</p>
+
+<details class="section" id="how-it-works">
+<summary><h2>كيف تعمل Cursive</h2></summary>
+<div class="section-body">
+<p>يعمل كل شيء محليًا على جهاز iPhone أو iPad خلال أجزاء من الثانية، مع تشغيل لوحة المفاتيح خارج الخيط الرئيسي لتبقى المفاتيح سريعة الاستجابة:</p>
+<ul>
+  <li><strong>نماذج Core ML على الجهاز:</strong> يحوّل مُرمِّز سحب بعدد 0.64M معلمة مسار إصبعك إلى احتمالات للأحرف، ويُقيّم محوّل سياق جملة بعدد 11.6M معلمة (ممزوج مع جدول n-gram) المرشحين مقابل ما يصل إلى 16 كلمة سابقة.</li>
+  <li><strong>تصحيح تلقائي بنموذج القناة المشوّشة قابل لضبط المستخدم:</strong> مفعّل افتراضيًا على «متوازن» (قابل للضبط إلى «حذر» أو «مُبادر» أو الإيقاف)، يزن مواضع النقر ثنائية الأبعاد مقابل سياق الجملة، ويمكنه مراجعة كلمة سابقة عندما توضّحها الكلمة التالية، ويتراجع نهائيًا إذا ألغيت تصحيحًا بضغطة مسافة للخلف واحدة.</li>
+  <li><strong>القواميس والسياق في الذاكرة:</strong> قاموس مدمج غير مصفّى يضم ~173,000 كلمة، وقاموسك الشخصي، وحزم قواميس الملفات المجمّعة، وأسماء جهات اتصالك واختصارات استبدال النصوص في iOS المحفوظة في الذاكرة حصرًا.</li>
+  <li><strong>الخصوصية بالتصميم:</strong> تضبط Cursive القيمة <code>RequestsOpenAccess = NO</code>، لذا يحظر iOS امتداد لوحة المفاتيح من الشبكة ولا يعرض مفتاح «السماح بالوصول الكامل» في الإعدادات، كما تمنع فحوصات البناء في التكامل المستمر (CI) واجهات برمجة الشبكات.</li>
+</ul>
+<div class="diagram">
+  <button type="button" popovertarget="diagram-processing-chain"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img src="/cursive/media/processing-chain.svg" alt="مخطط كتلي يوضح كيف تحوّل Cursive السحبة أو الكلمة المكتوبة إلى نص" width="1400" height="802" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="إغلاق"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="app-size">
+<summary><h2>تفصيل حجم التطبيق</h2></summary>
+<div class="section-body">
+<p>تضمّن Cursive النماذج الأساسية وقاموس الإنجليزية (<code>en-US</code>) داخل التطبيق الأساسي كي تعمل الإنجليزية دون اتصال فورًا؛ وتستضيف Apple حزم اللغات الإضافية الاختيارية (الأصول الخلفية المُدارة) وتُنزَّل عند الطلب حصرًا في <strong>الإعدادات ← اللغات</strong> (ومستثناة من النسخ الاحتياطية). وقبل تقليص App Store حسب الجهاز، يبلغ حجم الحزمة الأساسية المثبّتة لمعمارية <code>arm64</code> ما قدره <strong>59.8 MB</strong> (نحو <strong>~45.4 MB</strong> تنزيلًا مضغوطًا) — نحو <strong>84%</strong> منها بيانات لغة وإيماءات تعمل دون اتصال و<strong>3.1 MB</strong> من شيفرة Swift المترجمة دون أي أطر عمل من جهات خارجية.</p>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">المكوّن</th>
+      <th class="num" scope="col">المثبّت</th>
+      <th class="num" scope="col">التنزيل</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>نموذج السياق العصبي</strong><br><span class="muted">محوّل Core ML بمعمارية 256×4 و11.6M معلمة بدقة fp16 ومفردات ثنائية من 32,768 كلمة</span></td>
+      <td class="num">24.2 MB (40.4%)</td>
+      <td class="num">21.8 MB</td>
+    </tr>
+    <tr>
+      <td><strong>جدول السياق الثلاثي (3-gram)</strong><br><span class="muted">جدول n-gram محلي بالتراجع مدمج مع النموذج العصبي</span></td>
+      <td class="num">17.2 MB (28.7%)</td>
+      <td class="num">11.5 MB</td>
+    </tr>
+    <tr>
+      <td><strong>قاموس الإنجليزية المدمج</strong><br><span class="muted">معجم شجري (trie) مربوط بالذاكرة يضم ~173,000 كلمة بتكراراتها الواقعية</span></td>
+      <td class="num">7.4 MB (12.3%)</td>
+      <td class="num">3.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>أيقونات التطبيق المترجمة</strong><br><span class="muted">طبقات أيقونات مُصيَّرة مسبقًا للوضع الفاتح والداكن والمُلوَّن وLiquid Glass، مقلّصة حسب الجهاز عبر App Store</span></td>
+      <td class="num">6.4 MB (10.6%)</td>
+      <td class="num">6.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>كامل شيفرة Swift المترجمة</strong><br><span class="muted">التطبيق الحاوي، وامتداد لوحة المفاتيح، والمحرّك المشترك؛ دون أي حزم برمجية من جهات خارجية</span></td>
+      <td class="num">3.1 MB (5.1%)</td>
+      <td class="num">1.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>مُرمِّز إيماءة السحب</strong><br><span class="muted">نموذج سحب ConvNeXt CTC في Core ML بعدد 0.64M معلمة</span></td>
+      <td class="num">1.4 MB (2.3%)</td>
+      <td class="num">1.2 MB</td>
+    </tr>
+    <tr>
+      <td><strong>الإيموجي والمرشّحات والإشعارات</strong><br><span class="muted">فهرس بحث الإيموجي دون اتصال، وقائمة كلمات اختيارية لكسر التعادل، والتراخيص، وتوقيعات الشيفرة</span></td>
+      <td class="num">0.3 MB (0.5%)</td>
+      <td class="num">0.1 MB</td>
+    </tr>
+    <tr class="total">
+      <td>الإجمالي (قبل التقليص)</td>
+      <td class="num">59.8 MB (100%)</td>
+      <td class="num">45.4 MB</td>
+    </tr>
+  </tbody>
+</table>
+<p>يقوم iOS بربط أوزان Core ML المترجمة والمفردات الثنائية والقاموس الشجري وجدول n-gram بالذاكرة مباشرةً من القرص كصفحات نظيفة للقراءة فقط، مما يُبقي استهلاك الذاكرة النشط (RAM) لامتداد لوحة المفاتيح خفيفًا رغم تضمين ~50 MB من بيانات اللغة غير المتصلة.</p>
+</div>
+</details>
+
+<p><a href="/ar/cursive/">حول Cursive</a> · <a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">الشيفرة المصدرية (GitHub)</a> · <a href="/ar/cursive/privacy/">سياسة الخصوصية</a> · <a href="/ar/support/">الدعم</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

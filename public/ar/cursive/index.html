@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursive Swipe Keyboard — لوحة مفاتيح خاصة وغير خاضعة للرقابة لنظام iOS</title>
+<meta name="description" content="Cursive هي لوحة مفاتيح خاصة وغير خاضعة للرقابة وتعمل دون اتصال بالإنترنت للكتابة بالسحب والنقر على iPhone وiPad. تعمل دون الوصول الكامل، مع انعدام التتبّع، ومفتوحة المصدر.">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="Cursive Swipe Keyboard — لوحة مفاتيح خاصة وغير خاضعة للرقابة لنظام iOS">
+<meta property="og:description" content="تعرّف على السحب عبر Core ML على الجهاز وتصحيح تلقائي بنموذج القناة المشوّشة قابل للضبط من المستخدم يكتب ما تقصده فعلًا. تعمل دون الوصول الكامل — دون أي اتصال بالشبكة، ودون تتبّع، ومفتوحة المصدر.">
+<meta property="og:url" content="https://accentresearch.dev/ar/cursive/">
+<meta property="og:image" content="https://accentresearch.dev/cursive/media/swiping-dark.webp">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="1304">
+<meta property="og:image:alt" content="سحب كلمة في Cursive Swipe Keyboard على iPhone في النمط الداكن">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "Cursive Swipe Keyboard",
+      "alternateName": "Cursive",
+      "url": "https://accentresearch.dev/ar/cursive/",
+      "inLanguage": "ar",
+      "downloadUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
+      "installUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
+      "operatingSystem": "iOS 26.0 أو أحدث، iPadOS 26.0 أو أحدث",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "1.2",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "isAccessibleForFree": false,
+      "image": "https://accentresearch.dev/cursive/media/swiping-dark.webp",
+      "description": "Cursive هي لوحة مفاتيح خاصة وغير خاضعة للرقابة وتعمل دون اتصال بالإنترنت للكتابة بالسحب والنقر على iPhone وiPad. تعمل دون الوصول الكامل، مع انعدام التتبّع، ومفتوحة المصدر.",
+      "author": {
+        "@type": "Organization",
+        "name": "Accent Research LLC",
+        "url": "https://accentresearch.dev/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "2.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://apps.apple.com/app/cursive-swipe/id6834829912"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل تتطلب Cursive تفعيل الوصول الكامل على iPhone أو iPad؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. تضبط Cursive القيمة RequestsOpenAccess = NO، ولذلك يمنع iOS نفسه امتداد لوحة المفاتيح من استخدام الشبكة ولا يُظهر حتى مفتاح «السماح بالوصول الكامل» في الإعدادات."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تفرض Cursive رقابة على الألفاظ النابية أو تحظر عبارات عند السحب؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. تبقى كل كلمة في قاموسها المدمج الذي يضم ~173,000 كلمة قابلة للسحب بتكرارها الواقعي، بما في ذلك العامية والألفاظ النابية، دون قوائم حظر مخفية للسحب أو العبارات. وتخسر الإهانات التعادلات المتقاربة افتراضيًا لمنع زلّات الأحرف المجاورة العرضية، ويمكنك التبديل إلى «غير مُصفّى»، أو خفض ترتيب الألفاظ النابية أيضًا، أو تقليل اقتراح أي كلمة فردية أو إيقافها في أي وقت."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف يتجنّب التصحيح التلقائي في Cursive تغيير ما أقصده؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يكون التصحيح التلقائي مفعّلًا افتراضيًا على وضع «متوازن» وقابلًا للتحكم بالكامل من المستخدم (حذر، متوازن، مُبادر، أو متوقف). يزن نموذج القناة المشوّشة مواضع النقر ثنائية الأبعاد ومعايرة اللمس في الذاكرة للجلسة الحالية مقابل سياق جملة يصل إلى 16 كلمة سابقة، ويراجع كلمة سابقة عبر استرجاع خطوتين للخلف عندما يفيد ذلك، ويتراجع نهائيًا عن أي تصحيح تلغيه بضغطة مسافة للخلف واحدة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل Cursive باشتراك أم شراء لمرة واحدة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cursive شراء لمرة واحدة بسعر $2.99 USD على Apple App Store دون اشتراك، ودون إعلانات، ودون حساب، ودون مشتريات داخل التطبيق، وشيفرتها المصدرية مفتوحة بموجب رخصة Apache License 2.0 على GitHub."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="canonical" href="https://accentresearch.dev/ar/cursive/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/ar/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/ar/hydroponics/">الزراعة المائية</a><a href="/ar/cursive/">Cursive</a><a href="/ar/support/">الدعم</a><a href="/ar/privacy/">الخصوصية</a></nav>
+  <details class="lang-picker"><summary>العربية</summary><div class="lang-menu"><a href="/cursive/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/" hreflang="ar" lang="ar" dir="rtl" aria-current="page">العربية</a><a href="/de/cursive/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/cursive/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/cursive/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/cursive/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/" hreflang="uk" lang="uk" dir="ltr">Українська</a></div></details>
+</header>
+<main>
+<h1 class="app"><img src="/cursive/media/icon.svg" alt="" width="76" height="76">Cursive</h1>
+<p class="lead">لوحة مفاتيح خاصة بالسحب لأجهزة iPhone وiPad غير خاضعة للرقابة وتُبقي ما تكتبه على جهازك.</p>
+<p>تعمل Cursive مع إيقاف الوصول الكامل، لذا يمنعها iOS نفسه من استخدام الشبكة، ولا يحتوي التطبيق على أي تحليلات أو إعلانات أو تتبّع أو خوادم مخصّصة (تستضيف Apple حزم اللغات الإضافية الاختيارية وتُنزَّل عند الطلب حصرًا من <strong>الإعدادات ← اللغات</strong>). تحتفظ كل كلمة في قاموسها بتكرارها الواقعي دون <a href="https://swipeblocked.com">قوائم حظر مخفية للسحب أو العبارات</a> أو استبدال ما تقصده بصمت. التعلّم اختياري ومرئي ويمكن مسحه بنقرة واحدة. راجع <a href="/ar/cursive/details/">التفاصيل التقنية</a> لمعرفة كيفية عمل النماذج على الجهاز وتفصيل حجم التطبيق.</p>
+<p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912"><strong>متوفرة على App Store</strong></a> لأجهزة iPhone وiPad — شراء لمرة واحدة بسعر $2.99. دون اشتراك، ودون حساب، ودون سحابة، ودون قياس عن بُعد. <a href="https://github.com/accent-research/cursive">مفتوحة المصدر على GitHub</a> (Apache 2.0).</p>
+
+<details class="section" id="how-to">
+<summary><h2>دليل الاستخدام</h2></summary>
+<div class="section-body">
+<h3>تفعيل لوحة المفاتيح</h3>
+<p>افتح Cursive، وانقر على <strong>فتح Cursive في الإعدادات ← لوحات المفاتيح</strong>، وشغّل <strong>Cursive</strong>، ثم اضغط مطوّلًا على مفتاح الكرة الأرضية في أي حقل نص للتبديل إليها (لا حاجة لمفتاح الوصول الكامل ولا يظهر أصلًا).</p>
+<h3>السحب والأحرف الكبيرة والاختصارات</h3>
+<p>انزلق عبر الأحرف لسحب الكلمات (في التخطيطات المقسّمة أو عند تفعيل <strong>المفاتيح ← السحب بالإبهامين</strong>، يمكن لكلا الإبهامين إكمال الكلمة نفسها؛ كما أن لوحة الأرقام قابلة للسحب أيضًا). للكتابة بحرف كبير، انزلق من الحرف الأول في الكلمة صعودًا إلى شريط الاقتراحات وتابع السحب — أو ارفع إصبعك فوق الصف العلوي لإدراج حرف كبير واحد (تدرّب في <strong>اسحب للأعلى للكتابة بحرف كبير</strong>). اضغط مطوّلًا ثم ارفع إصبعك عن <code>Q</code>–<code>P</code> لإدخال <code>1</code>–<code>0</code> أو عن مفاتيح أخرى للرموز وعلامات التشكيل، واسحب شريط المسافة لتحريك المؤشّر، واستخدم أزرار <code>https://</code> و<code>www.</code> و<code>.com</code>/<code>.org</code>/<code>.net</code> في أشرطة عناوين الويب.</p>
+<h3>ضبط التصحيحات والتراجع وتصفية الكلمات</h3>
+<p>انقر على <strong>مسافة للخلف</strong> مرة واحدة فور إجراء تصحيح تلقائي (أو انقر على كلمتك الأصلية في الشريط) لاستعادتها ومنع هذا التصحيح لبقية الجلسة. اضغط مطوّلًا على <strong>مسافة للخلف</strong> لتتبّع الحذف من لحظة اللمس الأولى والتسريع إلى حذف كلمات كاملة (<strong>المفاتيح ← حذف كلمات كاملة</strong>)، مع ظهور شريحة <strong>تراجع</strong> في الشريط عند رفع الإصبع؛ كما أن الانزلاق من <strong>مسافة للخلف</strong> إلى حرفين يحوّل الإيماءة بسلاسة إلى سحب. تُكتب أسماء العلم الواضحة والعبارات المكوّنة من 2–3 كلمات بأحرف كبيرة تلقائيًا بدقة، وتقدّم اقتراحات الكتابة إكمالات لبادئات عائلة الكلمة حتى مع الأخطاء الإملائية الطفيفة. اضبط <strong>الكتابة ← التصحيحات</strong> (<strong>حذر</strong> أو <strong>متوازن</strong> أو <strong>مُبادر</strong> أو إيقاف) و<strong>التعلّم ← الكلمات المسيئة</strong> (<strong>تقليل الإهانات</strong> افتراضيًا، أو <strong>تقليل الإهانات والألفاظ النابية</strong>، أو <strong>غير مُصفّى</strong>).</p>
+<h3>اللغات والتخطيطات</h3>
+<p>تأتي الإنجليزية (الولايات المتحدة) مدمجة للعمل دون اتصال. في <strong>الإعدادات ← اللغات</strong>، نزّل حزم اللغات الاختيارية المستضافة لدى Apple عند الطلب حصرًا لكلٍّ من <strong>الإنجليزية (المملكة المتحدة، كندا، أستراليا)</strong> و<strong>الإسبانية</strong> و<strong>الفرنسية (فرنسا، كندا)</strong> و<strong>الألمانية</strong> و<strong>البرتغالية</strong> و<strong>الإيطالية</strong> و<strong>الهولندية</strong> و<strong>التركية</strong> و<strong>البولندية</strong> و<strong>السويدية</strong> و<strong>النرويجية</strong> و<strong>الدنماركية</strong> و<strong>الفنلندية</strong> و<strong>التشيكية</strong> و<strong>السلوفاكية</strong> و<strong>المجرية</strong> و<strong>الرومانية</strong> و<strong>الكتالونية</strong> و<strong>الإندونيسية</strong> و<strong>الفيتنامية</strong> و<strong>الملايوية</strong> (24 حزمة اختيارية؛ مستثناة من النسخ الاحتياطية؛ ولا تُنزَّل تلقائيًا أبدًا). تعرض كل لغة تخطيطاتها الإقليمية والمريحة الأصيلة فقط — 21 تخطيطًا إجمالًا تشمل <strong>QWERTY (Ñ)</strong> و<strong>Türkçe Q</strong> و<strong>Türkçe F</strong> و<strong>QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)</strong> و<strong>QWERTZ</strong> و<strong>QWERTZ (ÄÖÜ)</strong> و<strong>AZERTY</strong> (مع <code>'</code>) و<strong>BÉPO</strong> و<strong>Neo 2</strong> و<strong>Dvorak (DE)</strong> و<strong>Dvorak (Ñ)</strong> و<strong>Nativo</strong> — مع علامات ترقيم بنمط Apple (<code>¿</code>/<code>¡</code> في <code>123</code> وعبر الضغط المطوّل على <code>V</code>/<code>B</code> في تخطيطات الأحرف الإسبانية والكتالونية، ونطاقات <code>.com</code> الموطّنة، وحالة الأحرف التركية <code>i</code>/<code>İ</code> و<code>ı</code>/<code>I</code>). كما أن قوائم التطبيق ولوحة المفاتيح مترجمة إلى 7 لغات وتتبع اللغة النشطة تلقائيًا (مع الرجوع إلى لغة جهازك عندما تكون غير مترجمة).</p>
+<h3>الوضع الخاص</h3>
+<ul>
+  <li><strong>ما هو:</strong> يوقف تعلّم الكلمات والأزواج مؤقتًا، ويتوقف عن استخدام الكلمات المتعلّمة في الترتيب، ويعطّل التصحيح التلقائي، ويُخفي صدى الكلمة المكتوبة والإكمالات وتوقّعات الكلمة التالية والسحبات المستعادة وشرائح التراجع من شريط الاقتراحات. يظل <strong>قاموسك الشخصي</strong> يعمل. وأثناء تفعيله، تظهر أيقونة عين مشطوبة بجانب أيقونة قائمة الشريط العلوي.</li>
+  <li><strong>سبب وجوده:</strong> رغم أن Cursive تعمل بالكامل دون اتصال بالإنترنت (<code>RequestsOpenAccess = NO</code>)، فقد لا ترغب في إضافة كلمات حساسة أو رموز أو محادثات خاصة إلى قائمة كلماتك المتعلّمة محليًا أو ظهورها في الشريط حيث قد يراها شخص قريب.</li>
+  <li><strong>متى يتفعّل:</strong> يعمل <strong>تلقائيًا</strong> في الحقول الحساسة (كلمات المرور، رموز التحقق لمرة واحدة، أرقام بطاقات الائتمان، أسماء المستخدمين، البريد الإلكتروني، عناوين URL، الحقول الرقمية/الهاتف، وحقول بحث الويب — ويستخدم iOS نفسه لوحة مفاتيح النظام في حقول كلمات المرور والهاتف القياسية). يمكنك أيضًا تشغيله أو إيقافه <strong>يدويًا</strong> من قائمة الشريط العلوي في لوحة المفاتيح، حيث يبقى مفعّلًا عبر الحقول حتى توقفه — وهو مفيد في تطبيقات سطح المكتب البعيد أو الطرفية أو الحقول المخصّصة التي لا تميّزها التطبيقات كحقول حساسة.</li>
+</ul>
+<h3>قائمة الشريط العلوي في لوحة المفاتيح (زر أشرطة التمرير / القائمة)</h3>
+<p>تقع في الزاوية العلوية اليمنى من لوحة المفاتيح (أو العلوية اليسرى إذا كانت <strong>المفاتيح ← اليد</strong> مضبوطة على <strong>اليسار</strong>)، وتظهر على شكل ثلاثة أشرطة تمرير أفقية.</p>
+<ul>
+  <li><strong>سبب انفصالها عن تطبيق Cursive:</strong> لأن Cursive تعمل دون الوصول الكامل (<code>RequestsOpenAccess = NO</code>)، يفصل iOS امتداد لوحة المفاتيح وتطبيق Cursive في بيئتَي عزل (sandbox) مستقلتين. تستطيع لوحة المفاتيح قراءة إعدادات التطبيق وقاموسك الشخصي، لكنها لا تستطيع الكتابة إليهما — ولا يستطيع التطبيق تصفّح قوائم الكلمات المتعلّمة في لوحة المفاتيح مباشرةً (بل يمكنه فقط جدولة مسح كامل عبر <strong>حذف البيانات المتعلّمة</strong>).</li>
+  <li><strong>ما تتحكم فيه:</strong> تبديل اللغات النشطة عبر قائمة <strong>اللغة</strong> المنسدلة (تظهر كل لغة مثبّتة تلقائيًا عند تثبيت أكثر من لغة)؛ وتشغيل/إيقاف <strong>الوضع الخاص</strong>؛ وتشغيل/إيقاف وضع <strong>بيد واحدة</strong> على iPhone (بالوضع العمودي) أو <strong>لوحة مفاتيح مقسّمة</strong> على iPad والهواتف ذات الشاشات العريضة المفتوحة (مما يتجاوز إعداد التطبيق مؤقتًا حتى تغيّره في التطبيق)؛ وإخفاء لوحة المفاتيح على iPhone؛ وإدارة <strong>الكلمات المتعلّمة</strong> المخزّنة داخل لوحة المفاتيح (البحث بمفاتيح اللوحة نفسها، والفرز أبجديًا أو حسب الاستخدام، ونسيان الكلمات <strong>القابلة للسحب</strong>، وترقية أو نسيان الكلمات <strong>غير القابلة للسحب بعد</strong>، واستعادة الكلمات <strong>المقترحة بشكل أقل</strong>، ومراجعة <strong>كلماتي المضافة</strong> و<strong>كتابتها</strong> في القاموس الشخصي بالتطبيق، أو <strong>حذف جميع البيانات المتعلّمة</strong> بنقرتين).</li>
+  <li><strong>ما لا تتحكم فيه أو تصل إليه:</strong> الإعدادات العامة للتطبيق (السمة، وتخطيط الأحرف، وقوة التصحيح التلقائي، وتفضيل الكلمات المسيئة، والاهتزازات اللمسية، وارتفاع لوحة المفاتيح، ونسبة عرض وضع اليد الواحدة، ومفاتيح التعلّم) وكذلك <strong>قاموسك الشخصي</strong> أو <strong>حزم القواميس</strong> — يمكنك تغييرها من داخل <strong>تطبيق Cursive</strong>.</li>
+</ul>
+<h3>إدارة قاموسك الشخصي</h3>
+<p>يوجد في <strong>تطبيق Cursive ← التعلّم ← القاموس الشخصي</strong> (يتّسع لما يصل إلى <strong>10,000 كلمة</strong>، ويبقى قابلًا للسحب دائمًا حتى في الوضع الخاص، ولا يُصحَّح تلقائيًا أبدًا، ويتوفر للوحة المفاتيح فورًا).</p>
+<ul>
+  <li><strong>إضافة كلمات:</strong> انقر على <strong>إضافة كلمات</strong> (<code>+</code>) وأدخل الكلمات كلمةً في كل سطر أو مفصولة بمسافات أو فواصل (اجعل الحرف الأول كبيرًا فقط في الكلمات التي يجب أن تبقى بحرف كبير دائمًا مثل الأسماء). ولنقل الكلمات التي نقرت لها على <strong>إضافة «الكلمة»</strong> في شريط اقتراحات لوحة المفاتيح، افتح <strong>القاموس الشخصي ← إضافة كلمات</strong>، ثم افتح قائمة الشريط العلوي في لوحة المفاتيح ← <strong>الكلمات المتعلّمة ← كلماتي المضافة ← كتابة</strong> (انقر على أي كلمة أولًا لتخطّيها)، ثم انقر على <strong>إضافة</strong>.</li>
+  <li><strong>التعديل أو البحث أو الحذف:</strong> صفِّ القاموس بحقل البحث، وانقر على كلمة لتعديلها أو حذفها، أو اسحب لليسار على كلمة لإزالتها، أو انقر على <strong>حذف جميع الكلمات</strong> (صدّر نسخة أولًا إذا أردت نسخة احتياطية).</li>
+  <li><strong>الاستيراد والتصدير عبر الملفات:</strong> يقرأ خيار <strong>استيراد من الملفات</strong> قوائم الكلمات النصية العادية، وقوائم التكرار، وملفات Android (AOSP وHeliBoard)، وملفات Hunspell <code>.dic</code>، وملفات Gboard (بما في ذلك الموجودة داخل <code>.zip</code> و<code>.gz</code> و<code>.tar.gz</code> حتى 200 MB) ويعرض معاينة لما سيُضاف؛ بينما يحفظ <strong>تصدير إلى الملفات</strong> ملفًا نصيًا عاديًا بكلمة واحدة في كل سطر للنسخ الاحتياطي أو الانتقال بين الأجهزة.</li>
+  <li><strong>القاموس المدمج وحزم القواميس:</strong> من الشاشة نفسها يمكنك البحث عن كلمات فردية أو تعطيلها في <strong>القاموس المدمج</strong> أو تصفّح <strong>أين تجد قوائم الكلمات</strong>. وللقوائم التي تتجاوز 10,000 كلمة، اجمعها ضمن <strong>التعلّم ← حزم القواميس</strong> دون حد الـ 10,000 كلمة.</li>
+</ul>
+<h3>لوحة المفاتيح الأضيق عرضًا (بيد واحدة) وتخطيطات iPad</h3>
+<ul>
+  <li><strong>iPhone (الوضع العمودي):</strong> شغّل وضع <strong>بيد واحدة</strong> أو أوقفه من قائمة الشريط العلوي في لوحة المفاتيح (أيقونة اليد الواحدة بجانب إخفاء لوحة المفاتيح) لتضييق المفاتيح نحو اليد التي تختارها (<strong>المفاتيح ← اليد</strong>، اليسار أو اليمين).</li>
+  <li><strong>ضبط العرض:</strong> في تطبيق Cursive ضمن <strong>المفاتيح ← اليد ← عرض وضع اليد الواحدة</strong>، اضبط عرض لوحة المفاتيح المضيّقة في أي قيمة من <strong>65% إلى 90%</strong> من عرض الشاشة (الافتراضي <strong>80%</strong>، بخطوات قدرها 5%).</li>
+  <li><strong>تبديل الجانب أو العودة إلى العرض الكامل:</strong> في الهامش الفارغ بجانب المفاتيح المضيّقة، انقر على السهم لنقل المفاتيح إلى الجانب المقابل، أو انقر على زر التوسيع للعودة إلى العرض الكامل.</li>
+  <li><strong>iPad:</strong> اختر <strong>بعرض كامل</strong> أو <strong>مضغوط</strong> (كتلة متمركزة أضيق وأقصر في مسافة السحب) أو <strong>مقسّمة</strong> (نصف عند كل حافة للسحب بالإبهامين) ضمن <strong>المفاتيح ← مفاتيح iPad</strong>، مع اختصار سريع لوضع <strong>مقسّمة</strong> في قائمة الشريط العلوي بلوحة المفاتيح.</li>
+</ul>
+<h3>التخطيطات والسمات والراحة الحركية</h3>
+<p>بدّل بين <strong>QWERTY</strong> و<strong>Dvorak</strong> و<strong>Colemak</strong> و<strong>Colemak-DH</strong> و<strong>Workman</strong> و<strong>KASROZ</strong> و<strong>ClearFlow</strong> ضمن <strong>المفاتيح ← التخطيط</strong> (وتعلّم أي تخطيط دون تغيير إعدادك النشط في <strong>التدرّب على السحب</strong>). خصّص لوحات الألوان الفاتحة والداكنة وLiquid Glass ضمن <strong>السمة</strong>، أو شغّل <strong>ثبات Shift</strong> و<strong>ثبات 123</strong> و<strong>إظهار المفاتيح بأحرف كبيرة دائمًا</strong> ومسافة أوسع لـ<strong>مسافة بدء السحب</strong> ضمن <strong>المفاتيح</strong> و<strong>السحب</strong>.</p>
+</div>
+</details>
+
+<details class="section" id="features">
+<summary><h2>الميزات</h2></summary>
+<div class="section-body">
+<ul>
+  <li><strong>كلماتك تحت سيطرتك:</strong> تبقى العامية والألفاظ النابية بتكراراتها الواقعية دون قوائم حظر مخفية؛ وتخسر الإهانات التعادلات المتقاربة افتراضيًا لمنع الزلّات العرضية، ويمكنك التبديل إلى «غير مُصفّى»، أو خفض ترتيب الألفاظ النابية أيضًا، أو تقليل اقتراح أي كلمة فردية أو إيقافها.</li>
+  <li><strong>السحب أو النقر مع معاينة حيّة:</strong> فك تشفير السحب عبر Core ML (المبني على مجموعة بيانات السحب العامة من FUTO)، والسحب للأعلى فوق الصف العلوي لكتابة الكلمة بحرف كبير أو إدراج حرف كبير واحد (مع دليل تفاعلي داخل التطبيق)، وبدائل في شريط الاقتراحات، وتوقّعات اختيارية للكلمة التالية.</li>
+  <li><strong>القاموس الشخصي وحزم القواميس:</strong> أضف كلمات بنقرة واحدة، وأدِر قاموسك الشخصي، أو اجمع قوائم كلمات كبيرة من الملفات دون حد 10,000 كلمة.</li>
+  <li><strong>جهات الاتصال واستبدال النصوص في الذاكرة المؤقتة (RAM):</strong> تتعرّف على أسماء جهات الاتصال وتوسّع اختصارات استبدال النصوص في iOS دون الوصول الكامل أو الكتابة على القرص.</li>
+  <li><strong>تعلّم اختياري والوضع الخاص:</strong> تتعلّم الكلمات (وأزواج الكلمات الاختيارية) على الجهاز مع حماية من الأخطاء الإملائية، وتتوقف مؤقتًا في الوضع الخاص، ولا تتعلّم أبدًا في الحقول الحساسة.</li>
+  <li><strong>25 لغة و21 تخطيطًا مع واجهة مترجمة:</strong> الإنجليزية (الولايات المتحدة) مدمجة دون اتصال بالإضافة إلى 24 حزمة اختيارية مستضافة لدى Apple عند الطلب (الإنجليزية UK/CA/AU، الإسبانية، الفرنسية FR/CA، الألمانية، البرتغالية، الإيطالية، الهولندية، التركية، البولندية، السويدية، النرويجية، الدنماركية، الفنلندية، التشيكية، السلوفاكية، المجرية، الرومانية، الكتالونية، الإندونيسية، الفيتنامية، والملايوية)؛ و21 تخطيطًا إقليميًا ومريحًا تشمل QWERTY وQWERTY (Ñ) وTürkçe Q وTürkçe F وQWERTY (ÅÄÖ/ÅØÆ/ÅÆØ) وQWERTZ وQWERTZ (ÄÖÜ) وAZERTY وBÉPO وNeo 2 وDvorak وDvorak (DE) وDvorak (Ñ) وNativo وColemak وColemak-DH وWorkman، بالإضافة إلى KASROZ وClearFlow مع لعبة تساعدك على تعلّم تخطيطات لوحات المفاتيح الجديدة؛ وعلامات ترقيم بنمط Apple وقوائم واجهة بـ 7 لغات تتبع اللغة النشطة.</li>
+  <li><strong>مصمّمة لأجهزة iPhone وiPad:</strong> وضع اليد الواحدة على iPhone؛ ولوحات مفاتيح بعرض كامل ومضغوطة ومقسّمة على iPad حيث يمكن لكلا الإبهامين سحب كلمة واحدة؛ ولوحات ألوان قابلة للتخصيص بالكامل، وسمات فاتحة وداكنة، وتأثير Liquid Glass.</li>
+  <li><strong>إمكانية الوصول والخيارات الحركية:</strong> دعم VoiceOver وVoice Control وDynamic Type والنص العريض، والمفاتيح بالأحرف الكبيرة دائمًا، والتكيّف مع التباين العالي، وتقليل الحركة، وثبات Shift وثبات 123، ومسافة بدء سحب قابلة للضبط.</li>
+</ul>
+</div>
+</details>
+
+<details class="section" id="screenshots">
+<summary><h2>لقطات الشاشة</h2></summary>
+<div class="section-body">
+<div class="shots">
+  <button type="button" popovertarget="shot-swiping"><picture><source srcset="/cursive/media/swiping-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/swiping-light.webp" alt="سحب كلمة في حقل «جرّبه»، مع مسار السحب على المفاتيح والبدائل فوقها" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-practice"><picture><source srcset="/cursive/media/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/practice-light.webp" alt="التدرّب على تخطيط السحب خماسي الصفوف KASROZ في لعبة الكلمات الموقّتة مع تمييز مفاتيح الكلمة" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-themes"><picture><source srcset="/cursive/media/themes-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/themes-light.webp" alt="اختيار سمة لوحة المفاتيح مع تشغيل Liquid Glass" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-dictionary"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="البحث في القاموس المدمج" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-privacy"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="ملخص الخصوصية في شاشة «حول»" width="600" height="1304" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="shot-swiping" popover><button type="button" popovertarget="shot-swiping" popovertargetaction="hide" aria-label="إغلاق"><picture><source srcset="/cursive/media/swiping-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/swiping-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-practice" popover><button type="button" popovertarget="shot-practice" popovertargetaction="hide" aria-label="إغلاق"><picture><source srcset="/cursive/media/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/practice-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-themes" popover><button type="button" popovertarget="shot-themes" popovertargetaction="hide" aria-label="إغلاق"><picture><source srcset="/cursive/media/themes-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/themes-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-dictionary" popover><button type="button" popovertarget="shot-dictionary" popovertargetaction="hide" aria-label="إغلاق"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-privacy" popover><button type="button" popovertarget="shot-privacy" popovertargetaction="hide" aria-label="إغلاق"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="faq">
+<summary><h2>الأسئلة الشائعة</h2></summary>
+<div class="section-body">
+<h3>هل تتطلب Cursive تفعيل الوصول الكامل على iPhone أو iPad؟</h3>
+<p>لا. تضبط Cursive القيمة <code>RequestsOpenAccess = NO</code>، ولذلك يمنع iOS نفسه امتداد لوحة المفاتيح من استخدام الشبكة ولا يُظهر حتى مفتاح «السماح بالوصول الكامل» في الإعدادات.</p>
+<h3>هل تفرض Cursive رقابة على الألفاظ النابية أو تحظر عبارات عند السحب؟</h3>
+<p>لا. تبقى كل كلمة في قاموسها المدمج الذي يضم ~173,000 كلمة قابلة للسحب بتكرارها الواقعي، بما في ذلك العامية والألفاظ النابية، دون قوائم حظر مخفية للسحب أو العبارات. وتخسر الإهانات التعادلات المتقاربة افتراضيًا لمنع زلّات الأحرف المجاورة العرضية، ويمكنك التبديل إلى «غير مُصفّى»، أو خفض ترتيب الألفاظ النابية أيضًا، أو تقليل اقتراح أي كلمة فردية أو إيقافها في أي وقت.</p>
+<h3>كيف يتجنّب التصحيح التلقائي في Cursive تغيير ما أقصده؟</h3>
+<p>يكون التصحيح التلقائي مفعّلًا افتراضيًا على وضع «متوازن» وقابلًا للتحكم بالكامل من المستخدم (حذر، متوازن، مُبادر، أو متوقف). يزن نموذج القناة المشوّشة مواضع النقر ثنائية الأبعاد ومعايرة اللمس في الذاكرة للجلسة الحالية مقابل سياق جملة يصل إلى 16 كلمة سابقة، ويراجع كلمة سابقة عبر استرجاع خطوتين للخلف عندما يفيد ذلك، ويتراجع نهائيًا عن أي تصحيح تلغيه بضغطة مسافة للخلف واحدة.</p>
+<h3>هل Cursive باشتراك أم شراء لمرة واحدة؟</h3>
+<p>Cursive شراء لمرة واحدة بسعر $2.99 USD على Apple App Store دون اشتراك، ودون إعلانات، ودون حساب، ودون مشتريات داخل التطبيق، وشيفرتها المصدرية مفتوحة بموجب رخصة Apache License 2.0 على GitHub.</p>
+</div>
+</details>
+
+<p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">الشيفرة المصدرية (GitHub)</a> · <a href="/ar/cursive/details/">التفاصيل التقنية</a> · <a href="/ar/cursive/privacy/">سياسة الخصوصية</a> · <a href="/ar/support/">الدعم</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

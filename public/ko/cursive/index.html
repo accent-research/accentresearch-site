@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursive Swipe Keyboard — 프라이빗 비검열 iOS 키보드</title>
+<meta name="description" content="Cursive는 iPhone 및 iPad용 프라이빗·비검열·오프라인 스와이프·탭 키보드입니다. 전체 접근 없이 작동하며, 텔레메트리가 전혀 없는 오픈소스 앱입니다.">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="Cursive Swipe Keyboard — 프라이빗 비검열 iOS 키보드">
+<meta property="og:description" content="온디바이스 Core ML 스와이프 인식과 사용자가 직접 제어할 수 있는 노이즈 채널 자동 교정으로 의도한 그대로 입력합니다. 전체 접근 없이 작동 — 네트워크 접근 제로, 텔레메트리 제로, 오픈소스.">
+<meta property="og:url" content="https://accentresearch.dev/ko/cursive/">
+<meta property="og:image" content="https://accentresearch.dev/cursive/media/swiping-dark.webp">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="1304">
+<meta property="og:image:alt" content="다크 모드의 iPhone에서 Cursive Swipe Keyboard로 단어를 스와이프 입력하는 화면">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "Cursive Swipe Keyboard",
+      "alternateName": "Cursive",
+      "url": "https://accentresearch.dev/ko/cursive/",
+      "inLanguage": "ko",
+      "downloadUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
+      "installUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
+      "operatingSystem": "iOS 26.0 이상, iPadOS 26.0 이상",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "1.2",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "isAccessibleForFree": false,
+      "image": "https://accentresearch.dev/cursive/media/swiping-dark.webp",
+      "description": "Cursive는 iPhone 및 iPad용 프라이빗·비검열·오프라인 스와이프·탭 키보드입니다. 전체 접근 없이 작동하며, 텔레메트리가 전혀 없는 오픈소스 앱입니다.",
+      "author": {
+        "@type": "Organization",
+        "name": "Accent Research LLC",
+        "url": "https://accentresearch.dev/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "2.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://apps.apple.com/app/cursive-swipe/id6834829912"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "iPhone이나 iPad에서 Cursive를 쓰려면 전체 접근 권한이 필요한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. Cursive는 RequestsOpenAccess = NO로 설정되어 있으므로 iOS 자체가 키보드 확장 프로그램의 네트워크 사용을 차단하며 설정에 전체 접근 허용 스위치조차 표시하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "스와이프할 때 Cursive가 욕설을 검열하거나 구문을 차단하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 약 ~173,000개 단어로 구성된 내장 사전의 모든 단어는 속어와 욕설을 포함해 숨겨진 스와이프나 구문 차단 목록 없이 실제 사용 빈도 그대로 스와이프할 수 있습니다. 비하 표현은 인접한 키로의 실수 입력을 막기 위해 근소한 경합 상황에서만 기본으로 순위가 밀리며, 언제든 필터 없음으로 전환하거나 욕설 순위도 낮추고 개별 단어를 덜 추천하거나 끌 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cursive의 자동 교정은 어떻게 제 의도를 바꾸지 않나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "자동 교정은 기본적으로 균형 단계로 켜져 있으며 사용자가 완전히 제어할 수 있습니다(신중, 균형, 적극 또는 끄기). 노이즈 채널 모델은 2D 탭 위치와 메모리 내 세션 터치 보정값을 최대 16개 이전 단어의 문장 문맥과 함께 가중 평가하며, 도움이 될 때 최대 2단어 이전 단어까지 되짚어 수정하고, Backspace 한 번으로 되돌린 교정은 이후 영구적으로 다시 적용하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cursive는 구독제인가요, 일회성 구매인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cursive는 Apple App Store에서 $2.99 USD의 일회성 구매로 제공되며 구독, 광고, 계정, 앱 내 결제가 전혀 없고, 소스 코드는 GitHub에서 Apache 2.0 라이선스로 공개되어 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="canonical" href="https://accentresearch.dev/ko/cursive/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/ko/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/ko/hydroponics/">수경재배</a><a href="/ko/cursive/">Cursive</a><a href="/ko/support/">지원</a><a href="/ko/privacy/">개인정보 보호</a></nav>
+  <details class="lang-picker"><summary>한국어</summary><div class="lang-menu"><a href="/cursive/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/cursive/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/cursive/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/cursive/" hreflang="ko" lang="ko" dir="ltr" aria-current="page">한국어</a><a href="/nl/cursive/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/cursive/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/" hreflang="uk" lang="uk" dir="ltr">Українська</a></div></details>
+</header>
+<main>
+<h1 class="app"><img src="/cursive/media/icon.svg" alt="" width="76" height="76">Cursive</h1>
+<p class="lead">입력하는 모든 내용을 기기 안에만 보관하는 iPhone 및 iPad용 프라이빗 비검열 스와이프 키보드입니다.</p>
+<p>Cursive는 전체 접근을 끈 상태에서 작동하므로 iOS 자체가 네트워크 연결을 차단하며, 앱에는 분석, 광고, 추적 또는 자체 서버가 전혀 포함되어 있지 않습니다(선택적 추가 언어 팩은 Apple이 호스팅하며 <strong>설정 → 언어</strong>에서 요청 시에만 다운로드됩니다). 사전의 모든 단어는 <a href="https://swipeblocked.com">숨겨진 스와이프나 구문 차단 목록</a> 또는 의도를 몰래 바꾸는 처리 없이 실제 사용 빈도를 그대로 유지합니다. 학습 기능은 선택 사항이며 투명하게 확인할 수 있고, 한 번의 탭으로 삭제할 수 있습니다. 온디바이스 모델 작동 방식과 앱 용량 구성은 <a href="/ko/cursive/details/">기술 세부 정보</a>에서 확인하세요.</p>
+<p>iPhone 및 iPad용 <a href="https://apps.apple.com/app/cursive-swipe/id6834829912"><strong>App Store에서 이용 가능</strong></a> — $2.99 일회성 구매. 구독, 계정, 클라우드, 텔레메트리 없음. <a href="https://github.com/accent-research/cursive">GitHub의 오픈소스</a> (Apache 2.0).</p>
+
+<details class="section" id="how-to">
+<summary><h2>사용 방법</h2></summary>
+<div class="section-body">
+<h3>키보드 활성화하기</h3>
+<p>Cursive를 열고 <strong>설정 → 키보드에서 Cursive 열기</strong>를 탭해 <strong>Cursive</strong>를 켠 다음, 아무 텍스트 입력창에서 지구본 키를 길게 눌러 전환하세요(전체 접근 스위치는 필요하지 않으며 표시되지도 않습니다).</p>
+<h3>스와이프, 대문자 변환 및 단축 기능</h3>
+<p>글자 위를 미끄러지듯 스와이프해 단어를 입력하세요(분할 레이아웃이나 <strong>키 → 두 엄지 스와이프</strong>가 켜져 있으면 양쪽 엄지로 한 단어를 이어서 입력할 수 있으며, 숫자 패드도 스와이프할 수 있습니다). 대문자로 시작하려면 단어의 첫 글자에서 추천 표시줄 위로 밀어 올린 뒤 계속 스와이프하거나, 맨 윗줄 위로 들어 올려 대문자 한 글자를 입력하세요(<strong>위로 스와이프해 대문자 입력</strong>에서 연습할 수 있습니다). <code>Q</code>–<code>P</code>를 길게 눌렀다 떼면 <code>1</code>–<code>0</code>이 입력되며 다른 키에서는 기호와 악센트 문자를 입력할 수 있고, 스페이스바를 드래그해 커서를 이동하며, 웹 주소창에서는 <code>https://</code>, <code>www.</code>, <code>.com</code>/<code>.org</code>/<code>.net</code> 칩을 사용할 수 있습니다.</p>
+<h3>교정, 실행 취소 및 단어 필터링 조정</h3>
+<p>자동 교정 직후 <strong>Backspace</strong>를 한 번 탭하거나(또는 추천 표시줄에서 원래 단어를 탭해) 원래 단어를 복원하고 해당 세션 동안 같은 교정이 다시 적용되지 않도록 막을 수 있습니다. <strong>Backspace</strong>를 길게 누르면 처음 터치한 시점부터 삭제를 추적해 단어 단위 삭제로 가속되며(<strong>키 → 단어 전체 삭제</strong>), 손을 떼면 추천 표시줄에 <strong>실행 취소</strong> 칩이 나타납니다. 또한 <strong>Backspace</strong>에서 두 글자 위로 미끄러지면 제스처가 자연스럽게 스와이프로 전환됩니다. 명확한 고유명사와 2~3단어 구문은 깔끔하게 자동 대문자 처리되며, 타이핑 추천은 사소한 오타가 있어도 어근 접두어 완성 후보를 제공합니다. <strong>입력 → 교정</strong>(<strong>신중</strong>, <strong>균형</strong>, <strong>적극</strong> 또는 끄기)과 <strong>학습 → 불쾌감을 주는 단어</strong>(기본값 <strong>비하 표현 줄이기</strong>, <strong>비하 및 욕설 줄이기</strong> 또는 <strong>필터 없음</strong>)를 조정해 보세요.</p>
+<h3>언어 및 레이아웃</h3>
+<p>영어(미국)는 오프라인으로 기본 내장되어 있습니다. <strong>설정 → 언어</strong>에서 요청 시에만 Apple 호스팅 추가 언어 팩을 다운로드할 수 있으며, 지원 언어는 <strong>영어(영국, 캐나다, 호주)</strong>, <strong>스페인어</strong>, <strong>프랑스어(프랑스, 캐나다)</strong>, <strong>독일어</strong>, <strong>포르투갈어</strong>, <strong>이탈리아어</strong>, <strong>네덜란드어</strong>, <strong>튀르키예어</strong>, <strong>폴란드어</strong>, <strong>스웨덴어</strong>, <strong>노르웨이어</strong>, <strong>덴마크어</strong>, <strong>핀란드어</strong>, <strong>체코어</strong>, <strong>슬로바키아어</strong>, <strong>헝가리어</strong>, <strong>루마니아어</strong>, <strong>카탈루냐어</strong>, <strong>인도네시아어</strong>, <strong>베트남어</strong>, <strong>말레이어</strong>입니다(선택 패키지 24개, 백업에서 제외, 자동 다운로드 안 함). 각 언어는 해당 지역의 정통 레이아웃과 인체공학적 레이아웃만 표시하며, <strong>QWERTY (Ñ)</strong>, <strong>Türkçe Q</strong>, <strong>Türkçe F</strong>, <strong>QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)</strong>, <strong>QWERTZ</strong>, <strong>QWERTZ (ÄÖÜ)</strong>, <strong>AZERTY</strong>(<code>'</code> 포함), <strong>BÉPO</strong>, <strong>Neo 2</strong>, <strong>Dvorak (DE)</strong>, <strong>Dvorak (Ñ)</strong>, <strong>Nativo</strong> 등 총 21종을 제공합니다. Apple 표준 구두점(<code>123</code> 및 스페인어/카탈루냐어 문자 레이아웃의 <code>V</code>/<code>B</code> 길게 누르기를 통한 <code>¿</code>/<code>¡</code>, 현지화된 <code>.com</code> 최상위 도메인, 튀르키예어 <code>i</code>/<code>İ</code> 및 <code>ı</code>/<code>I</code> 대소문자)도 지원합니다. 앱과 키보드 메뉴는 7개 언어로 현지화되어 있으며 활성 언어를 자동으로 따릅니다(미번역 언어일 경우 기기 언어로 대체).</p>
+<h3>프라이빗 모드</h3>
+<ul>
+  <li><strong>기능 설명:</strong> 단어 및 단어 쌍 학습을 일시 중지하고, 학습된 단어를 순위 계산에 사용하지 않으며, 자동 교정을 끄고, 추천 표시줄에서 입력한 단어 에코, 자동 완성, 다음 단어 예측, 불러온 스와이프 및 실행 취소 칩을 숨깁니다. <strong>개인 사전</strong>은 계속 작동합니다. 활성 상태일 때는 상단 메뉴 아이콘 옆에 사선이 그어진 눈 아이콘이 표시됩니다.</li>
+  <li><strong>존재 이유:</strong> Cursive는 완전히 오프라인으로 작동하지만(<code>RequestsOpenAccess = NO</code>), 민감한 단어나 코드, 사적인 대화가 로컬 학습 단어 목록에 추가되거나 주변 사람이 볼 수 있는 추천 표시줄에 나타나는 것을 원치 않을 수 있습니다.</li>
+  <li><strong>작동 시점:</strong> 민감한 입력 필드(비밀번호, 일회용 코드, 신용카드 번호, 사용자 이름, 이메일, URL, 숫자/전화번호, 웹 검색 필드 — 표준 비밀번호 및 전화번호 필드에서는 iOS 자체가 시스템 키보드를 사용함)에서 <strong>자동으로</strong> 켜집니다. 키보드의 상단 바 메뉴에서 <strong>수동으로</strong> 켜고 끌 수도 있으며, 이 경우 사용자가 끌 때까지 모든 필드에 걸쳐 유지되므로 앱이 민감 필드로 표시하지 않은 원격 데스크톱, 터미널 또는 커스텀 필드에서 유용합니다.</li>
+</ul>
+<h3>키보드 상단 바 메뉴 (슬라이더 / 햄버거 버튼)</h3>
+<p>키보드 오른쪽 상단 모서리(<strong>키 → 손</strong>이 <strong>왼손</strong>으로 설정된 경우 왼쪽 상단)에 세 개의 가로 슬라이더 바 형태로 위치해 있습니다.</p>
+<ul>
+  <li><strong>Cursive 앱과 분리된 이유:</strong> Cursive는 전체 접근 없이(<code>RequestsOpenAccess = NO</code>) 실행되므로, iOS가 키보드 확장 프로그램과 Cursive 앱을 서로 다른 샌드박스에 격리합니다. 키보드는 앱 설정과 개인 사전을 읽을 수 있지만 여기에 쓸 수는 없으며, 앱 역시 키보드의 학습 단어 목록을 직접 탐색할 수 없습니다(전체 <strong>학습 데이터 삭제</strong> 초기화만 예약할 수 있음).</li>
+  <li><strong>제어 가능한 항목:</strong> <strong>언어</strong> 드롭다운을 통한 활성 언어 전환(언어가 2개 이상 설치되면 설치된 모든 언어가 자동으로 표시됨), <strong>프라이빗 모드</strong> 전환, iPhone(세로 모드)의 <strong>한 손</strong> 모드 또는 iPad 및 펼친 대화면 스마트폰의 <strong>분할 키보드</strong> 전환(앱에서 변경할 때까지 앱 설정을 임시로 덮어씀), iPhone에서 키보드 숨기기, 그리고 키보드 내부에 저장된 <strong>학습된 단어</strong> 관리(키보드 자체 키로 검색, A–Z 또는 사용 빈도순 정렬, <strong>스와이프 가능</strong> 단어 잊기, <strong>아직 스와이프 불가</strong> 단어 승격 또는 잊기, <strong>적게 추천</strong> 단어 복원, <strong>내가 추가한 단어</strong> 확인 후 앱의 개인 사전으로 <strong>입력</strong>해 옮기기, 또는 두 번 탭해 <strong>모든 학습 데이터 삭제</strong>).</li>
+  <li><strong>제어하거나 접근할 수 없는 항목:</strong> 앱 전체 설정(테마, 문자 레이아웃, 자동 교정 강도, 불쾌감을 주는 단어 설정, 햅틱, 키보드 높이, 한 손 모드 너비 비율, 학습 스위치)과 <strong>개인 사전</strong> 또는 <strong>사전 팩</strong> — 이 항목들은 <strong>Cursive 앱</strong>에서 변경하세요.</li>
+</ul>
+<h3>개인 사전 관리하기</h3>
+<p><strong>Cursive 앱 → 학습 → 개인 사전</strong>에 있습니다(최대 <strong>10,000개 단어</strong>를 저장하며, 프라이빗 모드에서도 항상 스와이프 가능하고, 자동 교정되지 않으며, 키보드에서 즉시 사용할 수 있습니다).</p>
+<ul>
+  <li><strong>단어 추가:</strong> <strong>단어 추가</strong>(<code>+</code>)를 탭하고 한 줄에 하나씩 또는 공백이나 쉼표로 구분해 단어를 입력하세요(이름처럼 항상 대문자로 유지해야 하는 단어만 대문자로 입력하세요). 키보드의 추천 표시줄에서 <strong>“단어” 추가</strong>를 탭해 둔 단어를 가져오려면 <strong>개인 사전 → 단어 추가</strong>를 연 다음 키보드 상단 바 메뉴 → <strong>학습된 단어 → 내가 추가한 단어 → 입력</strong>을 열고(건너뛰려는 단어가 있으면 먼저 탭하세요) <strong>추가</strong>를 탭하세요.</li>
+  <li><strong>편집, 검색 또는 삭제:</strong> 검색 필드로 필터링하고, 단어를 탭해 편집하거나 삭제하며, 단어를 왼쪽으로 쓸어넘겨 제거하거나 <strong>모든 단어 삭제</strong>를 탭하세요(백업이 필요하면 먼저 내보내세요).</li>
+  <li><strong>파일 앱으로 가져오기 &amp; 내보내기:</strong> <strong>파일에서 가져오기</strong>는 일반 단어 목록, 빈도 목록, Android(AOSP, HeliBoard), Hunspell <code>.dic</code> 및 Gboard 파일(<code>.zip</code>, <code>.gz</code>, <code>.tar.gz</code> 압축 파일 내부 포함, 최대 200 MB)을 읽어 추가될 내용을 미리 보여 주며, <strong>파일로 내보내기</strong>는 백업이나 기기 이동을 위해 한 줄에 한 단어씩 담긴 일반 텍스트 파일로 저장합니다.</li>
+  <li><strong>내장 사전 &amp; 사전 팩:</strong> 같은 화면에서 <strong>내장 사전</strong>의 개별 단어를 검색하거나 비활성화하고 <strong>단어 목록을 찾을 수 있는 곳</strong>을 살펴볼 수 있습니다. 10,000개 단어가 넘는 목록은 10,000개 제한 없이 <strong>학습 → 사전 팩</strong>에서 컴파일하세요.</li>
+</ul>
+<h3>좁은 폭(한 손) 키보드 및 iPad 레이아웃</h3>
+<ul>
+  <li><strong>iPhone (세로 모드):</strong> 키보드 상단 바 메뉴에서 <strong>한 손</strong> 모드를 켜거나 꺼서(키보드 숨기기 옆의 한 손 아이콘) 선택한 손 방향으로 키들을 좁힐 수 있습니다(<strong>키 → 손</strong>, 왼손 또는 오른손).</li>
+  <li><strong>너비 조절:</strong> Cursive 앱의 <strong>키 → 손 → 한 손 모드 너비</strong>에서 좁아진 키보드의 폭을 화면 너비의 <strong>65%~90%</strong> 범위로 설정할 수 있습니다(기본값 <strong>80%</strong>, 5% 단위).</li>
+  <li><strong>좌우 전환 또는 전체 너비로 복귀:</strong> 좁아진 키 옆의 빈 여백에서 화살표를 탭하면 반대쪽 가장자리로 이동하고, 확장 버튼을 탭하면 전체 너비로 돌아갑니다.</li>
+  <li><strong>iPad:</strong> <strong>키 → iPad 키</strong>에서 <strong>전체 너비</strong>, <strong>컴팩트</strong>(스와이프 거리가 짧은 중앙 정렬 좁은 블록) 또는 <strong>분할</strong>(두 엄지 스와이프를 위해 양쪽 가장자리에 반씩 배치)을 선택할 수 있으며, 키보드 상단 바 메뉴에 빠른 <strong>분할</strong> 단축 버튼이 있습니다.</li>
+</ul>
+<h3>레이아웃, 테마 및 입력 편의 기능</h3>
+<p><strong>키 → 레이아웃</strong>에서 <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong>, <strong>ClearFlow</strong> 사이를 전환할 수 있습니다(<strong>스와이프 연습</strong>에서는 활성 설정을 바꾸지 않고 새 레이아웃을 익힐 수 있습니다). <strong>테마</strong>에서 라이트/다크 색상 팔레트와 Liquid Glass를 사용자화하고, <strong>키</strong>와 <strong>스와이프</strong>에서 <strong>고정 Shift</strong>, <strong>고정 123</strong>, <strong>항상 대문자 키 표시</strong>, 더 넓은 <strong>스와이프 시작 거리</strong>를 켤 수 있습니다.</p>
+</div>
+</details>
+
+<details class="section" id="features">
+<summary><h2>주요 기능</h2></summary>
+<div class="section-body">
+<ul>
+  <li><strong>내 손안에서 제어하는 단어:</strong> 속어와 비속어도 숨겨진 차단 목록 없이 실제 빈도 그대로 유지됩니다. 비하 표현은 실수로 인한 오입력을 막기 위해 근소한 경합 상황에서만 기본으로 순위가 밀리며, 언제든 필터 없음으로 전환하거나 욕설 빈도도 낮추고 개별 단어를 덜 추천하거나 끌 수 있습니다.</li>
+  <li><strong>실시간 미리보기가 있는 스와이프 및 탭 입력:</strong> Core ML 기반 스와이프 디코딩(FUTO 공개 스와이프 데이터셋 기반), 맨 윗줄 위로 스와이프해 단어 또는 한 글자 대문자 입력(앱 내 대화형 가이드 제공), 추천 표시줄 대체 후보, 선택적 다음 단어 예측을 지원합니다.</li>
+  <li><strong>개인 사전 &amp; 사전 팩:</strong> 한 번의 탭으로 단어를 추가하고 개인 사전을 관리하며, 파일 앱의 대용량 단어 목록을 10,000개 제한 없이 컴파일할 수 있습니다.</li>
+  <li><strong>RAM에서만 처리되는 연락처 &amp; 텍스트 대치:</strong> 전체 접근이나 디스크 기록 없이 연락처 이름을 인식하고 iOS 텍스트 대치 단축어를 확장합니다.</li>
+  <li><strong>선택적 학습 &amp; 프라이빗 모드:</strong> 오타 방지 기능과 함께 기기 내에서 단어(및 선택적 단어 쌍)를 학습하며, 프라이빗 모드에서는 일시 중지되고 민감한 필드에서는 절대 학습하지 않습니다.</li>
+  <li><strong>현지화된 UI를 갖춘 25개 언어 &amp; 21개 레이아웃:</strong> 영어(미국) 오프라인 기본 내장 및 Apple 호스팅 24개 선택 온디맨드 팩(영어 UK/CA/AU, 스페인어, 프랑스어 FR/CA, 독일어, 포르투갈어, 이탈리아어, 네덜란드어, 튀르키예어, 폴란드어, 스웨덴어, 노르웨이어, 덴마크어, 핀란드어, 체코어, 슬로바키아어, 헝가리어, 루마니아어, 카탈루냐어, 인도네시아어, 베트남어, 말레이어) 지원; QWERTY, QWERTY (Ñ), Türkçe Q, Türkçe F, QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ), QWERTZ, QWERTZ (ÄÖÜ), AZERTY, BÉPO, Neo 2, Dvorak, Dvorak (DE), Dvorak (Ñ), Nativo, Colemak, Colemak-DH, Workman, 그리고 새 키보드 레이아웃 학습 게임이 포함된 KASROZ와 ClearFlow 등 21개 지역·인체공학적 레이아웃 제공; Apple 표준 구두점 및 활성 언어를 따르는 7개 언어 UI 메뉴 지원.</li>
+  <li><strong>iPhone &amp; iPad 최적화:</strong> iPhone용 한 손 모드, iPad용 전체 너비·컴팩트·분할 키보드(양쪽 엄지로 한 단어 스와이프 가능), 자유롭게 사용자화할 수 있는 색상 팔레트, 라이트/다크 테마, Liquid Glass를 지원합니다.</li>
+  <li><strong>손쉬운 사용 및 운동 보조 옵션:</strong> VoiceOver, Voice Control, Dynamic Type &amp; 볼드체 텍스트, 항상 대문자 키, 고대비 적응, 동작 줄이기, 고정 Shift 및 고정 123, 조절 가능한 스와이프 시작 거리를 제공합니다.</li>
+</ul>
+</div>
+</details>
+
+<details class="section" id="screenshots">
+<summary><h2>스크린샷</h2></summary>
+<div class="section-body">
+<div class="shots">
+  <button type="button" popovertarget="shot-swiping"><picture><source srcset="/cursive/media/swiping-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/swiping-light.webp" alt="직접 해보기 입력창에서 키 위 스와이프 궤적과 상단 대체 후보가 표시된 상태로 단어를 스와이프하는 화면" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-practice"><picture><source srcset="/cursive/media/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/practice-light.webp" alt="단어의 키가 강조된 시간 제한 단어 게임에서 5행 KASROZ 스와이프 레이아웃을 연습하는 화면" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-themes"><picture><source srcset="/cursive/media/themes-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/themes-light.webp" alt="Liquid Glass가 켜진 상태에서 키보드 테마를 선택하는 화면" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-dictionary"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="내장 사전을 검색하는 화면" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-privacy"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="정보 화면의 개인정보 보호 요약" width="600" height="1304" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="shot-swiping" popover><button type="button" popovertarget="shot-swiping" popovertargetaction="hide" aria-label="닫기"><picture><source srcset="/cursive/media/swiping-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/swiping-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-practice" popover><button type="button" popovertarget="shot-practice" popovertargetaction="hide" aria-label="닫기"><picture><source srcset="/cursive/media/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/practice-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-themes" popover><button type="button" popovertarget="shot-themes" popovertargetaction="hide" aria-label="닫기"><picture><source srcset="/cursive/media/themes-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/themes-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-dictionary" popover><button type="button" popovertarget="shot-dictionary" popovertargetaction="hide" aria-label="닫기"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-privacy" popover><button type="button" popovertarget="shot-privacy" popovertargetaction="hide" aria-label="닫기"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="faq">
+<summary><h2>자주 묻는 질문</h2></summary>
+<div class="section-body">
+<h3>iPhone이나 iPad에서 Cursive를 쓰려면 전체 접근 권한이 필요한가요?</h3>
+<p>아니요. Cursive는 <code>RequestsOpenAccess = NO</code>로 설정되어 있으므로 iOS 자체가 키보드 확장 프로그램의 네트워크 사용을 차단하며 설정에 “전체 접근 허용” 스위치조차 표시하지 않습니다.</p>
+<h3>스와이프할 때 Cursive가 욕설을 검열하거나 구문을 차단하나요?</h3>
+<p>아니요. 약 ~173,000개 단어로 구성된 내장 사전의 모든 단어는 속어와 욕설을 포함해 숨겨진 스와이프나 구문 차단 목록 없이 실제 사용 빈도 그대로 스와이프할 수 있습니다. 비하 표현은 인접한 키로의 실수 입력을 막기 위해 근소한 경합 상황에서만 기본으로 순위가 밀리며, 언제든 필터 없음으로 전환하거나 욕설 순위도 낮추고 개별 단어를 덜 추천하거나 끌 수 있습니다.</p>
+<h3>Cursive의 자동 교정은 어떻게 제 의도를 바꾸지 않나요?</h3>
+<p>자동 교정은 기본적으로 ‘균형’ 단계로 켜져 있으며 사용자가 완전히 제어할 수 있습니다(신중, 균형, 적극 또는 끄기). 노이즈 채널 모델은 2D 탭 위치와 메모리 내 세션 터치 보정값을 최대 16개 이전 단어의 문장 문맥과 함께 가중 평가하며, 도움이 될 때 최대 2단어 이전 단어까지 되짚어 수정하고, Backspace 한 번으로 되돌린 교정은 이후 영구적으로 다시 적용하지 않습니다.</p>
+<h3>Cursive는 구독제인가요, 일회성 구매인가요?</h3>
+<p>Cursive는 Apple App Store에서 $2.99 USD의 일회성 구매로 제공되며 구독, 광고, 계정, 앱 내 결제가 전혀 없고, 소스 코드는 GitHub에서 Apache 2.0 라이선스로 공개되어 있습니다.</p>
+</div>
+</details>
+
+<p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">소스 코드 (GitHub)</a> · <a href="/ko/cursive/details/">기술 세부 정보</a> · <a href="/ko/cursive/privacy/">개인정보 처리방침</a> · <a href="/ko/support/">지원</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

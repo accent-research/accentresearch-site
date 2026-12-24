@@ -1,0 +1,275 @@
+{
+  "nav": {
+    "hydroponics": "Hydroponika",
+    "cursive": "Cursive",
+    "support": "Wsparcie",
+    "privacy": "Prywatność"
+  },
+  "footer": "© 2026 Accent Research LLC",
+  "common": {
+    "close": "Zamknij",
+    "app_store": "App Store",
+    "github": "GitHub",
+    "source_github": "Kod źródłowy (GitHub)",
+    "about_cursive": "O Cursive",
+    "technical_details": "Szczegóły techniczne",
+    "privacy_policy": "Polityka prywatności",
+    "cursive_privacy_policy": "Polityka prywatności Cursive",
+    "how_to": "Instrukcja",
+    "support": "Wsparcie"
+  },
+  "home": {
+    "title": "Accent Research — Prywatne oprogramowanie i systemy lokalne",
+    "description": "Accent Research LLC tworzy oprogramowanie i systemy stawiające na prywatność, które przechowują Twoje dane na Twoich własnych urządzeniach.",
+    "lead": "Accent Research LLC tworzy oprogramowanie i systemy, które przechowują Twoje dane na Twoich własnych urządzeniach.",
+    "hydro_h2": "Sterowanie hydroponiką",
+    "hydro_p": "Zautomatyzowany system dla farm hydroponicznych, który pobiera próbki, dozuje składniki i steruje środowiskiem uprawy, działając we własnej sieci farmy bez usług w chmurze. W trakcie prac.",
+    "hydro_link": "O systemie sterowania hydroponiką",
+    "cursive_h2": "Cursive",
+    "cursive_p": "<strong>Cursive Swipe Keyboard</strong> to niefiltrowana klawiatura open source z pisaniem przez przeciąganie i stukanie dla iPhone’a i iPada, która niczego nigdzie nie wysyła (jednorazowy zakup $2.99). Działa z wyłączonym Pełnym dostępem, więc sam iOS blokuje jej dostęp do sieci.",
+    "contact_h2": "Kontakt",
+    "contact_p": "Aby uzyskać pomoc dotyczącą Cursive, zobacz <a href=\"/support/\">Wsparcie</a>. W sprawach prywatności zobacz <a href=\"/privacy/\">Prywatność</a>."
+  },
+  "cursive": {
+    "title": "Cursive Swipe Keyboard — Prywatna, niecenzurowana klawiatura iOS",
+    "description": "Cursive to prywatna, niecenzurowana klawiatura offline do pisania przez przeciąganie i stukanie na iPhonie i iPadzie. Działa bez Pełnego dostępu, zero telemetrii, open source.",
+    "og_description": "Rozpoznawanie przeciągnięć Core ML na urządzeniu i kontrolowana przez użytkownika autokorekta kanału z szumem, która pisze to, co masz na myśli. Działa bez Pełnego dostępu — zero dostępu do sieci, zero telemetrii, open source.",
+    "og_image_alt": "Wpisywanie słowa przez przeciągnięcie w Cursive Swipe Keyboard na iPhonie w trybie ciemnym",
+    "ld_os": "iOS 26.0 lub nowszy, iPadOS 26.0 lub nowszy",
+    "lead": "Prywatna, niecenzurowana klawiatura z pisaniem przez przeciąganie dla iPhone’a i iPada, która zatrzymuje to, co piszesz, na Twoim urządzeniu.",
+    "intro_p1": "Cursive działa z wyłączonym Pełnym dostępem, więc sam iOS blokuje jej dostęp do sieci, a aplikacja nie zawiera analityki, reklam, śledzenia ani własnych serwerów (opcjonalne dodatkowe pakiety językowe są hostowane przez Apple i pobierane wyłącznie na żądanie w <strong>Ustawienia → Języki</strong>). Każde słowo w jej słowniku zachowuje swoją rzeczywistą częstość bez <a href=\"https://swipeblocked.com\">ukrytych list blokowanych przeciągnięć lub fraz</a> ani cichego podmieniania tego, co masz na myśli. Uczenie się jest opcjonalne, widoczne i można je wyczyścić jednym stuknięciem. Zobacz <a href=\"/cursive/details/\">Szczegóły techniczne</a>, aby dowiedzieć się, jak działają modele na urządzeniu i z czego składa się rozmiar aplikacji.",
+    "intro_p2": "<a href=\"https://apps.apple.com/app/cursive-swipe/id6834829912\"><strong>Dostępna w App Store</strong></a> na iPhone’a i iPada — jednorazowy zakup $2.99. Bez subskrypcji, bez konta, bez chmury, bez telemetrii. <a href=\"https://github.com/accent-research/cursive\">Kod open source na GitHub</a> (Apache 2.0).",
+    "howto_summary": "Instrukcja",
+    "howto_enable_h3": "Włącz klawiaturę",
+    "howto_enable_p": "Otwórz Cursive, stuknij <strong>Otwórz Cursive w Ustawieniach → Klawiatury</strong> i włącz <strong>Cursive</strong>, a następnie przytrzymaj klawisz globusa w dowolnym polu tekstowym, aby się na nią przełączyć (przełącznik Pełnego dostępu nie jest potrzebny ani wyświetlany).",
+    "howto_swipe_h3": "Przeciągaj, pisz wielkimi literami i używaj skrótów",
+    "howto_swipe_p": "Przesuwaj palcem po literach, aby pisać słowa przeciągnięciem (w układach podzielonych lub z opcją <strong>Klawisze → Przeciąganie dwoma kciukami</strong> oba kciuki mogą kontynuować jedno słowo; blok numeryczny też obsługuje przeciąganie). Aby użyć wielkiej litery, przesuń palec od pierwszej litery słowa w górę na pasek sugestii i kontynuuj przeciąganie — albo unieś palec nad górnym rzędem, aby wpisać pojedynczą wielką literę (poćwicz w <strong>Przeciągnij w górę po wielką literę</strong>). Przytrzymaj i puść klawisze <code>Q</code>–<code>P</code> dla cyfr <code>1</code>–<code>0</code> lub inne klawisze dla symboli i znaków akcentowanych, przeciągnij spację, aby przesuwać kursor, i korzystaj z przycisków <code>https://</code>, <code>www.</code> oraz <code>.com</code>/<code>.org</code>/<code>.net</code> w paskach adresowych.",
+    "howto_tune_h3": "Dostrój poprawki, cofanie i filtrowanie słów",
+    "howto_tune_p": "Stuknij <strong>Backspace</strong> raz tuż po automatycznej poprawce (lub stuknij oryginalne słowo na pasku), aby je przywrócić i zablokować tę poprawkę na resztę sesji. Przytrzymaj <strong>Backspace</strong>, aby śledzić usuwanie od pierwszego dotknięcia i przyspieszyć do usuwania całych słów (<strong>Klawisze → Usuwaj całe słowa</strong>), z przyciskiem <strong>Cofnij</strong> na pasku po puszczeniu; zsunięcie palca z <strong>Backspace</strong> na dwie litery płynnie zamienia gest w przeciąganie. Jednoznaczne nazwy własne oraz frazy 2–3-wyrazowe są automatycznie pisane wielką literą, a podpowiedzi podczas pisania oferują uzupełnienia przedrostków z rodziny wyrazów nawet przy drobnych literówkach. Dostosuj <strong>Pisanie → Poprawki</strong> (<strong>Ostrożna</strong>, <strong>Zrównoważona</strong>, <strong>Śmiała</strong> lub wyłączone) oraz <strong>Uczenie się → Wulgarne słowa</strong> (domyślnie <strong>Mniej obelg</strong>, <strong>Mniej obelg i wulgaryzmów</strong> lub <strong>Bez filtrowania</strong>).",
+    "howto_langs_h3": "Języki i układy",
+    "howto_langs_p": "Angielski (USA) jest wbudowany offline. W <strong>Ustawienia → Języki</strong> możesz pobrać opcjonalne pakiety hostowane przez Apple wyłącznie na żądanie dla języków: <strong>angielski (Wielka Brytania, Kanada, Australia)</strong>, <strong>hiszpański</strong>, <strong>francuski (Francja, Kanada)</strong>, <strong>niemiecki</strong>, <strong>portugalski</strong>, <strong>włoski</strong>, <strong>niderlandzki</strong>, <strong>turecki</strong>, <strong>polski</strong>, <strong>szwedzki</strong>, <strong>norweski</strong>, <strong>duński</strong>, <strong>fiński</strong>, <strong>czeski</strong>, <strong>słowacki</strong>, <strong>węgierski</strong>, <strong>rumuński</strong>, <strong>kataloński</strong>, <strong>indonezyjski</strong>, <strong>wietnamski</strong> i <strong>malajski</strong> (24 pakiety opcjonalne; wykluczone z kopii zapasowych; nigdy nie pobierane automatycznie). Każdy język pokazuje wyłącznie swoje autentyczne układy regionalne i ergonomiczne — łącznie 21, w tym <strong>QWERTY (Ñ)</strong>, <strong>Türkçe Q</strong>, <strong>Türkçe F</strong>, <strong>QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)</strong>, <strong>QWERTZ</strong>, <strong>QWERTZ (ÄÖÜ)</strong>, <strong>AZERTY</strong> (z <code>'</code>), <strong>BÉPO</strong>, <strong>Neo 2</strong>, <strong>Dvorak (DE)</strong>, <strong>Dvorak (Ñ)</strong> i <strong>Nativo</strong> — z interpunkcją zgodną ze wzorcami Apple (<code>¿</code>/<code>¡</code> pod <code>123</code> oraz po przytrzymaniu <code>V</code>/<code>B</code> w układach literowych hiszpańskiego/katalońskiego, zlokalizowane domeny <code>.com</code>, turecka wielkość liter <code>i</code>/<code>İ</code> i <code>ı</code>/<code>I</code>). Menu aplikacji i klawiatury są przetłumaczone na 7 języków i automatycznie podążają za aktywnym językiem (wracając do języka urządzenia, gdy tłumaczenie jest niedostępne).",
+    "howto_private_h3": "Tryb prywatny",
+    "howto_private_items": [
+      "<strong>Co robi:</strong> wstrzymuje uczenie się słów i par słów, przestaje używać wyuczonych słów do sortowania sugestii, wyłącza autokorektę oraz ukrywa na pasku podpowiedzi echa wpisywanych słów, uzupełnienia, przewidywania następnego słowa, przywołane przeciągnięcia i przyciski cofania. Twój <strong>Słownik osobisty</strong> nadal działa. Gdy tryb jest aktywny, obok ikony menu na górnym pasku pojawia się przekreślone oko.",
+      "<strong>Dlaczego istnieje:</strong> mimo że Cursive działa całkowicie offline (<code>RequestsOpenAccess = NO</code>), możesz nie chcieć, aby poufne słowa, kody lub prywatne rozmowy trafiały do lokalnej listy wyuczonych słów albo pojawiały się na pasku, gdzie ktoś obok mógłby je zobaczyć.",
+      "<strong>Kiedy się włącza:</strong> włącza się <strong>automatycznie</strong> w polach poufnych (hasła, kody jednorazowe, numery kart kredytowych, nazwy użytkownika, e-mail, adresy URL, pola liczbowe/telefoniczne oraz wyszukiwarki internetowe — w standardowych polach haseł i numerów telefonów sam iOS używa klawiatury systemowej). Możesz go też przełączyć <strong>ręcznie</strong> w menu górnego paska klawiatury, gdzie pozostaje włączony między polami, dopóki go nie wyłączysz — co przydaje się w aplikacjach pulpitu zdalnego, terminalach lub polach niestandardowych, których aplikacje nie oznaczają jako poufne."
+    ],
+    "howto_menu_h3": "Menu górnego paska klawiatury (suwaki / przycisk menu)",
+    "howto_menu_p": "Znajduje się w prawym górnym rogu klawiatury (w lewym górnym, jeśli <strong>Klawisze → Ręka</strong> jest ustawiona na <strong>Lewa</strong>) i ma postać trzech poziomych suwaków.",
+    "howto_menu_items": [
+      "<strong>Dlaczego jest oddzielne od aplikacji Cursive:</strong> ponieważ Cursive działa bez Pełnego dostępu (<code>RequestsOpenAccess = NO</code>), iOS utrzymuje rozszerzenie klawiatury i aplikację Cursive w osobnych piaskownicach. Klawiatura może odczytywać ustawienia aplikacji i Słownik osobisty, ale nie może do nich zapisywać — a aplikacja nie może bezpośrednio przeglądać list wyuczonych słów klawiatury (może jedynie zlecić pełne czyszczenie przez <strong>Usuń wyuczone dane</strong>).",
+      "<strong>Czym steruje:</strong> przełączaniem aktywnych języków z listy <strong>Język</strong> (każdy zainstalowany język pojawia się automatycznie, gdy zainstalowano więcej niż jeden); przełączaniem <strong>Trybu prywatnego</strong>; przełączaniem trybu <strong>Klawiatura jednoręczna</strong> na iPhonie (w pionie) lub <strong>Klawiatura podzielona</strong> na iPadzie i rozłożonych telefonach szerokoekranowych (tymczasowo nadpisując ustawienie aplikacji do czasu jego zmiany w aplikacji); ukrywaniem klawiatury na iPhonie; oraz zarządzaniem <strong>Wyuczonymi słowami</strong> przechowywanymi wewnątrz klawiatury (wyszukiwanie własnymi klawiszami klawiatury, sortowanie A–Z lub według użycia, zapominanie słów <strong>Do przeciągania</strong>, promowanie lub zapominanie słów <strong>Jeszcze nie do przeciągania</strong>, przywracanie słów <strong>Sugerowane rzadziej</strong>, przeglądanie <strong>Moich dodanych słów</strong> i wpisywanie ich przyciskiem <strong>Wpisz</strong> do Słownika osobistego aplikacji lub <strong>Usuń wszystkie wyuczone dane</strong> dwoma stuknięciami).",
+      "<strong>Czego nie kontroluje i do czego nie ma dostępu:</strong> ustawień całej aplikacji (motywu, układu liter, siły autokorekty, preferencji wulgarnych słów, haptyki, wysokości klawiatury, szerokości jednoręcznej w procentach i przełączników uczenia się) oraz Twojego <strong>Słownika osobistego</strong> czy <strong>Pakietów słowników</strong> — zmieniaj je w <strong>aplikacji Cursive</strong>."
+    ],
+    "howto_dict_h3": "Zarządzaj słownikiem osobistym",
+    "howto_dict_p": "Znajdziesz go w <strong>aplikacji Cursive → Uczenie się → Słownik osobisty</strong> (mieści do <strong>10,000 słów</strong>, zawsze dostępnych do przeciągania nawet w Trybie prywatnym, nigdy niepoprawianych przez autokorektę i natychmiast dostępnych dla klawiatury).",
+    "howto_dict_items": [
+      "<strong>Dodawanie słów:</strong> stuknij <strong>Dodaj słowa</strong> (<code>+</code>) i wpisz słowa po jednym w wierszu albo oddzielone spacjami lub przecinkami (wielką literę wpisuj tylko przy słowach, które zawsze mają zaczynać się wielką literą, np. imionach). Aby przenieść słowa, przy których stuknąłeś <strong>Dodaj „słowo”</strong> na pasku sugestii klawiatury, otwórz <strong>Słownik osobisty → Dodaj słowa</strong>, następnie otwórz menu górnego paska klawiatury → <strong>Wyuczone słowa → Moje dodane słowa → Wpisz</strong> (stuknij dowolne słowo wcześniej, aby je pominąć) i stuknij <strong>Dodaj</strong>.",
+      "<strong>Edycja, wyszukiwanie i usuwanie:</strong> filtruj polem wyszukiwania, stuknij słowo, aby je edytować lub usunąć, przeciągnij w lewo na słowie, aby je usunąć, albo stuknij <strong>Usuń wszystkie słowa</strong> (wcześniej wykonaj eksport, jeśli chcesz mieć kopię zapasową).",
+      "<strong>Import i eksport przez Pliki:</strong> <strong>Importuj z Plików</strong> wczytuje zwykłe listy słów, listy frekwencyjne, pliki Androida (AOSP, HeliBoard), Hunspell <code>.dic</code> oraz pliki Gboard (także wewnątrz archiwów <code>.zip</code>, <code>.gz</code> i <code>.tar.gz</code> do 200 MB) i pokazuje podgląd tego, co zostanie dodane; <strong>Eksportuj do Plików</strong> zapisuje prosty plik z jednym słowem w wierszu do kopii zapasowych lub przeniesienia na inne urządzenie.",
+      "<strong>Wbudowany słownik i Pakiety słowników:</strong> z tego samego ekranu możesz przeszukiwać lub wyłączać pojedyncze słowa we <strong>Wbudowanym słowniku</strong> albo przejrzeć <strong>Gdzie znaleźć listy słów</strong>. W przypadku list większych niż 10,000 słów skompiluj je w <strong>Uczenie się → Pakiety słowników</strong> bez limitu 10,000 słów."
+    ],
+    "howto_width_h3": "Węższa klawiatura (jednoręczna) i układy iPada",
+    "howto_width_items": [
+      "<strong>iPhone (pionowo):</strong> włącz lub wyłącz tryb <strong>Klawiatura jednoręczna</strong> z menu górnego paska klawiatury (ikona jednej ręki obok Ukryj klawiaturę), aby zwęzić klawisze w stronę wybranej ręki (<strong>Klawisze → Ręka</strong>, Lewa lub Prawa).",
+      "<strong>Dostosuj szerokość:</strong> w aplikacji Cursive w <strong>Klawisze → Ręka → Szerokość jednoręczna</strong> ustaw zwężoną klawiaturę w dowolnym zakresie od <strong>65% do 90%</strong> szerokości ekranu (domyślnie <strong>80%</strong>, co 5%).",
+      "<strong>Zmień stronę lub wróć do pełnej szerokości:</strong> na pustym marginesie obok zwężonych klawiszy stuknij strzałkę, aby przesunąć klawisze na przeciwną stronę, albo stuknij przycisk rozwijania, aby wrócić do pełnej szerokości.",
+      "<strong>iPad:</strong> wybierz <strong>Pełna szerokość</strong>, <strong>Kompaktowa</strong> (węższy wyśrodkowany blok, krótszy do przeciągania) lub <strong>Podzielona</strong> (połowa przy każdej krawędzi do przeciągania dwoma kciukami) w <strong>Klawisze → Klawisze iPada</strong>, z szybkim skrótem <strong>Klawiatura podzielona</strong> w menu górnego paska klawiatury."
+    ],
+    "howto_layouts_h3": "Układy, motywy i komfort motoryczny",
+    "howto_layouts_p": "Przełączaj się między <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong> i <strong>ClearFlow</strong> w <strong>Klawisze → Układ</strong> (a nowego układu nauczysz się bez zmiany aktywnego ustawienia w <strong>Ćwicz przeciąganie</strong>). Dostosuj jasne i ciemne palety oraz Liquid Glass w <strong>Motyw</strong> albo włącz <strong>Trwały Shift</strong>, <strong>Trwałe 123</strong>, <strong>Zawsze pokazuj wielkie litery na klawiszach</strong> i większy <strong>Dystans rozpoczęcia przeciągnięcia</strong> w <strong>Klawisze</strong> i <strong>Przeciąganie</strong>.",
+    "features_summary": "Funkcje",
+    "features_items": [
+      "<strong>Twoje słowa pod Twoją kontrolą:</strong> slang i przekleństwa zachowują rzeczywistą częstość bez ukrytych list blokowanych słów; obelgi domyślnie przegrywają w remisach, aby uniknąć przypadkowych pomyłek, a w każdej chwili możesz przełączyć na Bez filtrowania, obniżyć też priorytet wulgaryzmów albo oznaczyć pojedyncze słowo jako sugerowane rzadziej bądź je wyłączyć.",
+      "<strong>Przeciąganie lub stukanie z podglądem na żywo:</strong> dekodowanie przeciągnięć Core ML (zbudowane na publicznym zbiorze przeciągnięć FUTO), przeciągnięcie w górę nad górny rząd w celu wpisania słowa wielką literą lub pojedynczej wielkiej litery (z interaktywnym przewodnikiem w aplikacji), alternatywy na pasku sugestii oraz opcjonalne przewidywania następnego słowa.",
+      "<strong>Słownik osobisty i pakiety słowników:</strong> dodawaj słowa jednym stuknięciem, prowadź swój słownik osobisty lub kompiluj duże listy słów z Plików bez limitu 10,000 słów.",
+      "<strong>Kontakty i Zastępowanie tekstu w pamięci RAM:</strong> rozpoznaje imiona i nazwiska z Kontaktów oraz rozwija skróty iOS Zastępowania tekstu bez Pełnego dostępu ani zapisów na dysku.",
+      "<strong>Opcjonalne uczenie się i tryb prywatny:</strong> uczy się słów (i opcjonalnych par słów) na urządzeniu z ochroną przed literówkami, wstrzymuje naukę w trybie prywatnym i nigdy nie uczy się w polach poufnych.",
+      "<strong>25 języków i 21 układów ze zlokalizowanym interfejsem:</strong> angielski (USA) wbudowany offline oraz 24 opcjonalne pakiety hostowane przez Apple na żądanie (angielski UK/CA/AU, hiszpański, francuski FR/CA, niemiecki, portugalski, włoski, niderlandzki, turecki, polski, szwedzki, norweski, duński, fiński, czeski, słowacki, węgierski, rumuński, kataloński, indonezyjski, wietnamski i malajski); 21 układów regionalnych i ergonomicznych, w tym QWERTY, QWERTY (Ñ), Türkçe Q, Türkçe F, QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ), QWERTZ, QWERTZ (ÄÖÜ), AZERTY, BÉPO, Neo 2, Dvorak, Dvorak (DE), Dvorak (Ñ), Nativo, Colemak, Colemak-DH, Workman, a także KASROZ i ClearFlow z grą pomagającą uczyć się nowych układów klawiatury; interpunkcja zgodna ze wzorcami Apple oraz menu interfejsu w 7 językach podążające za aktywnym językiem.",
+      "<strong>Stworzona dla iPhone’a i iPada:</strong> tryb jednoręczny na iPhonie; klawiatura pełnoekranowa, kompaktowa i podzielona na iPadzie, gdzie oba kciuki mogą przeciągać jedno słowo; w pełni konfigurowalne palety kolorów, jasne i ciemne motywy oraz Liquid Glass.",
+      "<strong>Dostępność i opcje motoryczne:</strong> VoiceOver, Voice Control, Dynamic Type i Pogrubiony tekst, klawisze zawsze wielkimi literami, dopasowanie wysokiego kontrastu, Redukuj ruch, Trwały Shift i Trwałe 123 oraz regulowany dystans rozpoczęcia przeciągnięcia."
+    ],
+    "screenshots_summary": "Zrzuty ekranu",
+    "shot_swiping_alt": "Wpisywanie słowa przez przeciągnięcie w polu wypróbowania ze śladem przeciągnięcia na klawiszach i alternatywami powyżej",
+    "shot_practice_alt": "Ćwiczenie pięciorzędowego układu przeciągania KASROZ w grze słownej na czas z podświetlonymi klawiszami słowa",
+    "shot_themes_alt": "Wybór motywu klawiatury z włączonym efektem Liquid Glass",
+    "shot_dictionary_alt": "Wyszukiwanie we wbudowanym słowniku",
+    "shot_privacy_alt": "Podsumowanie prywatności na ekranie Informacje",
+    "faq_summary": "Często zadawane pytania",
+    "faq": [
+      {
+        "q": "Czy Cursive wymaga Pełnego dostępu na iPhonie lub iPadzie?",
+        "a_html": "Nie. Cursive ustawia <code>RequestsOpenAccess = NO</code>, więc sam iOS blokuje rozszerzeniu klawiatury dostęp do sieci i nawet nie wyświetla przełącznika „Pozwól na pełny dostęp” w Ustawieniach.",
+        "a_text": "Nie. Cursive ustawia RequestsOpenAccess na NO, więc sam iOS blokuje rozszerzeniu klawiatury dostęp do sieci i nawet nie wyświetla przełącznika Pozwól na pełny dostęp w Ustawieniach."
+      },
+      {
+        "q": "Czy Cursive cenzuruje przekleństwa lub blokuje frazy podczas przeciągania?",
+        "a_html": "Nie. Każde słowo z jej wbudowanego słownika liczącego ~173,000 słów można wpisać przez przeciągnięcie z jego rzeczywistą częstością, włącznie ze slangiem i przekleństwami, bez ukrytych list blokowanych przeciągnięć czy fraz. Obelgi domyślnie przegrywają w bliskich remisach, aby zapobiec przypadkowym sąsiednim pomyłkom, a w dowolnym momencie możesz przełączyć na Bez filtrowania, obniżyć też priorytet wulgaryzmów albo oznaczyć pojedyncze słowo jako sugerowane rzadziej bądź je wyłączyć.",
+        "a_text": "Nie. Każde słowo z jej wbudowanego słownika liczącego ~173,000 słów można wpisać przez przeciągnięcie z jego rzeczywistą częstością, włącznie ze slangiem i przekleństwami, bez ukrytych list blokowanych przeciągnięć czy fraz. Obelgi domyślnie przegrywają w bliskich remisach, aby zapobiec przypadkowym sąsiednim pomyłkom, a w dowolnym momencie możesz przełączyć na Bez filtrowania, obniżyć też priorytet wulgaryzmów albo oznaczyć pojedyncze słowo jako sugerowane rzadziej bądź je wyłączyć."
+      },
+      {
+        "q": "Jak autokorekta Cursive unika zmieniania tego, co chcę powiedzieć?",
+        "a_html": "Automatyczna poprawka jest domyślnie włączona na poziomie Zrównoważona i w pełni kontrolowana przez użytkownika (Ostrożna, Zrównoważona, Śmiała lub wyłączona). Jej model kanału z szumem waży pozycje stuknięć 2D oraz przechowywaną w pamięci kalibrację dotyku dla sesji względem maksymalnie 16 poprzednich słów kontekstu zdania, w razie potrzeby koryguje wcześniejsze słowo w ramach dwusłownego spojrzenia wstecz i trwale wycofuje poprawkę, jeśli cofniesz ją pojedynczym Backspace.",
+        "a_text": "Automatyczna poprawka jest domyślnie włączona na poziomie Zrównoważona i w pełni kontrolowana przez użytkownika (Ostrożna, Zrównoważona, Śmiała lub wyłączona). Jej model kanału z szumem waży pozycje stuknięć 2D oraz przechowywaną w pamięci kalibrację dotyku dla sesji względem maksymalnie 16 poprzednich słów kontekstu zdania, w razie potrzeby koryguje wcześniejsze słowo w ramach dwusłownego spojrzenia wstecz i trwale wycofuje poprawkę cofniętą pojedynczym Backspace."
+      },
+      {
+        "q": "Czy Cursive to subskrypcja, czy zakup jednorazowy?",
+        "a_html": "Cursive to jednorazowy zakup za $2.99 USD w Apple App Store bez subskrypcji, bez reklam, bez konta i bez zakupów w aplikacji, a jej kod źródłowy jest otwarty na licencji Apache 2.0 na GitHub.",
+        "a_text": "Cursive to jednorazowy zakup za $2.99 USD w Apple App Store bez subskrypcji, bez reklam, bez konta i bez zakupów w aplikacji, a jej kod źródłowy jest otwarty na licencji Apache 2.0 na GitHub."
+      }
+    ]
+  },
+  "details": {
+    "title": "Szczegóły techniczne Cursive — Accent Research",
+    "description": "Jak Cursive Swipe Keyboard działa na urządzeniu: modele Core ML przeciągnięć i kontekstu, autokorekta kanału z szumem, schemat przetwarzania i podział rozmiaru aplikacji.",
+    "og_description": "Jak Cursive lokalnie zamienia przeciągnięcia i stuknięcia w tekst na Twoim iPhonie lub iPadzie oraz co składa się na pakiet aplikacji.",
+    "h1": "Szczegóły techniczne Cursive",
+    "lead": "Jak Cursive lokalnie zamienia przeciągnięcia i stuknięcia w tekst na Twoim iPhonie lub iPadzie oraz co składa się na pakiet aplikacji.",
+    "how_summary": "Jak działa Cursive",
+    "how_p": "Wszystko działa lokalnie na Twoim iPhonie lub iPadzie w milisekundach, z klawiaturą poza głównym wątkiem, aby klawisze pozostawały responsywne:",
+    "how_items": [
+      "<strong>Modele Core ML na urządzeniu:</strong> koder przeciągnięć o 0.64M parametrów zamienia ścieżkę palca na prawdopodobieństwa liter, a transformer kontekstu zdania o 11.6M parametrów (łączony z tabelą n-gramów) ocenia kandydatów względem maksymalnie 16 poprzednich słów.",
+      "<strong>Kontrolowana przez użytkownika autokorekta kanału z szumem:</strong> domyślnie ustawiona na Zrównoważona (z możliwością zmiany na Ostrożna, Śmiała lub wyłączenia), waży pozycje stuknięć 2D względem kontekstu zdania, może poprawić wcześniejsze słowo, gdy następne je ujednoznaczni, i trwale się wycofuje, jeśli cofniesz poprawkę jednym Backspace.",
+      "<strong>Słowniki i kontekst w pamięci:</strong> niefiltrowany wbudowany słownik liczący ~173,000 słów, Twój Słownik osobisty, skompilowane pakiety słowników z Plików oraz nazwy z Kontaktów i skróty iOS Zastępowania tekstu trzymane wyłącznie w pamięci.",
+      "<strong>Prywatność wbudowana w konstrukcję:</strong> Cursive ustawia <code>RequestsOpenAccess = NO</code>, więc iOS blokuje rozszerzeniu klawiatury dostęp do sieci i nie pokazuje przełącznika „Pozwól na pełny dostęp” w Ustawieniach, a testy budowania CI zabraniają używania API sieciowych."
+    ],
+    "diagram_alt": "Schemat blokowy pokazujący, jak Cursive zamienia przeciągnięcie lub wpisane słowo w tekst",
+    "size_summary": "Podział rozmiaru aplikacji",
+    "size_p1": "Cursive umieszcza podstawowe modele i słownik angielski (<code>en-US</code>) wewnątrz bazowej aplikacji, dzięki czemu angielski działa offline od razu po instalacji; opcjonalne dodatkowe pakiety językowe są hostowane przez Apple (Managed Background Assets) i pobierane wyłącznie na żądanie w <strong>Ustawienia → Języki</strong> (wykluczone z kopii zapasowych). Przed odchudzaniem App Store Thinning dla konkretnego urządzenia zainstalowany pakiet bazowy <code>arm64</code> zajmuje <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> skompresowanego pobrania) — około <strong>84%</strong> to dane językowe i gestowe offline, a <strong>3.1 MB</strong> to skompilowany kod Swift bez żadnych zewnętrznych frameworków.",
+    "th_component": "Składnik",
+    "th_installed": "Po instalacji",
+    "th_download": "Pobieranie",
+    "rows": [
+      [
+        "Neuronowy model kontekstu",
+        "Transformer Core ML 256×4 o 11.6M parametrów w fp16 i słownik binarny 32,768 słów",
+        "24.2 MB (40.4%)",
+        "21.8 MB"
+      ],
+      [
+        "Tabela kontekstu 3-gramów",
+        "Lokalna tabela n-gramów z wycofaniem łączona z modelem neuronowym",
+        "17.2 MB (28.7%)",
+        "11.5 MB"
+      ],
+      [
+        "Wbudowany słownik angielski",
+        "Mapowany w pamięci leksykon trie o ~173,000 słów z rzeczywistymi częstościami",
+        "7.4 MB (12.3%)",
+        "3.3 MB"
+      ],
+      [
+        "Skompilowane ikony aplikacji",
+        "Wstępnie wyrenderowane warstwy ikon jasnych, ciemnych, barwionych i Liquid Glass, odchudzane na urządzenie przez App Store",
+        "6.4 MB (10.6%)",
+        "6.3 MB"
+      ],
+      [
+        "Cały skompilowany kod Swift",
+        "Aplikacja kontenerowa, rozszerzenie klawiatury i współdzielony silnik; zero zewnętrznych SDK",
+        "3.1 MB (5.1%)",
+        "1.3 MB"
+      ],
+      [
+        "Koder gestów przeciągania",
+        "Model przeciągnięć ConvNeXt CTC Core ML o 0.64M parametrów",
+        "1.4 MB (2.3%)",
+        "1.2 MB"
+      ],
+      [
+        "Emoji, filtry i noty",
+        "Katalog wyszukiwania emoji offline, opcjonalna lista słów do rozstrzygania remisów, licencje i podpisy kodu",
+        "0.3 MB (0.5%)",
+        "0.1 MB"
+      ]
+    ],
+    "total_label": "Łącznie (przed odchudzeniem)",
+    "total_installed": "59.8 MB (100%)",
+    "total_download": "45.4 MB",
+    "size_p2": "iOS mapuje w pamięci skompilowane wagi Core ML, słownik binarny, słownik trie oraz tabelę n-gramów bezpośrednio z dysku jako czyste strony tylko do odczytu, utrzymując niskie aktywne zużycie pamięci RAM przez rozszerzenie klawiatury mimo dołączenia ~50 MB danych językowych offline."
+  },
+  "cursive_privacy": {
+    "title": "Polityka prywatności Cursive — Accent Research",
+    "description": "Cursive nie zbiera żadnych danych. Wszystko, co przechowuje, pozostaje na Twoim urządzeniu.",
+    "h1": "Polityka prywatności Cursive",
+    "updated": "Ostatnia aktualizacja: 23 grudnia 2026 r. Accent Research LLC („my”) wydaje Cursive.",
+    "lead": "<strong>Cursive nie zbiera żadnych danych.</strong> Nic z tego, co piszesz, ani nic o tym, jak korzystasz z aplikacji, nie jest wysyłane do nas ani do nikogo innego.",
+    "net_h2": "Brak dostępu do sieci",
+    "net_p1": "Klawiatura Cursive nigdy nie prosi o <strong>Pełny dostęp</strong>, więc iOS uniemożliwia jej korzystanie z sieci. Aplikacja Cursive nie zawiera własnego kodu sieciowego: żadnej analityki, żadnego raportowania awarii, żadnych reklam, żadnego śledzenia, żadnych zewnętrznych SDK i żadnych własnych serwerów. Angielski (<code>en-US</code>) i podstawowe modele są wbudowane w aplikację; jedyną aktywnością sieciową aplikacji są opcjonalne, pobierane wyłącznie na żądanie pakiety językowe hostowane przez Apple, gdy wyraźnie stukniesz <strong>Pobierz</strong> w <strong>Ustawienia → Języki</strong>. Kod źródłowy Cursive — w tym kontrola budowania zabraniająca ogólnych API sieciowych — jest otwarty na licencji Apache 2.0 na <a href=\"https://github.com/accent-research/cursive\">GitHub</a>.",
+    "net_p2": "W polach haseł iOS używa własnej klawiatury, więc Cursive nigdy ich nie widzi.",
+    "stays_h2": "Co zostaje na Twoim urządzeniu",
+    "stays_items": [
+      "<strong>Ustawienia i motywy</strong> wybrane przez Ciebie w aplikacji.",
+      "<strong>Twój słownik osobisty</strong>: słowa, które dodasz lub zaimportujesz samodzielnie.",
+      "<strong>Pakiety słowników</strong>: listy słów zaimportowane z Plików i skompilowane w aplikacji do odczytu przez klawiaturę.",
+      "<strong>Pakiety językowe</strong>: statyczne pliki słownika i kontekstu, które zdecydujesz się pobrać na żądanie od Apple w <strong>Ustawienia → Języki</strong> (wykluczone z kopii zapasowych; nic wpisanego ani osobistego).",
+      "<strong>Wyuczone słowa</strong> (domyślnie włączone, można wyłączyć): słowa, których pisanie dokończysz, i jak często ich używasz — nigdy całe zdania. Opcjonalne <strong>pary słów</strong> (domyślnie wyłączone) zapamiętują, jakiego słowa użyłeś bezpośrednio po jakim, nigdy więcej niż dwóch słów razem. Nic nie jest zapamiętywane w trybie prywatnym ani w polach oznaczonych przez aplikację jako poufne, takich jak hasła, kody, numery kart, adresy e-mail i adresy internetowe.",
+      "<strong>Ostatnie emoji</strong> wybrane na klawiaturze."
+    ],
+    "stays_p1": "Kształty Twoich przeciągnięć nie są zapisywane. Gdy klawiatura jest otwarta, słowa przed kursorem — oraz, przy włączonym uczeniu się, krótki licznik ostatnich słów i opcjonalnych par słów z bieżącego pola tekstowego — są trzymane wyłącznie w pamięci w celu uszeregowania podpowiedzi i poprawek i są czyszczone po zmianie pola, włączeniu trybu prywatnego, usunięciu wyuczonych danych lub zamknięciu klawiatury. Gdy opcja <strong>Automatyczna poprawka</strong> jest włączona (domyślnie włączona, można ją w każdej chwili wyłączyć w aplikacji), pozycje stuknięć dla bieżącego słowa i jednosłownego spojrzenia wstecz są podobnie trzymane wyłącznie w pamięci i odrzucane zaraz po ukończeniu słowa albo po przesunięciu kursora, zmianie pola lub zamknięciu klawiatury.",
+    "stays_p2": "Podczas działania klawiatura odczytuje również nazwy z Kontaktów oraz systemowe skróty iOS Zastępowania tekstu z systemu iOS (<code>UILexicon</code>) bez Pełnego dostępu. Oba zestawy danych pozostają wyłącznie w pamięci na czas bieżącej sesji klawiatury i nigdy nie są zapisywane na dysku.",
+    "backups_h2": "Kopie zapasowe",
+    "backups_p": "Ustawienia, motywy, Twój słownik osobisty i zaimportowane pakiety słowników są uwzględniane w kopiach zapasowych iPhone’a i iPada jak ustawienia każdej aplikacji. Opcjonalne pobrane pakiety językowe są wykluczone z kopii zapasowych, ponieważ można je w każdej chwili ponownie pobrać od Apple. Wyuczone słowa, pary słów i ostatnie emoji nie trafiają do kopii zapasowych, chyba że włączysz <strong>Uwzględniaj w backupach urządzenia</strong>. Kopia zapasowa iCloud jest szyfrowana od końca do końca tylko przy włączonej Zaawansowanej ochronie danych; w przeciwnym razie klucze przechowuje Apple. Włącz tę opcję tylko wtedy, gdy Twoje kopie zapasowe są szyfrowane od końca do końca.",
+    "control_h2": "Twoja kontrola",
+    "control_p": "Możesz przeglądać, wyłączać i usuwać to, czego Cursive się nauczyła, w aplikacji lub w ustawieniach klawiatury. Usunięcie aplikacji usuwa wszystko, co zapisała na urządzeniu.",
+    "children_h2": "Dzieci",
+    "children_p": "Cursive nie zbiera informacji od nikogo, w tym od dzieci.",
+    "changes_h2": "Zmiany",
+    "changes_p": "Jeśli ta polityka się zmieni, nowa wersja zostanie opublikowana na tej stronie z nową datą. Nie planujemy kiedykolwiek zbierać danych.",
+    "contact_h2": "Kontakt"
+  },
+  "support": {
+    "title": "Wsparcie Cursive — Accent Research",
+    "description": "Kroki konfiguracji, najczęstsze pytania i wsparcie dla Cursive Swipe Keyboard na iPhonie i iPadzie.",
+    "h1": "Wsparcie",
+    "intro": "Pytania, problemy lub pomysły dotyczące Cursive: napisz na <a href=\"mailto:support@accentresearch.dev\">support@accentresearch.dev</a> lub <a href=\"https://github.com/accent-research/cursive/issues\">otwórz zgłoszenie na GitHub</a>. Podaj model urządzenia i wersję iOS.",
+    "setup_h2": "Konfiguracja klawiatury",
+    "setup_steps": [
+      "W aplikacji Cursive stuknij <strong>Otwórz Cursive w Ustawieniach → Klawiatury</strong> i włącz <strong>Cursive</strong> (lub otwórz <strong>Ustawienia → Ogólne → Klawiatura → Klawiatury → Dodaj klawiaturę…</strong> i wybierz <strong>Cursive</strong>).",
+      "W dowolnym polu tekstowym przytrzymaj klawisz globusa i wybierz Cursive."
+    ],
+    "setup_p": "Cursive nie potrzebuje Pełnego dostępu, a iOS nawet nie wyświetli dla niej takiego przełącznika.",
+    "faq_h2": "Częste pytania",
+    "q1": "<strong>Dlaczego w niektórych polach pojawia się klawiatura Apple?</strong> iOS zawsze używa własnej klawiatury w polach haseł i numerów telefonów.",
+    "q2": "<strong>Jak usunąć to, czego nauczyła się Cursive?</strong> W aplikacji Cursive otwórz <strong>Uczenie się → Usuń wyuczone dane</strong> albo użyj <strong>Usuń wszystkie wyuczone dane</strong> w ustawieniach klawiatury."
+  },
+  "hydroponics": {
+    "title": "Sterowanie hydroponiką — Accent Research",
+    "description": "Zautomatyzowany system sterowania hydroponiką działający we własnej sieci farmy.",
+    "h1": "Sterowanie hydroponiką",
+    "lead": "Zautomatyzowany system sterowania uprawą hydroponiczną działający we własnej sieci farmy, bez usług w chmurze.",
+    "p1": "Pobiera próbki wody z każdej strefy uprawy, wylicza jej potrzeby oraz dozuje składniki odżywcze i korektę pH, aby przywrócić docelowe parametry. Utrzymuje zadane poziomy w zbiornikach i steruje wentylatorami, wywietrznikami oraz oświetleniem w każdym obszarze uprawy. Operator nadzoruje i reguluje wszystko z przeglądarki internetowej na dowolnym komputerze, tablecie lub telefonie w sieci farmy.",
+    "status": "W trakcie prac, z planowaną próbą terenową na komercyjnej farmie.",
+    "does_h2": "Co robi",
+    "does_items": [
+      "<strong>Składniki odżywcze:</strong> pobiera próbkę z każdej strefy do centralnego naczynia pomiarowego, mierzy pH, przewodność, temperaturę i rozpuszczony tlen, a następnie dozuje kolejno każdy koncentrat. Część A i część B pozostają rozdzielone aż do dotarcia do strefy, dzięki czemu wapń nie wytrąca się w osad.",
+      "<strong>Woda:</strong> utrzymuje centralny zbiornik i zbiornik każdej strefy na zadanych poziomach z histerezą, aby zawory nie drgały. Każdy zawór jest normalnie zamknięty, więc awaria zasilania lub sieci pozostawia układ zamknięty zamiast zalewać lub opróżniać instalację.",
+      "<strong>Środowisko:</strong> temperatura, wilgotność, CO₂ i światło w każdym obszarze uprawy, z wentylatorami, wywietrznikami i lampami uprawnymi pracującymi według harmonogramów sterownika.",
+      "<strong>Metody uprawy:</strong> NFT, uprawa głębokowodna (stojąca i przepływowa), zalewowo-odpływowa oraz wiadra holenderskie wybierane osobno dla strefy, plus strefa siewek z łagodniejszym przepływem i niższymi docelowymi stężeniami pożywki.",
+      "<strong>Higiena:</strong> przedmuchuje i przepłukuje linię dozującą wodą i powietrzem między strefami oraz sterylizuje strefę między cyklami uprawy w osobnych etapach chemicznych z płukaniem wodą między nimi."
+    ],
+    "built_h2": "Jak jest zbudowany",
+    "built_items": [
+      "Raspberry Pi 4 z systemem Home Assistant, szeroko stosowaną platformą automatyki open source, jako centralny sterownik.",
+      "Czujniki, zawory, pompy i oświetlenie w bezprzewodowej sieci kratowej Zigbee, dzięki czemu obiekt nie wymaga prowadzenia nowego okablowania sygnałowego.",
+      "Własne czujniki tam, gdzie gotowe podzespoły nie wystarczają — na przykład bezkontaktowy czujnik pojemnościowy odróżniający wodę od powietrza wewnątrz przewodu 3/8″, potwierdzający dotarcie każdej dawki i płukania."
+    ]
+  },
+  "privacy": {
+    "title": "Prywatność — Accent Research",
+    "description": "Prywatność w Accent Research i na tej stronie internetowej.",
+    "h1": "Prywatność",
+    "apps_p": "<strong>Nasze aplikacje:</strong> zobacz <a href=\"/cursive/privacy/\">Politykę prywatności Cursive</a>. Cursive nie zbiera żadnych danych.",
+    "site_h2": "Ta strona internetowa",
+    "site_p1": "Ta strona to zwykłe statyczne dokumenty: bez analityki, bez śledzenia i bez własnych skryptów ani plików cookie. Jest hostowana przez Cloudflare, który przetwarza standardowe informacje o żądaniach, takie jak adresy IP, aby dostarczać i chronić stronę; nie używamy tych informacji do identyfikowania ani śledzenia odwiedzających.",
+    "site_p2": "W ramach działania i ochrony strony Cloudflare:",
+    "site_items": [
+      "może poprosić odwiedzającego, którego ruch wygląda na zautomatyzowany, o przejście weryfikacji, a następnie ustawia plik cookie (<code>cf_clearance</code>) potwierdzający jej zaliczenie.",
+      "prosi przeglądarki o zgłaszanie nieudanych połączeń ze stroną do Cloudflare w celu wykrywania problemów sieciowych. Udane wizyty nie są zgłaszane.",
+      "przy części wczytań strony prosi przeglądarkę o zgłoszenie, jakie skrypty uruchamia strona wraz z adresem strony, aby móc wykrywać skrypty, których nie powinno tam być. Raporty te trafiają do Cloudflare i nie zmieniają działania strony."
+    ],
+    "email_h2": "E-mail",
+    "email_p": "Jeśli wyślesz do nas wiadomość e-mail, użyjemy jej treści i adresu wyłącznie w celu odpowiedzi.",
+    "contact_h2": "Kontakt"
+  }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수경재배 제어 — Accent Research</title>
+<meta name="description" content="농장 자체 네트워크에서 실행되는 자동화 수경재배 제어 시스템.">
+<link rel="canonical" href="https://accentresearch.dev/ko/hydroponics/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/ko/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/ko/hydroponics/">수경재배</a><a href="/ko/cursive/">Cursive</a><a href="/ko/support/">지원</a><a href="/ko/privacy/">개인정보 보호</a></nav>
+  <details class="lang-picker"><summary>한국어</summary><div class="lang-menu"><a href="/hydroponics/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/hydroponics/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/hydroponics/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/hydroponics/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/hydroponics/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/hydroponics/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/hydroponics/" hreflang="ko" lang="ko" dir="ltr" aria-current="page">한국어</a><a href="/nl/hydroponics/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/hydroponics/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/hydroponics/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/hydroponics/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/hydroponics/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/hydroponics/" hreflang="uk" lang="uk" dir="ltr">Українська</a></div></details>
+</header>
+<main>
+<h1>수경재배 제어</h1>
+<p class="lead">클라우드 서비스 없이 농장 자체 네트워크에서 실행되는 수경재배 자동 제어 시스템입니다.</p>
+<p>각 재배 구역의 물을 샘플링해 필요한 성분을 계산한 뒤, 양액과 pH 보정제를 투입해 목표치로 맞춥니다. 저장 탱크 수위를 설정값으로 유지하며 각 재배 구역의 팬, 환기창 및 조명을 제어합니다. 운영자는 농장 네트워크에 연결된 컴퓨터, 태블릿 또는 스마트폰의 웹 브라우저에서 모든 상태를 확인하고 조정할 수 있습니다.</p>
+<p class="status">현재 개발 중이며, 상업 농장에서 현장 시험이 예정되어 있습니다.</p>
+
+<h2>주요 기능</h2>
+<ul>
+  <li><strong>양액:</strong> 각 구역의 물을 중앙 샘플링 포트로 끌어와 pH, 전기전도도, 온도, 용존 산소를 측정한 뒤 각 농축액을 차례로 투입합니다. A액과 B액은 구역에 도달할 때까지 분리 유지해 칼슘 침전을 방지합니다.</li>
+  <li><strong>물:</strong> 중앙 탱크와 각 구역 저장조의 수위를 설정값으로 유지하며 밸브 채터링을 막기 위해 데드밴드를 둡니다. 모든 밸브는 평상시 닫힘(normally closed) 구조이므로 전원이나 네트워크 장애 시에도 시스템이 닫혀 침수나 배수를 막습니다.</li>
+  <li><strong>환경:</strong> 컨트롤러 일정에 따라 팬, 환기구, 식물 생장등을 제어하며 각 재배 구역의 온도, 습도, CO₂ 및 광량을 관리합니다.</li>
+  <li><strong>재배 방식:</strong> 구역별로 NFT, 담액수경(정지형 및 순환형), 배드식 저면관수(ebb and flow), 더치 버킷 중 선택할 수 있으며, 약한 유량과 낮은 양액 목표치를 갖는 육묘 구역도 지원합니다.</li>
+  <li><strong>위생:</strong> 구역 전환 시 물과 공기로 투입 라인을 세척하고, 작물 교체 시에는 각 단계 사이에 물 세척을 거치는 분리된 화학 살균 단계로 구역을 소독합니다.</li>
+</ul>
+
+<h2>시스템 구성</h2>
+<ul>
+  <li>중앙 컨트롤러로 널리 쓰이는 오픈소스 자동화 플랫폼인 Home Assistant를 실행하는 Raspberry Pi 4.</li>
+  <li>시설에 별도의 신호 배선을 추가할 필요가 없도록 Zigbee 무선 메시 네트워크로 연결된 센서, 밸브, 펌프 및 조명.</li>
+  <li>각 투입과 세척이 실제로 도달했는지 확인하기 위해 3/8″ 튜브 내부의 물과 공기를 구분하는 비접촉 정전용량 센서 등 기성품으로 부족한 부분을 보완하는 자체 제작 센서.</li>
+</ul>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

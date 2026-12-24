@@ -1,0 +1,240 @@
+{
+  "nav": {
+    "hydroponics": "Hydroponie",
+    "cursive": "Cursive",
+    "support": "Ondersteuning",
+    "privacy": "Privacy"
+  },
+  "footer": "© 2026 Accent Research LLC",
+  "common": {
+    "close": "Sluiten",
+    "app_store": "App Store",
+    "github": "GitHub",
+    "source_github": "Broncode (GitHub)",
+    "about_cursive": "Over Cursive",
+    "technical_details": "Technische details",
+    "privacy_policy": "Privacybeleid",
+    "cursive_privacy_policy": "Privacybeleid van Cursive",
+    "how_to": "Handleiding",
+    "support": "Ondersteuning"
+  },
+  "home": {
+    "title": "Accent Research — Privacygerichte software & lokale systemen",
+    "description": "Accent Research LLC maakt privacygerichte software en systemen die je gegevens op je eigen apparaten houden.",
+    "lead": "Accent Research LLC maakt software en systemen die je gegevens op je eigen apparaten houden.",
+    "hydro_h2": "Hydroponische regeling",
+    "hydro_p": "Een geautomatiseerd systeem voor hydroponische kwekerijen dat bemonstert, doseert en de groeiomgeving regelt, draaiend op het eigen netwerk van de kwekerij zonder clouddienst. In ontwikkeling.",
+    "hydro_link": "Over het hydroponische regelsysteem",
+    "cursive_h2": "Cursive",
+    "cursive_p": "<strong>Cursive Swipe Keyboard</strong> is een ongefilterd, open-source veeg- en tiktoetsenbord voor iPhone en iPad dat nooit iets ergens naartoe verstuurt ($2.99 eenmalige aankoop). Het werkt met Volledige toegang uitgeschakeld, zodat iOS zelf het netwerk blokkeert.",
+    "contact_h2": "Contact",
+    "contact_p": "Voor hulp bij Cursive, zie <a href=\"/support/\">Ondersteuning</a>. Voor privacyvragen, zie <a href=\"/privacy/\">Privacy</a>."
+  },
+  "cursive": {
+    "title": "Cursive Swipe Keyboard — Privé, ongecensureerd iOS-toetsenbord",
+    "description": "Cursive is een privé, ongecensureerd offline veeg- en tiktoetsenbord voor iPhone en iPad. Werkt zonder Volledige toegang, nul telemetrie, open source.",
+    "og_description": "Lokale Core ML-veegherkenning en door de gebruiker instelbare noisy-channel-autocorrectie die typt wat je bedoelt. Werkt zonder Volledige toegang — geen netwerktoegang, geen telemetrie, open source.",
+    "og_image_alt": "Een woord vegen in Cursive Swipe Keyboard op iPhone in de donkere modus",
+    "ld_os": "iOS 26.0 of nieuwer, iPadOS 26.0 of nieuwer",
+    "lead": "Een privé, ongecensureerd veegtoetsenbord voor iPhone en iPad dat wat je typt op je apparaat houdt.",
+    "intro_p1": "Cursive werkt met Volledige toegang uitgeschakeld, zodat iOS zelf het toetsenbord van het netwerk blokkeert, en de app bevat geen analyses, advertenties, tracking of eigen servers (optionele extra taalpakketten worden door Apple gehost en strikt op aanvraag gedownload via <strong>Instellingen → Talen</strong>). Elk woord in het woordenboek behoudt zijn werkelijke frequentie zonder <a href=\"https://swipeblocked.com\">verborgen veeg- of zinnenblokkades</a> of het stilzwijgend vervangen van wat je bedoelde. Leren is optioneel, inzichtelijk en met één tik te wissen. Zie <a href=\"/cursive/details/\">Technische details</a> voor hoe de lokale modellen werken en hoe de app-grootte is opgebouwd.",
+    "intro_p2": "<a href=\"https://apps.apple.com/app/cursive-swipe/id6834829912\"><strong>Verkrijgbaar in de App Store</strong></a> voor iPhone en iPad — $2.99 eenmalige aankoop. Geen abonnement, geen account, geen cloud, geen telemetrie. <a href=\"https://github.com/accent-research/cursive\">Open source op GitHub</a> (Apache 2.0).",
+    "howto_summary": "Handleiding",
+    "howto_enable_h3": "Het toetsenbord inschakelen",
+    "howto_enable_p": "Open Cursive, tik op <strong>Open Cursive in Instellingen → Toetsenborden</strong> en zet <strong>Cursive</strong> aan. Houd vervolgens in een tekstveld de wereldboltoets ingedrukt om ernaar over te schakelen (er is geen schakelaar voor Volledige toegang nodig en die wordt ook niet getoond).",
+    "howto_swipe_h3": "Vegen, hoofdletters & snelkoppelingen",
+    "howto_swipe_p": "Glijd over letters om woorden te vegen (op gesplitste indelingen of met <strong>Toetsen → Vegen met twee duimen</strong> kunnen beide duimen één woord voortzetten; ook het cijferblok is veegbaar). Om een hoofdletter te maken, schuif je vanaf de eerste letter van een woord omhoog naar de suggestiebalk en veeg je verder – of til je vinger boven de bovenste rij op voor één losse hoofdletter (oefen dit in <strong>Omhoog vegen voor hoofdletter</strong>). Houd <code>Q</code>–<code>P</code> ingedrukt voor <code>1</code>–<code>0</code> of andere toetsen voor symbolen en accenten, sleep over de spatiebalk om de cursor te verplaatsen en gebruik in adresbalken de chips <code>https://</code>, <code>www.</code> en <code>.com</code>/<code>.org</code>/<code>.net</code>.",
+    "howto_tune_h3": "Correcties, ongedaan maken & woordfiltering afstellen",
+    "howto_tune_p": "Tik direct na een automatische correctie eenmaal op <strong>Backspace</strong> (of tik op je oorspronkelijke woord in de balk) om het te herstellen en die correctie voor de rest van de sessie te voorkomen. Houd <strong>Backspace</strong> ingedrukt om verwijderingen vanaf de eerste aanraking bij te houden en over te schakelen naar het verwijderen van hele woorden (<strong>Toetsen → Hele woorden verwijderen</strong>), met een chip voor <strong>Ongedaan maken</strong> in de balk bij loslaten; als je vanaf <strong>Backspace</strong> over twee letters schuift, wordt het gebaar naadloos als veeg geïnterpreteerd. Ondubbelzinnige eigennamen en 2–3-woordcombinaties krijgen automatisch keurig hoofdletters, en typsuggesties bieden prefixaanvullingen binnen woordfamilies, zelfs bij kleine typfouten. Pas <strong>Typen → Correcties</strong> (<strong>Voorzichtig</strong>, <strong>Gebalanceerd</strong>, <strong>Gretig</strong> of uit) en <strong>Leren → Aanstootgevende woorden</strong> (standaard <strong>Scheldwoorden minder</strong>, <strong>Scheldwoorden en vloeken minder</strong> of <strong>Ongefilterd</strong>) naar wens aan.",
+    "howto_langs_h3": "Talen & indelingen",
+    "howto_langs_p": "Engels (VS) is offline meegeleverd. In <strong>Instellingen → Talen</strong> download je optionele, door Apple gehoste taalpakketten strikt op aanvraag voor <strong>Engels (VK, Canada, Australië)</strong>, <strong>Spaans</strong>, <strong>Frans (Frankrijk, Canada)</strong>, <strong>Duits</strong>, <strong>Portugees</strong>, <strong>Italiaans</strong>, <strong>Nederlands</strong>, <strong>Turks</strong>, <strong>Pools</strong>, <strong>Zweeds</strong>, <strong>Noors</strong>, <strong>Deens</strong>, <strong>Fins</strong>, <strong>Tsjechisch</strong>, <strong>Slowaaks</strong>, <strong>Hongaars</strong>, <strong>Roemeens</strong>, <strong>Catalaans</strong>, <strong>Indonesisch</strong>, <strong>Vietnamees</strong> en <strong>Maleis</strong> (24 optionele pakketten; uitgesloten van back-ups; nooit automatisch gedownload). Elke taal toont alleen de authentieke regionale en ergonomische indelingen – 21 in totaal, waaronder <strong>QWERTY (Ñ)</strong>, <strong>Türkçe Q</strong>, <strong>Türkçe F</strong>, <strong>QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)</strong>, <strong>QWERTZ</strong>, <strong>QWERTZ (ÄÖÜ)</strong>, <strong>AZERTY</strong> (met <code>'</code>), <strong>BÉPO</strong>, <strong>Neo 2</strong>, <strong>Dvorak (DE)</strong>, <strong>Dvorak (Ñ)</strong> en <strong>Nativo</strong> – met interpunctie volgens Apple-sjabloon (<code>¿</code>/<code>¡</code> op <code>123</code> en via lang indrukken op <code>V</code>/<code>B</code> bij Spaanse/Catalaanse letterindelingen, gelokaliseerde <code>.com</code>-TLD’s, Turkse hoofd- en kleine letters voor <code>i</code>/<code>İ</code> en <code>ı</code>/<code>I</code>). App- en toetsenbordmenu’s zijn gelokaliseerd in 7 talen en volgen automatisch de actieve taal (met terugval op je apparaattaal wanneer onvertaald).",
+    "howto_private_h3": "Privémodus",
+    "howto_private_items": [
+      "<strong>Wat het is:</strong> pauzeert het leren van woorden en woordparen, stopt met het gebruiken van geleerde woorden bij de rangschikking, schakelt autocorrectie uit en verbergt getypte woordecho’s, aanvullingen, volgend-woordvoorspellingen, teruggeroepen vegen en ongedaan-maken-chips in de suggestiebalk. Je <strong>Persoonlijk woordenboek</strong> blijft gewoon werken. Zolang de modus actief is, verschijnt er een doorgestreept oogje naast het menupictogram in de bovenbalk.",
+      "<strong>Waarom het bestaat:</strong> hoewel Cursive volledig offline werkt (<code>RequestsOpenAccess = NO</code>), wil je gevoelige woorden, codes of privégesprekken misschien niet toevoegen aan je lokale lijst met geleerde woorden of tonen in de balk waar iemand naast je mee kan kijken.",
+      "<strong>Wanneer het aangaat:</strong> schakelt <strong>automatisch</strong> in bij gevoelige velden (wachtwoorden, eenmalige codes, creditcardnummers, gebruikersnamen, e-mail, URL, numerieke/telefoon- en webzoekvelden – in standaard wachtwoord- en telefoonvelden gebruikt iOS zelf het systeemtoetsenbord). Je kunt het ook <strong>handmatig</strong> in- en uitschakelen in het bovenmenu van het toetsenbord; dan blijft het over velden heen aan totdat je het weer uitzet – handig in remote-desktop-, terminal- of aangepaste velden die apps niet als gevoelig markeren."
+    ],
+    "howto_menu_h3": "Het bovenmenu van het toetsenbord (schuifregelaars / hamburgerknop)",
+    "howto_menu_p": "Rechtsboven op het toetsenbord (linksboven als <strong>Toetsen → Hand</strong> op <strong>Links</strong> staat), weergegeven als drie horizontale schuifbalkjes.",
+    "howto_menu_items": [
+      "<strong>Waarom het losstaat van de Cursive-app:</strong> omdat Cursive zonder Volledige toegang draait (<code>RequestsOpenAccess = NO</code>), houdt iOS de toetsenbordextensie en de Cursive-app in gescheiden sandboxes. Het toetsenbord kan je app-instellingen en Persoonlijk woordenboek lezen, maar kan er niet naar terugschrijven – en de app kan de lijsten met geleerde woorden van het toetsenbord niet rechtstreeks doorzoeken (alleen een volledige wissing via <strong>Geleerde gegevens verwijderen</strong> in de wachtrij zetten).",
+      "<strong>Wat het regelt:</strong> wisselen van actieve taal via het keuzemenu <strong>Taal</strong> (elke geïnstalleerde taal verschijnt automatisch zodra er meer dan één is geïnstalleerd); schakelen van <strong>Privémodus</strong>; schakelen van <strong>Eenhandig</strong> op iPhone (staand) of <strong>Gesplitst toetsenbord</strong> op iPad en opengeklapte brede telefoons (overschrijft tijdelijk de app-instelling totdat je die in de app wijzigt); het toetsenbord verbergen op iPhone; en beheren van <strong>Geleerde woorden</strong> in het toetsenbord (zoeken met de eigen toetsen van het toetsenbord, sorteren op A–Z of gebruik, <strong>Veegbaar</strong>-woorden vergeten, woorden onder <strong>Nog niet veegbaar</strong> promoveren of vergeten, woorden onder <strong>Minder voorgesteld</strong> herstellen, <strong>Mijn toegevoegde woorden</strong> bekijken en via <strong>Typen</strong> overbrengen naar het Persoonlijk woordenboek van de app, of <strong>Alle geleerde gegevens verwijderen</strong> met twee tikken).",
+      "<strong>Wat het niet regelt of inziet:</strong> app-brede instellingen (thema, letterindeling, sterkte van autocorrectie, voorkeur voor aanstootgevende woorden, haptiek, toetsenbordhoogte, percentage voor eenhandige breedte en leerschakelaars) en je <strong>Persoonlijk woordenboek</strong> of <strong>Woordenboekpakketten</strong> – pas die aan in de <strong>Cursive-app</strong>."
+    ],
+    "howto_dict_h3": "Je persoonlijk woordenboek beheren",
+    "howto_dict_p": "Te vinden in de <strong>Cursive-app → Leren → Persoonlijk woordenboek</strong> (biedt ruimte aan maximaal <strong>10,000 woorden</strong>, is altijd veegbaar zelfs in Privémodus, wordt nooit automatisch gecorrigeerd en is direct beschikbaar voor het toetsenbord).",
+    "howto_dict_items": [
+      "<strong>Woorden toevoegen:</strong> tik op <strong>Woorden toevoegen</strong> (<code>+</code>) en voer woorden in, één per regel of gescheiden door spaties of komma’s (geef alleen woorden een hoofdletter die altijd met een hoofdletter moeten blijven, zoals namen). Om woorden over te zetten waar je in de suggestiebalk op <strong>‘woord’ toevoegen</strong> hebt getikt, open je <strong>Persoonlijk woordenboek → Woorden toevoegen</strong>, open daarna het bovenmenu van het toetsenbord → <strong>Geleerde woorden → Mijn toegevoegde woorden → Typen</strong> (tik eerst op een woord om het over te slaan) en tik op <strong>Toevoegen</strong>.",
+      "<strong>Bewerken, zoeken of verwijderen:</strong> filter met het zoekveld, tik op een woord om het te bewerken of verwijderen, veeg naar links op een woord om het te verwijderen, of tik op <strong>Alle woorden verwijderen</strong> (exporteer eerst als je een back-up wilt).",
+      "<strong>Importeren &amp; exporteren via Bestanden:</strong> <strong>Importeer uit Bestanden</strong> leest platte woordenlijsten, frequentielijsten, Android- (AOSP, HeliBoard), Hunspell-<code>.dic</code>- en Gboard-bestanden (ook in <code>.zip</code>, <code>.gz</code> en <code>.tar.gz</code>, tot 200 MB) en toont een voorvertoning van wat wordt toegevoegd; <strong>Exporteer naar Bestanden</strong> bewaart een eenvoudig bestand met één woord per regel voor back-ups of overstappen naar een ander apparaat.",
+      "<strong>Ingebouwd woordenboek &amp; Woordenboekpakketten:</strong> op hetzelfde scherm kun je losse woorden zoeken of uitschakelen in het <strong>Ingebouwd woordenboek</strong> of bladeren door <strong>Waar woordenlijsten vinden</strong>. Voor lijsten groter dan 10,000 woorden compileer je ze onder <strong>Leren → Woordenboekpakketten</strong> zonder de limiet van 10,000 woorden."
+    ],
+    "howto_width_h3": "Smal toetsenbord (eenhandig) & iPad-indelingen",
+    "howto_width_items": [
+      "<strong>iPhone (staand):</strong> zet de modus <strong>Eenhandig</strong> aan of uit via het bovenmenu van het toetsenbord (het eenhandige pictogram naast Toetsenbord verbergen) om de toetsen naar je gekozen hand te versmallen (<strong>Toetsen → Hand</strong>, Links of Rechts).",
+      "<strong>De breedte aanpassen:</strong> stel in de Cursive-app onder <strong>Toetsen → Hand → Eenhandige breedte</strong> het versmalde toetsenbord in tussen <strong>65% en 90%</strong> van de schermbreedte (standaard <strong>80%</strong>, in stappen van 5%).",
+      "<strong>Van kant wisselen of terug naar volledige breedte:</strong> tik in de lege marge naast de versmalde toetsen op de pijl om de toetsen naar de andere kant te verplaatsen, of tik op de uitklapknop om terug te keren naar volledige breedte.",
+      "<strong>iPad:</strong> kies onder <strong>Toetsen → iPad-toetsen</strong> voor <strong>Volledige breedte</strong>, <strong>Compact</strong> (een smaller gecentreerd blok met kortere veegafstanden) of <strong>Gesplitst</strong> (aan elke rand een helft om met twee duimen te vegen), met een snelle knop voor <strong>Gesplitst</strong> in het bovenmenu van het toetsenbord."
+    ],
+    "howto_layouts_h3": "Indelingen, thema’s & motorisch comfort",
+    "howto_layouts_p": "Wissel tussen <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong> en <strong>ClearFlow</strong> onder <strong>Toetsen → Indeling</strong> (en oefen een indeling zonder je actieve instelling te wijzigen in <strong>Veegtraining</strong>). Pas lichte en donkere kleurenpaletten en Liquid Glass aan onder <strong>Thema</strong>, of schakel <strong>Plak-Shift</strong>, <strong>Plak-123</strong>, <strong>Toetsen altijd in hoofdletters tonen</strong> en een grotere <strong>Veegstartafstand</strong> in onder <strong>Toetsen</strong> en <strong>Vegen</strong>.",
+    "features_summary": "Functies",
+    "features_items": [
+      "<strong>Jouw woorden onder jouw controle:</strong> slang en vloeken blijven op hun werkelijke frequentie zonder verborgen blokkades; scheldwoorden verliezen standaard bij een gelijke stand om onbedoelde uitglijders te voorkomen, en je kunt altijd overschakelen naar Ongefilterd, ook vloeken lager waarderen of elk afzonderlijk woord minder laten voorstellen of uitschakelen.",
+      "<strong>Vegen of tikken met live voorbeeld:</strong> Core ML-veegdecodering (gebouwd op FUTO’s openbare veegdataset), omhoog vegen boven de bovenste rij om een woord met een hoofdletter te beginnen of één losse hoofdletter in te voegen (met een interactieve gids in de app), alternatieven in de suggestiebalk en optionele volgend-woordvoorspellingen.",
+      "<strong>Persoonlijk woordenboek &amp; woordenboekpakketten:</strong> voeg woorden met één tik toe, beheer je persoonlijk woordenboek of compileer grote woordenlijsten uit Bestanden zonder limiet van 10,000 woorden.",
+      "<strong>Contacten &amp; Tekstvervanging in RAM:</strong> herkent namen van contacten en vult je iOS-tekstvervangingen aan zonder Volledige toegang en zonder naar schijf te schrijven.",
+      "<strong>Optioneel leren &amp; privémodus:</strong> leert woorden (en optioneel woordparen) lokaal op het apparaat met typfoutbeveiliging, pauzeert in de privémodus en leert nooit in gevoelige velden.",
+      "<strong>25 talen &amp; 21 indelingen met gelokaliseerde interface:</strong> Engels (VS) offline meegeleverd plus 24 optionele, door Apple gehoste pakketten op aanvraag (Engels VK/CA/AU, Spaans, Frans FR/CA, Duits, Portugees, Italiaans, Nederlands, Turks, Pools, Zweeds, Noors, Deens, Fins, Tsjechisch, Slowaaks, Hongaars, Roemeens, Catalaans, Indonesisch, Vietnamees en Maleis); 21 regionale en ergonomische indelingen waaronder QWERTY, QWERTY (Ñ), Türkçe Q, Türkçe F, QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ), QWERTZ, QWERTZ (ÄÖÜ), AZERTY, BÉPO, Neo 2, Dvorak, Dvorak (DE), Dvorak (Ñ), Nativo, Colemak, Colemak-DH, Workman, plus KASROZ en ClearFlow met een spel waarmee je nieuwe toetsenbordindelingen leert; interpunctie volgens Apple-sjabloon en menu’s in 7 talen die de actieve taal volgen.",
+      "<strong>Gebouwd voor iPhone &amp; iPad:</strong> eenhandige modus op iPhone; volledige breedte, compact en gesplitst op iPad waar beide duimen samen één woord kunnen vegen; volledig aanpasbare kleurenpaletten, lichte/donkere thema’s en Liquid Glass.",
+      "<strong>Toegankelijkheid &amp; motorische opties:</strong> VoiceOver, Voice Control, Dynamic Type &amp; Vette tekst, toetsen altijd in hoofdletters, aanpassing voor hoog contrast, Verminder beweging, Plak-Shift en Plak-123 en instelbare veegstartafstand."
+    ],
+    "screenshots_summary": "Schermafbeeldingen",
+    "shot_swiping_alt": "Een woord vegen in het Probeer het-veld, met het veegspoor over de toetsen en alternatieven erboven",
+    "shot_practice_alt": "Oefenen met de vijf rijen tellende KASROZ-veegindeling in het tijdgebonden woordspel, met de toetsen van het woord gemarkeerd",
+    "shot_themes_alt": "Een toetsenbordthema kiezen met Liquid Glass ingeschakeld",
+    "shot_dictionary_alt": "Zoeken in het ingebouwde woordenboek",
+    "shot_privacy_alt": "Het privacyoverzicht op het Over-scherm",
+    "faq_summary": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Heeft Cursive Volledige toegang nodig op iPhone of iPad?",
+        "a_html": "Nee. Cursive stelt <code>RequestsOpenAccess = NO</code> in, zodat iOS zelf voorkomt dat de toetsenbordextensie het netwerk gebruikt en in Instellingen niet eens de schakelaar ‘Sta volledige toegang toe’ toont.",
+        "a_text": "Nee. Cursive stelt RequestsOpenAccess in op NO, zodat iOS zelf voorkomt dat de toetsenbordextensie het netwerk gebruikt en in Instellingen niet eens de schakelaar Sta volledige toegang toe toont."
+      },
+      {
+        "q": "Censureert Cursive vloekwoorden of blokkeert het zinnen bij het vegen?",
+        "a_html": "Nee. Elk woord in het ~173,000 woorden tellende ingebouwde woordenboek blijft veegbaar op zijn werkelijke frequentie, inclusief slang en vloekwoorden, zonder verborgen veeg- of zinnenblokkades. Scheldwoorden verliezen standaard bij nipte keuzes om per ongeluk aantikken van buurtoetsen te voorkomen, en je kunt op elk moment overschakelen naar Ongefilterd, ook vloeken lager waarderen of elk afzonderlijk woord minder vaak laten voorstellen of uitschakelen.",
+        "a_text": "Nee. Elk woord in het ~173,000 woorden tellende ingebouwde woordenboek blijft veegbaar op zijn werkelijke frequentie, inclusief slang en vloekwoorden, zonder verborgen veeg- of zinnenblokkades. Scheldwoorden verliezen standaard bij nipte keuzes om per ongeluk aantikken van buurtoetsen te voorkomen, en je kunt op elk moment overschakelen naar Ongefilterd, ook vloeken lager waarderen of elk afzonderlijk woord minder vaak laten voorstellen of uitschakelen."
+      },
+      {
+        "q": "Hoe voorkomt Cursive’s autocorrectie dat mijn bedoeling verandert?",
+        "a_html": "Automatische correctie staat standaard aan op Gebalanceerd en is volledig door jou in te stellen (Voorzichtig, Gebalanceerd, Gretig of uitgeschakeld). Het noisy-channel-model weegt 2D-tikposities en sessiekalibratie in het werkgeheugen af tegen maximaal 16 voorafgaande woorden zinscontext, herziet zo nodig een eerder woord over twee stappen terug en trekt zich blijvend terug zodra je een correctie met één druk op Backspace ongedaan maakt.",
+        "a_text": "Automatische correctie staat standaard aan op Gebalanceerd en is volledig door jou in te stellen (Voorzichtig, Gebalanceerd, Gretig of uitgeschakeld). Het noisy-channel-model weegt 2D-tikposities en sessiekalibratie in het werkgeheugen af tegen maximaal 16 voorafgaande woorden zinscontext, herziet zo nodig een eerder woord over twee stappen terug en trekt zich blijvend terug zodra je een correctie met één druk op Backspace ongedaan maakt."
+      },
+      {
+        "q": "Is Cursive een abonnement of een eenmalige aankoop?",
+        "a_html": "Cursive is een eenmalige aankoop van $2.99 USD in de Apple App Store zonder abonnement, zonder advertenties, zonder account en zonder in-app aankopen, en de broncode is open source onder de Apache License 2.0 op GitHub.",
+        "a_text": "Cursive is een eenmalige aankoop van $2.99 USD in de Apple App Store zonder abonnement, zonder advertenties, zonder account en zonder in-app aankopen, en de broncode is open source onder de Apache License 2.0 op GitHub."
+      }
+    ]
+  },
+  "details": {
+    "title": "Cursive Technische details — Accent Research",
+    "description": "Hoe Cursive Swipe Keyboard lokaal op het apparaat werkt: Core ML-veeg- en contextmodellen, noisy-channel-autocorrectie, verwerkingsschema en uitsplitsing van de app-grootte.",
+    "og_description": "Hoe Cursive vegen en tikken lokaal op je iPhone of iPad omzet in tekst, en waaruit de app-bundel bestaat.",
+    "h1": "Cursive technische details",
+    "lead": "Hoe Cursive vegen en tikken lokaal op je iPhone of iPad omzet in tekst, en waaruit de app-bundel bestaat.",
+    "how_summary": "Hoe Cursive werkt",
+    "how_p": "Alles draait lokaal op je iPhone of iPad in milliseconden, waarbij het toetsenbord buiten de main thread werkt zodat de toetsen direct blijven reageren:",
+    "how_items": [
+      "<strong>Lokale Core ML-modellen:</strong> een veeg-encoder met 0.64M parameters zet je vingerpad om in letterwaarschijnlijkheden, en een zinscontext-transformer met 11.6M parameters (gecombineerd met een n-gramtabel) beoordeelt kandidaten op basis van maximaal 16 voorafgaande woorden.",
+      "<strong>Door de gebruiker instelbare noisy-channel-autocorrectie:</strong> standaard ingeschakeld op Gebalanceerd (instelbaar naar Voorzichtig, Gretig of uit), weegt 2D-tikposities af tegen zinscontext, kan een eerder woord herzien zodra het volgende woord duidelijkheid geeft, en trekt zich blijvend terug als je een correctie met één keer Backspace ongedaan maakt.",
+      "<strong>Woordenboeken &amp; context in het werkgeheugen:</strong> een ongefilterd ingebouwd woordenboek van ~173,000 woorden, je Persoonlijk woordenboek, gecompileerde woordenboekpakketten uit Bestanden en je contactnamen en iOS-tekstvervangingen die strikt in het werkgeheugen blijven.",
+      "<strong>Privacy door ontwerp:</strong> Cursive stelt <code>RequestsOpenAccess = NO</code> in, zodat iOS het netwerk voor de toetsenbordextensie blokkeert en in Instellingen geen schakelaar ‘Sta volledige toegang toe’ toont, en CI-buildcontroles verbieden netwerk-API’s."
+    ],
+    "diagram_alt": "Blokschema dat laat zien hoe Cursive een veegbeweging of getypt woord omzet in tekst",
+    "size_summary": "Uitsplitsing van de app-grootte",
+    "size_p1": "Cursive bundelt de kernmodellen en het Engelse woordenboek (<code>en-US</code>) in de basis-app zodat Engels direct offline werkt; optionele extra taalpakketten worden door Apple gehost (Managed Background Assets) en strikt op aanvraag gedownload in <strong>Instellingen → Talen</strong> (uitgesloten van back-ups). Vóór apparaatspecifieke App Store Thinning is de geïnstalleerde <code>arm64</code>-basisbundel <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> gecomprimeerde download) — ongeveer <strong>84%</strong> offline taal- en gebarengegevens en <strong>3.1 MB</strong> gecompileerde Swift-code zonder frameworks van derden.",
+    "th_component": "Onderdeel",
+    "th_installed": "Geïnstalleerd",
+    "th_download": "Download",
+    "rows": [
+      ["Neuraal contextmodel", "Core ML-transformer met 11.6M parameters (256×4) in fp16 en binaire woordenschat van 32,768 woorden", "24.2 MB (40.4%)", "21.8 MB"],
+      ["3-gram contexttabel", "Lokale backoff n-gramtabel gecombineerd met het neurale model", "17.2 MB (28.7%)", "11.5 MB"],
+      ["Ingebouwd Engels woordenboek", "Memory-mapped trie-lexicon van ~173,000 woorden met werkelijke frequenties", "7.4 MB (12.3%)", "3.3 MB"],
+      ["Gecompileerde app-iconen", "Vooraf gerenderde lichte, donkere, getinte en Liquid Glass-icoonlagen, per apparaat verkleind door de App Store", "6.4 MB (10.6%)", "6.3 MB"],
+      ["Alle gecompileerde Swift-code", "Container-app, toetsenbordextensie en gedeelde engine; nul SDK’s van derden", "3.1 MB (5.1%)", "1.3 MB"],
+      ["Veeggebaar-encoder", "ConvNeXt CTC Core ML-veegmodel met 0.64M parameters", "1.4 MB (2.3%)", "1.2 MB"],
+      ["Emoji, filters & verklaringen", "Offline emoji-zoekcatalogus, optionele tie-break-woordenlijst, licenties en codehandtekeningen", "0.3 MB (0.5%)", "0.1 MB"]
+    ],
+    "total_label": "Totaal (vóór thinning)",
+    "total_installed": "59.8 MB (100%)",
+    "total_download": "45.4 MB",
+    "size_p2": "iOS laadt de gecompileerde Core ML-gewichten, binaire woordenschat, het trie-woordenboek en de n-gramtabel via memory-mapping rechtstreeks vanaf schijf als schone alleen-lezen geheugenpagina’s, waardoor het actieve RAM-gebruik van de toetsenbordextensie licht blijft ondanks ~50 MB aan meegeleverde offline taalgegevens."
+  },
+  "cursive_privacy": {
+    "title": "Cursive Privacybeleid — Accent Research",
+    "description": "Cursive verzamelt geen gegevens. Alles wat het bewaart blijft op je apparaat.",
+    "h1": "Privacybeleid van Cursive",
+    "updated": "Laatst bijgewerkt op 23 december 2026. Accent Research LLC (“wij”) publiceert Cursive.",
+    "lead": "<strong>Cursive verzamelt geen gegevens.</strong> Niets van wat je typt en niets over hoe je de app gebruikt wordt naar ons of naar iemand anders verstuurd.",
+    "net_h2": "Geen netwerktoegang",
+    "net_p1": "Het Cursive-toetsenbord vraagt nooit om <strong>Volledige toegang</strong>, zodat iOS voorkomt dat het het netwerk gebruikt. De Cursive-app bevat geen eigen netwerkcode: geen analyses, geen crashrapportages, geen advertenties, geen tracking, geen SDK’s van derden en geen eigen servers. Engels (<code>en-US</code>) en de kernmodellen zijn in de app ingebouwd; de enige netwerkactiviteit van de app bestaat uit optionele downloads strikt op aanvraag van door Apple gehoste taalpakketten wanneer je in <strong>Instellingen → Talen</strong> uitdrukkelijk op <strong>Download</strong> tikt. De broncode van Cursive — inclusief de buildcontrole die algemene netwerk-API’s verbiedt — is open source onder de Apache License 2.0 op <a href=\"https://github.com/accent-research/cursive\">GitHub</a>.",
+    "net_p2": "In wachtwoordvelden gebruikt iOS zijn eigen toetsenbord, zodat Cursive die nooit ziet.",
+    "stays_h2": "Wat op je apparaat blijft",
+    "stays_items": [
+      "<strong>Instellingen en thema’s</strong> die je in de app kiest.",
+      "<strong>Je persoonlijk woordenboek</strong>: woorden die je zelf toevoegt of importeert.",
+      "<strong>Woordenboekpakketten</strong>: woordenlijsten die je uit Bestanden importeert en in de app compileert zodat het toetsenbord ze kan lezen.",
+      "<strong>Taalpakketten</strong>: statische woordenboek- en contextbestanden die je op aanvraag van Apple downloadt in <strong>Instellingen → Talen</strong> (uitgesloten van back-ups; niets getypts of persoonlijks).",
+      "<strong>Geleerde woorden</strong> (standaard aan, kan worden uitgezet): woorden die je volledig typt en hoe vaak je ze gebruikt, nooit hele zinnen. Optionele <strong>woordparen</strong> (standaard uit) onthouden welk woord je direct na welk ander woord gebruikte, nooit meer dan twee woorden samen. Er wordt niets geleerd in de privémodus of in velden die een app als gevoelig markeert, zoals wachtwoorden, codes, kaartnummers, e-mailadressen en webadressen.",
+      "<strong>Recente emoji</strong> die je op het toetsenbord hebt gekozen."
+    ],
+    "stays_p1": "De vormen van je veegbewegingen worden niet opgeslagen. Zolang het toetsenbord geopend is, worden de woorden vóór de cursor — en, wanneer leren aanstaat, een korte telling van recente woorden en optionele woordparen uit het huidige tekstveld — uitsluitend in het werkgeheugen bewaard om suggesties en correcties te rangschikken, en gewist zodra je van veld wisselt, de privémodus aanzet, geleerde gegevens verwijdert of het toetsenbord sluit. Zolang <strong>Automatische correctie</strong> aanstaat (standaard aan en op elk moment in de app uit te schakelen), worden tikposities voor het huidige woord en één woord terugkijken eveneens alleen in het werkgeheugen bewaard en weggegooid zodra het woord klaar is of je de cursor verplaatst, van veld wisselt of het toetsenbord sluit.",
+    "stays_p2": "Wanneer het actief is, leest het toetsenbord ook je contactnamen en iOS-systeemtekstvervangingen uit iOS (<code>UILexicon</code>) zonder Volledige toegang. Beide blijven strikt in het werkgeheugen voor de huidige toetsenboardsessie en worden nooit naar schijf geschreven.",
+    "backups_h2": "Back-ups",
+    "backups_p": "Instellingen, thema’s, je persoonlijk woordenboek en eventuele geïmporteerde woordenboekpakketten worden net als de instellingen van elke app opgenomen in je iPhone- en iPad-back-ups. Optioneel gedownloade taalpakketten worden uitgesloten van back-ups omdat ze altijd opnieuw bij Apple kunnen worden gedownload. Geleerde woorden, woordparen en recente emoji blijven buiten back-ups tenzij je <strong>Opnemen in apparaatback-ups</strong> aanzet. iCloud-reservekopieën zijn alleen end-to-end versleuteld als Geavanceerde gegevensbescherming is ingeschakeld; anders bewaart Apple de sleutels. Zet die optie alleen aan als je back-ups end-to-end versleuteld zijn.",
+    "control_h2": "Jouw controle",
+    "control_p": "Je kunt in de app of in de toetsenbordinstellingen bekijken, uitschakelen en verwijderen wat Cursive heeft geleerd. Als je de app verwijdert, wordt alles wat op het apparaat is opgeslagen gewist.",
+    "children_h2": "Kinderen",
+    "children_p": "Cursive verzamelt van niemand informatie, ook niet van kinderen.",
+    "changes_h2": "Wijzigingen",
+    "changes_p": "Als dit beleid verandert, wordt de nieuwe versie met een nieuwe datum op deze pagina geplaatst. We zijn niet van plan ooit gegevens te verzamelen.",
+    "contact_h2": "Contact"
+  },
+  "support": {
+    "title": "Cursive Ondersteuning — Accent Research",
+    "description": "Installatiestappen, veelgestelde vragen en ondersteuning voor Cursive Swipe Keyboard op iPhone en iPad.",
+    "h1": "Ondersteuning",
+    "intro": "Vragen, problemen of ideeën over Cursive: mail naar <a href=\"mailto:support@accentresearch.dev\">support@accentresearch.dev</a> of <a href=\"https://github.com/accent-research/cursive/issues\">open een issue op GitHub</a>. Vermeld alsjeblieft je apparaatmodel en iOS-versie.",
+    "setup_h2": "Het toetsenbord instellen",
+    "setup_steps": [
+      "Tik in de Cursive-app op <strong>Open Cursive in Instellingen → Toetsenborden</strong> en zet <strong>Cursive</strong> aan (of open <strong>Instellingen → Algemeen → Toetsenbord → Toetsenborden → Voeg toetsenbord toe…</strong> en kies <strong>Cursive</strong>).",
+      "Houd in een willekeurig tekstveld de wereldboltoets ingedrukt en kies Cursive."
+    ],
+    "setup_p": "Cursive heeft geen Volledige toegang nodig en iOS zal die schakelaar ook niet aanbieden.",
+    "faq_h2": "Veelgestelde vragen",
+    "q1": "<strong>Waarom verschijnt in sommige velden het toetsenbord van Apple?</strong> iOS gebruikt voor wachtwoorden en telefoonnummervelden altijd zijn eigen toetsenbord.",
+    "q2": "<strong>Hoe verwijder ik wat Cursive heeft geleerd?</strong> Open in de Cursive-app <strong>Leren → Geleerde gegevens verwijderen</strong>, of gebruik <strong>Alle geleerde gegevens verwijderen</strong> in de instellingen van het toetsenbord."
+  },
+  "hydroponics": {
+    "title": "Hydroponische regeling — Accent Research",
+    "description": "Een geautomatiseerd hydroponisch regelsysteem dat draait op het eigen netwerk van de kwekerij.",
+    "h1": "Hydroponische regeling",
+    "lead": "Een geautomatiseerd regelsysteem voor hydroponische teelt dat draait op het eigen netwerk van de kwekerij, zonder clouddienst.",
+    "p1": "Het bemonstert het water van elke kweekzone, berekent wat nodig is en doseert voedingsstoffen en pH-correctie om het weer op de streefwaarde te brengen. Het houdt reservoirs op hun ingestelde niveau en stuurt ventilatoren, kleppen en verlichting in elke kweekruimte aan. De teler bekijkt en past alles aan vanuit een webbrowser op elke computer, tablet of telefoon op het netwerk van de kwekerij.",
+    "status": "In ontwikkeling, met een praktijkproef gepland op een commerciële kwekerij.",
+    "does_h2": "Wat het doet",
+    "does_items": [
+      "<strong>Voedingsstoffen:</strong> neemt uit elke zone een monster naar een centraal meetvat, meet pH, geleidbaarheid, temperatuur en opgeloste zuurstof en doseert elk concentraat om de beurt. Deel A en Deel B blijven gescheiden totdat ze de zone bereiken, zodat calcium niet neerslaat.",
+      "<strong>Water:</strong> houdt de centrale tank en elk zonereservoir op het ingestelde peil, met een dode band zodat kleppen niet gaan klapperen. Elke klep is normaal gesloten, zodat het systeem bij een stroom- of netwerkstoring dicht blijft in plaats van te overstromen of leeg te lopen.",
+      "<strong>Klimaat:</strong> temperatuur, luchtvochtigheid, CO₂ en licht in elke kweekruimte, met ventilatoren, kleppen en groeilampen volgens de tijdschema’s van de regelaar.",
+      "<strong>Teeltmethoden:</strong> NFT, diepwatercultuur (stilstaand en stromend), eb en vloed en Dutch buckets, per zone gekozen, plus een zaailingenzone met rustigere stroming en lagere voedingsstreefwaarden.",
+      "<strong>Hygiëne:</strong> spoelt de doseerleiding tussen zones door met water en lucht en steriliseert een zone tussen teelten in afzonderlijke chemische stappen met een waterspoeling tussen elke stap."
+    ],
+    "built_h2": "Hoe het gebouwd is",
+    "built_items": [
+      "Een Raspberry Pi 4 met Home Assistant, het veelgebruikte open-source automatiseringsplatform, als centrale regelaar.",
+      "Sensoren, kleppen, pompen en lampen op een draadloos Zigbee-meshnetwerk, zodat in het bedrijf geen nieuwe signaalbekabeling nodig is.",
+      "Eigen sensoren waar standaardonderdelen tekortschieten, zoals een contactloze capacitieve sensor die water van lucht onderscheidt in 3/8″-slangen om elke dosering en spoeling te bevestigen."
+    ]
+  },
+  "privacy": {
+    "title": "Privacy — Accent Research",
+    "description": "Privacy bij Accent Research en op deze website.",
+    "h1": "Privacy",
+    "apps_p": "<strong>Onze apps:</strong> zie het <a href=\"/cursive/privacy/\">Privacybeleid van Cursive</a>. Cursive verzamelt geen gegevens.",
+    "site_h2": "Deze website",
+    "site_p1": "Deze website bestaat uit eenvoudige pagina’s: geen analyses, geen tracking en geen eigen scripts of cookies. De site wordt gehost door Cloudflare, dat standaard aanvraaggegevens zoals IP-adressen verwerkt om de site te leveren en te beschermen; wij gebruiken die gegevens niet om bezoekers te identificeren of te volgen.",
+    "site_p2": "Als onderdeel van het beheren en beveiligen van de website:",
+    "site_items": [
+      "kan Cloudflare een bezoeker van wie het verkeer geautomatiseerd lijkt vragen een controle te doorlopen en daarna een cookie (<code>cf_clearance</code>) plaatsen die vastlegt dat de controle is geslaagd.",
+      "vraagt Cloudflare browsers om mislukte verbindingen met de site aan Cloudflare te melden, zodat het netwerkproblemen kan opsporen. Geslaagde bezoeken worden niet gemeld.",
+      "vraagt Cloudflare bij sommige paginaweergaven aan de browser om te melden welke scripts de pagina uitvoert, samen met het pagina-adres, zodat ongewenste scripts kunnen worden opgespoord. Deze meldingen gaan naar Cloudflare en veranderen niets aan wat de pagina doet."
+    ],
+    "email_h2": "E-mail",
+    "email_p": "Als je ons mailt, gebruiken we je bericht en e-mailadres alleen om je te antwoorden.",
+    "contact_h2": "Contact"
+  }
+}
