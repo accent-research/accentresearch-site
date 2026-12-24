@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursive Technische details — Accent Research</title>
+<meta name="description" content="Hoe Cursive Swipe Keyboard lokaal op het apparaat werkt: Core ML-veeg- en contextmodellen, noisy-channel-autocorrectie, verwerkingsschema en uitsplitsing van de app-grootte.">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="Cursive Technische details — Accent Research">
+<meta property="og:description" content="Hoe Cursive vegen en tikken lokaal op je iPhone of iPad omzet in tekst, en waaruit de app-bundel bestaat.">
+<meta property="og:url" content="https://accentresearch.dev/nl/cursive/details/">
+<link rel="canonical" href="https://accentresearch.dev/nl/cursive/details/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/nl/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/nl/hydroponics/">Hydroponie</a><a href="/nl/cursive/">Cursive</a><a href="/nl/support/">Ondersteuning</a><a href="/nl/privacy/">Privacy</a></nav>
+  <details class="lang-picker"><summary>Nederlands</summary><div class="lang-menu"><a href="/cursive/details/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/details/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/cursive/details/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/details/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/details/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/cursive/details/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/cursive/details/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/details/" hreflang="nl" lang="nl" dir="ltr" aria-current="page">Nederlands</a><a href="/pl/cursive/details/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/details/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/details/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/cursive/details/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/details/" hreflang="uk" lang="uk" dir="ltr">Українська</a></div></details>
+</header>
+<main>
+<h1>Cursive technische details</h1>
+<p class="lead">Hoe Cursive vegen en tikken lokaal op je iPhone of iPad omzet in tekst, en waaruit de app-bundel bestaat.</p>
+
+<details class="section" id="how-it-works">
+<summary><h2>Hoe Cursive werkt</h2></summary>
+<div class="section-body">
+<p>Alles draait lokaal op je iPhone of iPad in milliseconden, waarbij het toetsenbord buiten de main thread werkt zodat de toetsen direct blijven reageren:</p>
+<ul>
+  <li><strong>Lokale Core ML-modellen:</strong> een veeg-encoder met 0.64M parameters zet je vingerpad om in letterwaarschijnlijkheden, en een zinscontext-transformer met 11.6M parameters (gecombineerd met een n-gramtabel) beoordeelt kandidaten op basis van maximaal 16 voorafgaande woorden.</li>
+  <li><strong>Door de gebruiker instelbare noisy-channel-autocorrectie:</strong> standaard ingeschakeld op Gebalanceerd (instelbaar naar Voorzichtig, Gretig of uit), weegt 2D-tikposities af tegen zinscontext, kan een eerder woord herzien zodra het volgende woord duidelijkheid geeft, en trekt zich blijvend terug als je een correctie met één keer Backspace ongedaan maakt.</li>
+  <li><strong>Woordenboeken &amp; context in het werkgeheugen:</strong> een ongefilterd ingebouwd woordenboek van ~173,000 woorden, je Persoonlijk woordenboek, gecompileerde woordenboekpakketten uit Bestanden en je contactnamen en iOS-tekstvervangingen die strikt in het werkgeheugen blijven.</li>
+  <li><strong>Privacy door ontwerp:</strong> Cursive stelt <code>RequestsOpenAccess = NO</code> in, zodat iOS het netwerk voor de toetsenbordextensie blokkeert en in Instellingen geen schakelaar ‘Sta volledige toegang toe’ toont, en CI-buildcontroles verbieden netwerk-API’s.</li>
+</ul>
+<div class="diagram">
+  <button type="button" popovertarget="diagram-processing-chain"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img src="/cursive/media/processing-chain.svg" alt="Blokschema dat laat zien hoe Cursive een veegbeweging of getypt woord omzet in tekst" width="1400" height="802" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Sluiten"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="app-size">
+<summary><h2>Uitsplitsing van de app-grootte</h2></summary>
+<div class="section-body">
+<p>Cursive bundelt de kernmodellen en het Engelse woordenboek (<code>en-US</code>) in de basis-app zodat Engels direct offline werkt; optionele extra taalpakketten worden door Apple gehost (Managed Background Assets) en strikt op aanvraag gedownload in <strong>Instellingen → Talen</strong> (uitgesloten van back-ups). Vóór apparaatspecifieke App Store Thinning is de geïnstalleerde <code>arm64</code>-basisbundel <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> gecomprimeerde download) — ongeveer <strong>84%</strong> offline taal- en gebarengegevens en <strong>3.1 MB</strong> gecompileerde Swift-code zonder frameworks van derden.</p>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Onderdeel</th>
+      <th class="num" scope="col">Geïnstalleerd</th>
+      <th class="num" scope="col">Download</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Neuraal contextmodel</strong><br><span class="muted">Core ML-transformer met 11.6M parameters (256×4) in fp16 en binaire woordenschat van 32,768 woorden</span></td>
+      <td class="num">24.2 MB (40.4%)</td>
+      <td class="num">21.8 MB</td>
+    </tr>
+    <tr>
+      <td><strong>3-gram contexttabel</strong><br><span class="muted">Lokale backoff n-gramtabel gecombineerd met het neurale model</span></td>
+      <td class="num">17.2 MB (28.7%)</td>
+      <td class="num">11.5 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Ingebouwd Engels woordenboek</strong><br><span class="muted">Memory-mapped trie-lexicon van ~173,000 woorden met werkelijke frequenties</span></td>
+      <td class="num">7.4 MB (12.3%)</td>
+      <td class="num">3.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Gecompileerde app-iconen</strong><br><span class="muted">Vooraf gerenderde lichte, donkere, getinte en Liquid Glass-icoonlagen, per apparaat verkleind door de App Store</span></td>
+      <td class="num">6.4 MB (10.6%)</td>
+      <td class="num">6.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Alle gecompileerde Swift-code</strong><br><span class="muted">Container-app, toetsenbordextensie en gedeelde engine; nul SDK’s van derden</span></td>
+      <td class="num">3.1 MB (5.1%)</td>
+      <td class="num">1.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Veeggebaar-encoder</strong><br><span class="muted">ConvNeXt CTC Core ML-veegmodel met 0.64M parameters</span></td>
+      <td class="num">1.4 MB (2.3%)</td>
+      <td class="num">1.2 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Emoji, filters &amp; verklaringen</strong><br><span class="muted">Offline emoji-zoekcatalogus, optionele tie-break-woordenlijst, licenties en codehandtekeningen</span></td>
+      <td class="num">0.3 MB (0.5%)</td>
+      <td class="num">0.1 MB</td>
+    </tr>
+    <tr class="total">
+      <td>Totaal (vóór thinning)</td>
+      <td class="num">59.8 MB (100%)</td>
+      <td class="num">45.4 MB</td>
+    </tr>
+  </tbody>
+</table>
+<p>iOS laadt de gecompileerde Core ML-gewichten, binaire woordenschat, het trie-woordenboek en de n-gramtabel via memory-mapping rechtstreeks vanaf schijf als schone alleen-lezen geheugenpagina’s, waardoor het actieve RAM-gebruik van de toetsenbordextensie licht blijft ondanks ~50 MB aan meegeleverde offline taalgegevens.</p>
+</div>
+</details>
+
+<p><a href="/nl/cursive/">Over Cursive</a> · <a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">Broncode (GitHub)</a> · <a href="/nl/cursive/privacy/">Privacybeleid</a> · <a href="/nl/support/">Ondersteuning</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

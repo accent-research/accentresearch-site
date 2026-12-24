@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controllo idroponico — Accent Research</title>
+<meta name="description" content="Un sistema automatizzato di controllo idroponico che funziona sulla rete locale della serra.">
+<link rel="canonical" href="https://accentresearch.dev/it/hydroponics/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/it/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/it/hydroponics/">Idroponica</a><a href="/it/cursive/">Cursive</a><a href="/it/support/">Supporto</a><a href="/it/privacy/">Privacy</a></nav>
+  <details class="lang-picker"><summary>Italiano</summary><div class="lang-menu"><a href="/hydroponics/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/hydroponics/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/hydroponics/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/hydroponics/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/hydroponics/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/hydroponics/" hreflang="it" lang="it" dir="ltr" aria-current="page">Italiano</a><a href="/ko/hydroponics/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/hydroponics/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/hydroponics/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/hydroponics/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/hydroponics/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/hydroponics/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/hydroponics/" hreflang="uk" lang="uk" dir="ltr">Українська</a></div></details>
+</header>
+<main>
+<h1>Controllo idroponico</h1>
+<p class="lead">Un sistema automatizzato di controllo per la coltivazione idroponica che funziona sulla rete locale della serra, senza alcun servizio cloud.</p>
+<p>Campiona l’acqua di ciascuna zona di coltivazione, calcola ciò di cui ha bisogno e dosa i nutrienti e la correzione del pH per riportarla ai valori obiettivo. Mantiene i serbatoi ai livelli impostati e gestisce ventilatori, aperture e luci in ogni area di coltivazione. L’operatore controlla e regola tutto da un browser web su qualsiasi computer, tablet o telefono connesso alla rete della serra.</p>
+<p class="status">In fase di sviluppo, con una prova sul campo prevista presso un’azienda agricola commerciale.</p>
+
+<h2>Cosa fa</h2>
+<ul>
+  <li><strong>Nutrienti:</strong> preleva un campione da ciascuna zona portandolo in un pozzetto di campionamento centrale, misura pH, conducibilità, temperatura e ossigeno disciolto e dosa ciascun concentrato a turno. Parte A e Parte B restano separate finché non raggiungono la zona, evitando la precipitazione del calcio.</li>
+  <li><strong>Acqua:</strong> mantiene il serbatoio centrale e quello di ciascuna zona ai livelli impostati, con una banda morta affinché le valvole non vibrino. Tutte le valvole sono normalmente chiuse, così un’interruzione di corrente o di rete lascia il sistema chiuso senza allagamenti né svuotamenti.</li>
+  <li><strong>Ambiente:</strong> temperatura, umidità, CO₂ e luce in ogni area di coltivazione, con ventilatori, aperture e lampade di crescita gestiti secondo le programmazioni del controllore.</li>
+  <li><strong>Metodi di coltivazione:</strong> NFT, coltura in acqua profonda (statica e a ricircolo), flusso e riflusso e vasi olandesi, selezionabili per zona, più una zona semenzaio con flussi più delicati e obiettivi nutrizionali più bassi.</li>
+  <li><strong>Igiene:</strong> spurga la linea di dosaggio con acqua e aria tra una zona e l’altra e sterilizza una zona tra un ciclo colturale e il successivo in passaggi chimici separati con un lavaggio ad acqua tra l’uno e l’altro.</li>
+</ul>
+
+<h2>Com’è costruito</h2>
+<ul>
+  <li>Un Raspberry Pi 4 con Home Assistant, la diffusa piattaforma open source di automazione, come controllore centrale.</li>
+  <li>Sensori, valvole, pompe e luci su una rete mesh wireless Zigbee, così l’impianto non richiede alcun nuovo cablaggio di segnale.</li>
+  <li>Sensori progettati da noi dove i componenti commerciali non bastano, come un sensore capacitivo senza contatto che distingue l’acqua dall’aria all’interno di tubi da 3/8″ per confermare l’arrivo di ogni dose e di ogni spurgo.</li>
+</ul>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

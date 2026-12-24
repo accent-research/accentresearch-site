@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contrôle hydroponique — Accent Research</title>
+<meta name="description" content="Un système automatisé de contrôle hydroponique qui fonctionne sur le réseau propre de la ferme.">
+<link rel="canonical" href="https://accentresearch.dev/fr/hydroponics/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/fr/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/fr/hydroponics/">Hydroponie</a><a href="/fr/cursive/">Cursive</a><a href="/fr/support/">Assistance</a><a href="/fr/privacy/">Confidentialité</a></nav>
+  <details class="lang-picker"><summary>Français</summary><div class="lang-menu"><a href="/hydroponics/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/hydroponics/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/hydroponics/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/hydroponics/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/hydroponics/" hreflang="fr" lang="fr" dir="ltr" aria-current="page">Français</a><a href="/it/hydroponics/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/hydroponics/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/hydroponics/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/hydroponics/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/hydroponics/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/hydroponics/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/hydroponics/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/hydroponics/" hreflang="uk" lang="uk" dir="ltr">Українська</a></div></details>
+</header>
+<main>
+<h1>Contrôle hydroponique</h1>
+<p class="lead">Un système automatisé de contrôle pour la culture hydroponique qui fonctionne sur le réseau propre de la ferme, sans service cloud.</p>
+<p>Il échantillonne l’eau de chaque zone de culture, calcule ses besoins et dose les nutriments ainsi que la correction de pH pour la ramener à la consigne. Il maintient les réservoirs à leur niveau fixé et pilote les ventilateurs, les ouvrants et les éclairages dans chaque espace de culture. L’opérateur suit et ajuste l’ensemble depuis un navigateur web sur n’importe quel ordinateur, tablette ou téléphone connecté au réseau de la ferme.</p>
+<p class="status">En cours de développement, avec un essai sur le terrain prévu dans une ferme commerciale.</p>
+
+<h2>Ce qu’il fait</h2>
+<ul>
+  <li><strong>Nutriments :</strong> prélève un échantillon de chaque zone vers un pot d’échantillonnage central, mesure le pH, la conductivité, la température et l’oxygène dissous, puis dose chaque concentré à tour de rôle. Les solutions A et B restent séparées jusqu’à atteindre la zone afin d’éviter la précipitation du calcium.</li>
+  <li><strong>Eau :</strong> maintient le bac central et le réservoir de chaque zone à leur niveau de consigne, avec une zone morte pour éviter le battement des vannes. Chaque vanne est normalement fermée, de sorte qu’une coupure de courant ou de réseau laisse le système fermé sans débordement ni vidange.</li>
+  <li><strong>Environnement :</strong> température, humidité, CO₂ et lumière dans chaque espace de culture, avec ventilateurs, ouvrants et lampes horticoles pilotés selon les plannings du contrôleur.</li>
+  <li><strong>Méthodes de culture :</strong> NFT, culture en eau profonde (stagnante ou circulante), table à marée et bacs hollandais, sélectionnés par zone, plus une zone de semis avec des débits plus doux et des cibles nutritives plus basses.</li>
+  <li><strong>Hygiène :</strong> purge la ligne de dosage à l’eau et à l’air entre les zones, et stérilise une zone entre deux cultures par étapes chimiques distinctes suivies chacune d’une purge à l’eau.</li>
+</ul>
+
+<h2>Comment il est conçu</h2>
+<ul>
+  <li>Un Raspberry Pi 4 exécutant Home Assistant, la plateforme domotique open source largement éprouvée, comme contrôleur central.</li>
+  <li>Capteurs, vannes, pompes et éclairages sur un réseau maillé sans fil Zigbee, évitant tout nouveau câblage de signal dans l’installation.</li>
+  <li>Nos propres capteurs là où les composants du commerce montrent leurs limites, comme un capteur capacitif sans contact qui distingue l’eau de l’air à l’intérieur d’un tube de 3/8″ pour confirmer l’arrivée de chaque dose et de chaque purge.</li>
+</ul>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

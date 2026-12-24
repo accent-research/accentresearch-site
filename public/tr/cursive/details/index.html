@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursive Teknik Ayrıntılar — Accent Research</title>
+<meta name="description" content="Cursive Swipe Keyboard&#x27;un aygıt içinde nasıl çalıştığı: Core ML kaydırma ve bağlam modelleri, gürültülü kanal otomatik düzeltmesi, işleme diyagramı ve uygulama dosya boyutu dökümü.">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="Cursive Teknik Ayrıntılar — Accent Research">
+<meta property="og:description" content="Cursive&#x27;in iPhone veya iPad&#x27;inizde kaydırmaları ve dokunuşları yerel olarak nasıl metne dönüştürdüğü ve uygulama paketinin nelerden oluştuğu.">
+<meta property="og:url" content="https://accentresearch.dev/tr/cursive/details/">
+<link rel="canonical" href="https://accentresearch.dev/tr/cursive/details/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/tr/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/tr/hydroponics/">Hidroponik</a><a href="/tr/cursive/">Cursive</a><a href="/tr/support/">Destek</a><a href="/tr/privacy/">Gizlilik</a></nav>
+  <details class="lang-picker"><summary>Türkçe</summary><div class="lang-menu"><a href="/cursive/details/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/details/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/cursive/details/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/details/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/details/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/cursive/details/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/cursive/details/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/details/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/details/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/details/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/details/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/cursive/details/" hreflang="tr" lang="tr" dir="ltr" aria-current="page">Türkçe</a><a href="/uk/cursive/details/" hreflang="uk" lang="uk" dir="ltr">Українська</a></div></details>
+</header>
+<main>
+<h1>Cursive teknik ayrıntıları</h1>
+<p class="lead">Cursive&#x27;in iPhone veya iPad&#x27;inizde kaydırmaları ve dokunuşları yerel olarak nasıl metne dönüştürdüğü ve uygulama paketinin nelerden oluştuğu.</p>
+
+<details class="section" id="how-it-works">
+<summary><h2>Cursive nasıl çalışır</h2></summary>
+<div class="section-body">
+<p>Her şey iPhone veya iPad&#x27;inizde milisaniyeler içinde yerel olarak çalışır; tuşların tepkisel kalması için klavye ana iş parçacığının dışında çalışır:</p>
+<ul>
+  <li><strong>Aygıt içi Core ML modelleri:</strong> 0.64M parametreli bir kaydırma kodlayıcısı parmak izinizi harf olasılıklarına dönüştürür ve 11.6M parametreli bir cümle bağlam dönüştürücüsü (bir n-gram tablosuyla harmanlanarak) adayları en fazla 16 önceki kelimeye göre puanlar.</li>
+  <li><strong>Kullanıcı denetimli gürültülü kanal otomatik düzeltmesi:</strong> varsayılan olarak Dengeli düzeyde açıktır (Temkinli, İstekli veya kapalı olarak ayarlanabilir); 2B dokunma konumlarını cümle bağlamına göre tartar, bir sonraki kelime netleştirdiğinde önceki bir kelimeyi düzeltebilir ve bir düzeltmeyi tek bir silme tuşuyla geri alırsanız kalıcı olarak geri çekilir.</li>
+  <li><strong>Sözlükler ve bellek içi bağlam:</strong> ~173,000 kelimelik filtresiz yerleşik sözlük, Kişisel sözlüğünüz, derlenmiş Dosyalar sözlük paketleri ve yalnızca bellekte tutulan Kişiler adlarınız ile iOS Metin Değiştirme kısayollarınız.</li>
+  <li><strong>Tasarım gereği gizlilik:</strong> Cursive, <code>RequestsOpenAccess = NO</code> değerini ayarlar; bu yüzden iOS klavye uzantısını ağdan engeller ve Ayarlar'da “Tam Erişime İzin Ver” anahtarını göstermez ve CI derleme denetimleri ağ API'lerini yasaklar.</li>
+</ul>
+<div class="diagram">
+  <button type="button" popovertarget="diagram-processing-chain"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img src="/cursive/media/processing-chain.svg" alt="Cursive&#x27;in bir kaydırmayı veya yazılan kelimeyi nasıl metne dönüştürdüğünü gösteren blok diyagram" width="1400" height="802" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Kapat"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="app-size">
+<summary><h2>Uygulama boyutu dökümü</h2></summary>
+<div class="section-body">
+<p>İngilizcenin kutudan çıktığı gibi çevrimdışı çalışması için Cursive çekirdek modelleri ve İngilizce (<code>en-US</code>) sözlüğünü temel uygulamanın içine yerleştirir; isteğe bağlı ek dil paketleri Apple (Yönetilen Arka Plan Varlıkları) tarafından barındırılır ve yalnızca <strong>Ayarlar → Diller</strong> bölümünden talep üzerine indirilir (yedeklemelerin dışında tutulur). Aygıta özel App Store inceltmesinden (Thinning) önce, yüklü <code>arm64</code> temel paketi <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> sıkıştırılmış indirme) boyutundadır — bunun yaklaşık <strong>84%</strong>'ü çevrimdışı dil ve hareket verisi, <strong>3.1 MB</strong>'ı ise sıfır üçüncü taraf çerçeveyle derlenmiş Swift kodudur.</p>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Bileşen</th>
+      <th class="num" scope="col">Yüklü</th>
+      <th class="num" scope="col">İndirme</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Sinirsel bağlam modeli</strong><br><span class="muted">fp16 hassasiyetinde 11.6M parametreli 256×4 Core ML dönüştürücü ve 32,768 kelimelik ikili sözcük dağarcığı</span></td>
+      <td class="num">24.2 MB (40.4%)</td>
+      <td class="num">21.8 MB</td>
+    </tr>
+    <tr>
+      <td><strong>3-gram bağlam tablosu</strong><br><span class="muted">Sinirsel modelle harmanlanan yerel geri çekilmeli n-gram tablosu</span></td>
+      <td class="num">17.2 MB (28.7%)</td>
+      <td class="num">11.5 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Yerleşik İngilizce sözlük</strong><br><span class="muted">Gerçek dünya sıklıklarına sahip bellek eşlemeli ~173,000 kelimelik trie sözlüğü</span></td>
+      <td class="num">7.4 MB (12.3%)</td>
+      <td class="num">3.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Derlenmiş uygulama simgeleri</strong><br><span class="muted">App Store tarafından aygıta göre inceltilen, önceden işlenmiş açık, koyu, tonlu ve Liquid Glass simge katmanları</span></td>
+      <td class="num">6.4 MB (10.6%)</td>
+      <td class="num">6.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Tüm derlenmiş Swift kodu</strong><br><span class="muted">Kapsayıcı uygulama, klavye uzantısı ve paylaşılan motor; sıfır üçüncü taraf SDK</span></td>
+      <td class="num">3.1 MB (5.1%)</td>
+      <td class="num">1.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Kaydırma hareketi kodlayıcısı</strong><br><span class="muted">0.64M parametreli ConvNeXt CTC Core ML kaydırma modeli</span></td>
+      <td class="num">1.4 MB (2.3%)</td>
+      <td class="num">1.2 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Emoji, filtreler ve bildirimler</strong><br><span class="muted">Çevrimdışı emoji arama kataloğu, isteğe bağlı eşitlik bozma kelime listesi, lisanslar ve kod imzaları</span></td>
+      <td class="num">0.3 MB (0.5%)</td>
+      <td class="num">0.1 MB</td>
+    </tr>
+    <tr class="total">
+      <td>Toplam (inceltme öncesi)</td>
+      <td class="num">59.8 MB (100%)</td>
+      <td class="num">45.4 MB</td>
+    </tr>
+  </tbody>
+</table>
+<p>iOS, derlenmiş Core ML ağırlıklarını, ikili sözcük dağarcığını, trie sözlüğünü ve n-gram tablosunu doğrudan diskten temiz salt okunur sayfalar olarak belleğe eşler; böylece ~50 MB çevrimdışı dil verisi içermesine rağmen klavye uzantısının etkin RAM kullanımı hafif kalır.</p>
+</div>
+</details>
+
+<p><a href="/tr/cursive/">Cursive Hakkında</a> · <a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">Kaynak kodu (GitHub)</a> · <a href="/tr/cursive/privacy/">Gizlilik politikası</a> · <a href="/tr/support/">Destek</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

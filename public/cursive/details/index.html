@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,6 +12,20 @@
 <meta property="og:description" content="How Cursive turns swipes and taps into text locally on your iPhone or iPad, and what makes up the app bundle.">
 <meta property="og:url" content="https://accentresearch.dev/cursive/details/">
 <link rel="canonical" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -21,6 +35,7 @@
 <header>
   <a class="name" href="/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
   <nav><a href="/hydroponics/">Hydroponics</a><a href="/cursive/">Cursive</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav>
+  <details class="lang-picker"><summary>English</summary><div class="lang-menu"><a href="/cursive/details/" hreflang="en" lang="en" dir="ltr" aria-current="page">English</a><a href="/ar/cursive/details/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/cursive/details/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/details/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/details/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/cursive/details/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/cursive/details/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/details/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/details/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/details/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/details/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/cursive/details/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/details/" hreflang="uk" lang="uk" dir="ltr">Українська</a></div></details>
 </header>
 <main>
 <h1>Cursive technical details</h1>
@@ -34,7 +49,7 @@
   <li><strong>On-device Core ML models:</strong> a 0.64M-parameter swipe encoder turns your finger path into letter likelihoods, and an 11.6M-parameter sentence context transformer (blended with an n-gram table) scores candidates against up to 16 prior words.</li>
   <li><strong>User-controllable noisy-channel autocorrect:</strong> on by default at Balanced (adjustable to Cautious, Eager, or off), it weighs 2D tap positions against sentence context, can revise an earlier word once the next clarifies it, and backs off permanently if you undo a fix with one backspace.</li>
   <li><strong>Dictionaries &amp; in-memory context:</strong> a ~173,000-word unfiltered built-in dictionary, your Personal dictionary, compiled Files dictionary packs, and your Contacts names and iOS Text Replacements kept strictly in memory.</li>
-  <li><strong>Privacy by construction:</strong> Cursive sets <code>RequestsOpenAccess = NO</code>, so iOS blocks the keyboard extension from the network and does not show an "Allow Full Access" toggle in Settings, and CI build checks ban networking APIs.</li>
+  <li><strong>Privacy by construction:</strong> Cursive sets <code>RequestsOpenAccess = NO</code>, so iOS blocks the keyboard extension from the network and does not show an “Allow Full Access” toggle in Settings, and CI build checks ban networking APIs.</li>
 </ul>
 <div class="diagram">
   <button type="button" popovertarget="diagram-processing-chain"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img src="/cursive/media/processing-chain.svg" alt="Block diagram showing how Cursive turns a swipe or typed word into text" width="1400" height="802" loading="lazy"></picture></button>
@@ -98,7 +113,7 @@
     </tr>
   </tbody>
 </table>
-<p>iOS memory-maps the compiled Core ML weights, binary vocabulary, trie dictionary, and n-gram table directly from disk as clean read-only pages, keeping the keyboard extension's active RAM footprint light despite bundling ~50 MB of offline language data.</p>
+<p>iOS memory-maps the compiled Core ML weights, binary vocabulary, trie dictionary, and n-gram table directly from disk as clean read-only pages, keeping the keyboard extension’s active RAM footprint light despite bundling ~50 MB of offline language data.</p>
 </div>
 </details>
 

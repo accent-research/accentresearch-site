@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dettagli tecnici di Cursive — Accent Research</title>
+<meta name="description" content="Come funziona Cursive Swipe Keyboard sul dispositivo: modelli Core ML per scorrimento e contesto, correzione automatica a canale rumoroso, schema di elaborazione e ripartizione delle dimensioni dell’app.">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="Dettagli tecnici di Cursive — Accent Research">
+<meta property="og:description" content="Come Cursive trasforma localmente scorrimenti e tocchi in testo su iPhone o iPad e cosa compone il pacchetto dell’app.">
+<meta property="og:url" content="https://accentresearch.dev/it/cursive/details/">
+<link rel="canonical" href="https://accentresearch.dev/it/cursive/details/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/it/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/it/hydroponics/">Idroponica</a><a href="/it/cursive/">Cursive</a><a href="/it/support/">Supporto</a><a href="/it/privacy/">Privacy</a></nav>
+  <details class="lang-picker"><summary>Italiano</summary><div class="lang-menu"><a href="/cursive/details/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/details/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/cursive/details/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/details/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/details/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/cursive/details/" hreflang="it" lang="it" dir="ltr" aria-current="page">Italiano</a><a href="/ko/cursive/details/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/details/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/details/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/details/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/details/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/cursive/details/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/details/" hreflang="uk" lang="uk" dir="ltr">Українська</a></div></details>
+</header>
+<main>
+<h1>Dettagli tecnici di Cursive</h1>
+<p class="lead">Come Cursive trasforma localmente scorrimenti e tocchi in testo su iPhone o iPad e cosa compone il pacchetto dell’app.</p>
+
+<details class="section" id="how-it-works">
+<summary><h2>Come funziona Cursive</h2></summary>
+<div class="section-body">
+<p>Tutto viene eseguito localmente su iPhone o iPad in pochi millisecondi, mantenendo la tastiera fuori dal thread principale affinché i tasti restino sempre reattivi:</p>
+<ul>
+  <li><strong>Modelli Core ML sul dispositivo:</strong> un codificatore di scorrimento da 0.64M parametri trasforma il percorso del dito in verosimiglianze delle lettere e un transformer di contesto frasale da 11.6M parametri (combinato con una tabella n-gram) valuta i candidati fino a 16 parole precedenti.</li>
+  <li><strong>Correzione automatica a canale rumoroso controllabile dall’utente:</strong> attiva in modo predefinito su Bilanciato (regolabile su Cauto, Reattivo o disattivata), confronta le posizioni 2D dei tocchi con il contesto della frase, può rivedere una parola precedente quando la successiva la chiarisce e si disattiva in modo permanente per la correzione annullata con un solo Backspace.</li>
+  <li><strong>Dizionari e contesto in memoria:</strong> un dizionario integrato non filtrato di circa ~173,000 parole, il tuo Dizionario personale, i pacchetti dizionario compilati da File, nonché i nomi dei Contatti e le Sostituzioni testo di iOS mantenuti rigorosamente in memoria.</li>
+  <li><strong>Privacy per progettazione:</strong> Cursive imposta <code>RequestsOpenAccess = NO</code>, quindi iOS blocca la rete all’estensione tastiera e non mostra l’interruttore «Consenti accesso completo» in Impostazioni, e i controlli CI di compilazione vietano le API di rete.</li>
+</ul>
+<div class="diagram">
+  <button type="button" popovertarget="diagram-processing-chain"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img src="/cursive/media/processing-chain.svg" alt="Diagramma a blocchi che mostra come Cursive trasforma uno scorrimento o una parola digitata in testo" width="1400" height="802" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Chiudi"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="app-size">
+<summary><h2>Ripartizione delle dimensioni dell’app</h2></summary>
+<div class="section-body">
+<p>Cursive include i modelli principali e il dizionario inglese (<code>en-US</code>) all’interno dell’app base affinché l’inglese funzioni subito offline; i pacchetti lingua aggiuntivi opzionali sono ospitati da Apple (Managed Background Assets) e scaricati esclusivamente su richiesta in <strong>Impostazioni → Lingue</strong> (esclusi dai backup). Prima dell’alleggerimento per dispositivo dell’App Store, il pacchetto base <code>arm64</code> installato occupa <strong>59.8 MB</strong> (circa <strong>45.4 MB</strong> in download compresso) — circa l’<strong>84%</strong> di dati linguistici e gestuali offline e <strong>3.1 MB</strong> di codice Swift compilato senza alcun framework di terze parti.</p>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Componente</th>
+      <th class="num" scope="col">Installato</th>
+      <th class="num" scope="col">Download</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Modello neurale di contesto</strong><br><span class="muted">Transformer Core ML 256×4 da 11.6M parametri in fp16 e vocabolario binario di 32,768 parole</span></td>
+      <td class="num">24.2 MB (40.4%)</td>
+      <td class="num">21.8 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Tabella di contesto 3-gram</strong><br><span class="muted">Tabella n-gram locale con backoff combinata con il modello neurale</span></td>
+      <td class="num">17.2 MB (28.7%)</td>
+      <td class="num">11.5 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Dizionario inglese integrato</strong><br><span class="muted">Lessico trie mappato in memoria di circa ~173,000 parole con frequenze reali</span></td>
+      <td class="num">7.4 MB (12.3%)</td>
+      <td class="num">3.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Icone dell’app compilate</strong><br><span class="muted">Livelli pre-renderizzati chiaro, scuro, colorato e Liquid Glass, alleggeriti per dispositivo dall’App Store</span></td>
+      <td class="num">6.4 MB (10.6%)</td>
+      <td class="num">6.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Tutto il codice Swift compilato</strong><br><span class="muted">App contenitore, estensione tastiera e motore condiviso; zero SDK di terze parti</span></td>
+      <td class="num">3.1 MB (5.1%)</td>
+      <td class="num">1.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Codificatore gesti di scorrimento</strong><br><span class="muted">Modello di scorrimento Core ML ConvNeXt CTC da 0.64M parametri</span></td>
+      <td class="num">1.4 MB (2.3%)</td>
+      <td class="num">1.2 MB</td>
+    </tr>
+    <tr>
+      <td><strong>Emoji, filtri e note legali</strong><br><span class="muted">Catalogo offline per la ricerca di emoji, elenco opzionale di parole per spareggio, licenze e firme del codice</span></td>
+      <td class="num">0.3 MB (0.5%)</td>
+      <td class="num">0.1 MB</td>
+    </tr>
+    <tr class="total">
+      <td>Totale (pre-alleggerimento)</td>
+      <td class="num">59.8 MB (100%)</td>
+      <td class="num">45.4 MB</td>
+    </tr>
+  </tbody>
+</table>
+<p>iOS mappa in memoria direttamente dal disco i pesi Core ML compilati, il vocabolario binario, il dizionario trie e la tabella n-gram come pagine pulite di sola lettura, mantenendo leggero l’uso attivo della RAM da parte dell’estensione tastiera nonostante l’inclusione di circa 50 MB di dati linguistici offline.</p>
+</div>
+</details>
+
+<p><a href="/it/cursive/">Informazioni su Cursive</a> · <a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">Codice sorgente (GitHub)</a> · <a href="/it/cursive/privacy/">Informativa sulla privacy</a> · <a href="/it/support/">Supporto</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

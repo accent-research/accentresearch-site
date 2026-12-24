@@ -1,31 +1,1642 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://accentresearch.dev/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ar/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/de/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/es/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/fr/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/it/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ko/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/nl/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pl/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pt/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ru/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/tr/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/uk/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/"/>
   </url>
   <url>
     <loc>https://accentresearch.dev/cursive/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ar/cursive/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/de/cursive/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/es/cursive/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/fr/cursive/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/it/cursive/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ko/cursive/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/nl/cursive/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pl/cursive/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pt/cursive/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ru/cursive/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/tr/cursive/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/uk/cursive/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/"/>
   </url>
   <url>
     <loc>https://accentresearch.dev/cursive/details/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ar/cursive/details/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/de/cursive/details/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/es/cursive/details/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/fr/cursive/details/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/it/cursive/details/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ko/cursive/details/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/nl/cursive/details/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pl/cursive/details/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pt/cursive/details/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ru/cursive/details/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/tr/cursive/details/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/uk/cursive/details/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/"/>
   </url>
   <url>
     <loc>https://accentresearch.dev/cursive/privacy/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ar/cursive/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/de/cursive/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/es/cursive/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/fr/cursive/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/it/cursive/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ko/cursive/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/nl/cursive/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pl/cursive/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pt/cursive/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ru/cursive/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/tr/cursive/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/uk/cursive/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/privacy/"/>
   </url>
   <url>
     <loc>https://accentresearch.dev/support/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ar/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/de/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/es/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/fr/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/it/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ko/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/nl/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pl/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pt/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ru/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/tr/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/uk/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/support/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/support/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/support/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/support/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/support/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/support/"/>
   </url>
   <url>
     <loc>https://accentresearch.dev/hydroponics/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ar/hydroponics/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/de/hydroponics/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/es/hydroponics/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/fr/hydroponics/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/it/hydroponics/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ko/hydroponics/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/nl/hydroponics/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pl/hydroponics/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pt/hydroponics/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ru/hydroponics/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/tr/hydroponics/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/uk/hydroponics/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/"/>
   </url>
   <url>
     <loc>https://accentresearch.dev/privacy/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ar/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/de/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/es/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/fr/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/it/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ko/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/nl/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pl/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/pt/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/ru/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/tr/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://accentresearch.dev/uk/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accentresearch.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/privacy/"/>
   </url>
 </urlset>

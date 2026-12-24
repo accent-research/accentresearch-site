@@ -1,0 +1,275 @@
+{
+  "nav": {
+    "hydroponics": "Hidroponik",
+    "cursive": "Cursive",
+    "support": "Destek",
+    "privacy": "Gizlilik"
+  },
+  "footer": "© 2026 Accent Research LLC",
+  "common": {
+    "close": "Kapat",
+    "app_store": "App Store",
+    "github": "GitHub",
+    "source_github": "Kaynak kodu (GitHub)",
+    "about_cursive": "Cursive Hakkında",
+    "technical_details": "Teknik ayrıntılar",
+    "privacy_policy": "Gizlilik politikası",
+    "cursive_privacy_policy": "Cursive gizlilik politikası",
+    "how_to": "Nasıl kullanılır",
+    "support": "Destek"
+  },
+  "home": {
+    "title": "Accent Research — Gizlilik Odaklı Yazılım ve Sistemler",
+    "description": "Accent Research LLC, verilerinizi kendi aygıtlarınızda tutan, gizliliği ön planda tutan yazılımlar ve sistemler geliştirir.",
+    "lead": "Accent Research LLC, verilerinizi kendi aygıtlarınızda tutan yazılımlar ve sistemler geliştirir.",
+    "hydro_h2": "Hidroponik kontrol",
+    "hydro_p": "Hidroponik seralar için örnek alan, dozajlama yapan ve yetişme ortamını denetleyen; hiçbir bulut hizmeti olmadan seranın kendi ağında çalışan otomatik bir sistem. Geliştirme aşamasında.",
+    "hydro_link": "Hidroponik kontrol sistemi hakkında",
+    "cursive_h2": "Cursive",
+    "cursive_p": "<strong>Cursive Swipe Keyboard</strong>, iPhone ve iPad için hiçbir yere hiçbir şey göndermeyen, filtresiz ve açık kaynaklı bir kaydırarak ve dokunarak yazma klavyesidir ($2.99 tek seferlik satın alma). Tam Erişim kapalıyken çalışır; bu nedenle iOS'in kendisi ağ erişimini engeller.",
+    "contact_h2": "İletişim",
+    "contact_p": "Cursive ile ilgili yardım için <a href=\"/support/\">Destek</a> sayfasına bakın. Gizlilik soruları için <a href=\"/privacy/\">Gizlilik</a> sayfasına bakın."
+  },
+  "cursive": {
+    "title": "Cursive Swipe Keyboard — Gizli, Sansürsüz iOS Klavyesi",
+    "description": "Cursive, iPhone ve iPad için gizli, sansürsüz, çevrimdışı kaydırarak ve dokunarak yazma klavyesidir. Tam Erişim olmadan çalışır, sıfır telemetri, açık kaynak.",
+    "og_description": "Aygıt içi Core ML kaydırma tanıma ve kullanıcının denetleyebildiği gürültülü kanal otomatik düzeltmesi ile ne demek istiyorsanız onu yazar. Tam Erişim olmadan çalışır — sıfır ağ erişimi, sıfır telemetri, açık kaynak.",
+    "og_image_alt": "Koyu Modda iPhone üzerinde Cursive Swipe Keyboard ile bir kelime kaydırma",
+    "ld_os": "iOS 26.0 veya üzeri, iPadOS 26.0 veya üzeri",
+    "lead": "iPhone ve iPad için yazdıklarınızı aygıtınızda tutan, gizli ve sansürsüz bir kaydırmalı klavye.",
+    "intro_p1": "Cursive, Tam Erişim kapalıyken çalışır; bu sayede iOS'in kendisi ağ bağlantısını engeller ve uygulama içinde analiz, reklam, izleme veya özel sunucu bulunmaz (isteğe bağlı ek dil paketleri Apple tarafından barındırılır ve yalnızca <strong>Ayarlar → Diller</strong> bölümünden isteğe bağlı olarak indirilir). Sözlüğündeki her kelime, <a href=\"https://swipeblocked.com\">gizli kaydırma veya ifade engelleme listeleri</a> olmadan ya da yazdığınızı sessizce değiştirmeden gerçek dünyadaki kullanım sıklığını korur. Öğrenme isteğe bağlıdır, görünürdür ve tek dokunuşla silinebilir. Aygıt içi modellerin nasıl çalıştığını ve uygulama boyutu dökümünü görmek için <a href=\"/cursive/details/\">Teknik ayrıntılar</a> sayfasına bakın.",
+    "intro_p2": "iPhone ve iPad için <a href=\"https://apps.apple.com/app/cursive-swipe/id6834829912\"><strong>App Store'da mevcuttur</strong></a> — $2.99 tek seferlik satın alma. Abonelik yok, hesap yok, bulut yok, telemetri yok. <a href=\"https://github.com/accent-research/cursive\">GitHub'da açık kaynak</a> (Apache 2.0).",
+    "howto_summary": "Nasıl kullanılır",
+    "howto_enable_h3": "Klavyeyi etkinleştirin",
+    "howto_enable_p": "Cursive'i açın, <strong>Ayarlar → Klavyeler'de Cursive'i Aç</strong> seçeneğine dokunup <strong>Cursive</strong>'i açın; ardından herhangi bir metin alanında dünya tuşunu basılı tutarak geçiş yapın (Tam Erişim anahtarına gerek yoktur ve gösterilmez).",
+    "howto_swipe_h3": "Kaydırın, büyük harf yazın ve kısayolları kullanın",
+    "howto_swipe_p": "Kelimeleri kaydırarak yazmak için harflerin üzerinde parmağınızı kaydırın (bölünmüş düzenlerde veya <strong>Tuşlar → İki başparmakla kaydırma</strong> açıkken her iki başparmak tek bir kelimeyi sürdürebilir; sayısal tuş takımı da kaydırılabilir). Büyük harf yapmak için kelimenin ilk harfinden yukarı doğru öneri çubuğuna kaydırıp yazmaya devam edin — ya da tek bir büyük harf için parmağınızı üst sıranın üzerinde kaldırın (<strong>Büyük harf için yukarı kaydır</strong> bölümünde alıştırma yapabilirsiniz). <code>1</code>–<code>0</code> için <code>Q</code>–<code>P</code> tuşlarını veya sembol ve aksanlar için diğer tuşları basılı tutup bırakın, imleci hareket ettirmek için boşluk çubuğunu sürükleyin ve web adres çubuklarında <code>https://</code>, <code>www.</code> ve <code>.com</code>/<code>.org</code>/<code>.net</code> çiplerini kullanın.",
+    "howto_tune_h3": "Düzeltmeleri, geri almayı ve kelime filtrelemeyi ayarlayın",
+    "howto_tune_p": "Otomatik düzeltmenin hemen ardından <strong>Sil</strong> tuşuna bir kez dokunarak (veya çubuktaki özgün kelimenize dokunarak) kelimeyi geri yükleyin ve oturumun geri kalanında o düzeltmenin yapılmasını önleyin. İlk dokunuştan itibaren silmeleri izlemek ve tüm kelimeleri silmeye hızlanmak için <strong>Sil</strong> tuşunu basılı tutun (<strong>Tuşlar → Tüm kelimeleri sil</strong>); parmağınızı kaldırdığınızda çubukta <strong>Geri al</strong> çipi görünür; ayrıca <strong>Sil</strong> tuşundan iki harfe doğru kaydırmak hareketi kesintisiz biçimde kaydırmaya dönüştürür. Belirgin özel adlar ve 2–3 kelimelik ifadeler düzgün biçimde otomatik büyük harfe çevrilir; yazma önerileri ise küçük yazım hatalarında bile kelime ailesi ön ek tamamlamaları sunar. <strong>Yazma → Düzeltmeler</strong> (<strong>Temkinli</strong>, <strong>Dengeli</strong>, <strong>İstekli</strong> veya kapalı) ve <strong>Öğrenme → Rahatsız edici kelimeler</strong> (varsayılan olarak <strong>Hakaretleri azalt</strong>, <strong>Hakaret ve küfürleri azalt</strong> veya <strong>Filtresiz</strong>) ayarlarını düzenleyin.",
+    "howto_langs_h3": "Diller ve düzenler",
+    "howto_langs_p": "İngilizce (ABD) çevrimdışı olarak pakete dahildir. <strong>Ayarlar → Diller</strong> bölümünde <strong>İngilizce (Birleşik Krallık, Kanada, Avustralya)</strong>, <strong>İspanyolca</strong>, <strong>Fransızca (Fransa, Kanada)</strong>, <strong>Almanca</strong>, <strong>Portekizce</strong>, <strong>İtalyanca</strong>, <strong>Felemenkçe</strong>, <strong>Türkçe</strong>, <strong>Lehçe</strong>, <strong>İsveççe</strong>, <strong>Norveççe</strong>, <strong>Danca</strong>, <strong>Fince</strong>, <strong>Çekçe</strong>, <strong>Slovakça</strong>, <strong>Macarca</strong>, <strong>Rumence</strong>, <strong>Katalanca</strong>, <strong>Endonezce</strong>, <strong>Vietnamca</strong> ve <strong>Malayca</strong> için Apple tarafından barındırılan isteğe bağlı dil paketlerini yalnızca talep üzerine indirin (24 isteğe bağlı paket; yedeklemelerin dışında tutulur; hiçbir zaman otomatik indirilmez). Her dil yalnızca kendi özgün bölgesel ve ergonomik düzenlerini gösterir — <strong>QWERTY (Ñ)</strong>, <strong>Türkçe Q</strong>, <strong>Türkçe F</strong>, <strong>QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)</strong>, <strong>QWERTZ</strong>, <strong>QWERTZ (ÄÖÜ)</strong>, <strong>AZERTY</strong> (<code>'</code> ile), <strong>BÉPO</strong>, <strong>Neo 2</strong>, <strong>Dvorak (DE)</strong>, <strong>Dvorak (Ñ)</strong> ve <strong>Nativo</strong> dahil toplam 21 düzen — Apple şablonu noktalama işaretleriyle birlikte (<code>123</code> üzerinde ve İspanyolca/Katalanca harf düzenlerinde <code>V</code>/<code>B</code> tuşuna uzun basarak <code>¿</code>/<code>¡</code>, yerelleştirilmiş <code>.com</code> alan adları, Türkçe <code>i</code>/<code>İ</code> ve <code>ı</code>/<code>I</code> büyük/küçük harf dönüşümü). Uygulama ve klavye menüleri 7 dilde yerelleştirilmiştir ve etkin dili otomatik izler (çevrilmemişse aygıt dilinize döner).",
+    "howto_private_h3": "Gizli mod",
+    "howto_private_items": [
+      "<strong>Nedir:</strong> kelime ve çift öğrenimini duraklatır, sıralamada öğrenilen kelimeleri kullanmayı bırakır, otomatik düzeltmeyi devre dışı bırakır ve yazılan kelime yansımalarını, tamamlamaları, sonraki kelime tahminlerini, geri çağrılan kaydırmaları ve geri al çiplerini öneri çubuğundan gizler. <strong>Kişisel sözlüğünüz</strong> yine çalışır. Etkin olduğu sürece üst çubuk menü simgesinin yanında üzeri çizili bir göz simgesi görünür.",
+      "<strong>Neden vardır:</strong> Cursive tamamen çevrimdışı olsa da (<code>RequestsOpenAccess = NO</code>), hassas kelimelerin, kodların veya özel sohbetlerin yerel öğrenilen kelimeler listenize eklenmesini ya da yakınınızdaki birinin görebileceği çubukta gösterilmesini istemeyebilirsiniz.",
+      "<strong>Ne zaman etkinleşir:</strong> hassas alanlarda (parolalar, tek kullanımlık kodlar, kredi kartı numaraları, kullanıcı adları, e-posta, URL, sayısal/telefon ve web arama alanları — standart parola ve telefon alanlarında iOS'in kendisi sistem klavyesini kullanır) <strong>otomatik</strong> olarak açılır. Ayrıca klavyenin üst çubuk menüsünden <strong>elle</strong> açıp kapatabilirsiniz; bu durumda siz kapatana kadar alanlar arasında açık kalır — uzak masaüstü, terminal veya uygulamaların hassas olarak işaretlemediği özel alanlarda yararlıdır."
+    ],
+    "howto_menu_h3": "Klavyenin üst çubuk menüsü (kaydırıcılar / menü düğmesi)",
+    "howto_menu_p": "Klavyenin sağ üst köşesinde (<strong>Tuşlar → El</strong> ayarı <strong>Sol</strong> ise sol üstte) üç yatay kaydırıcı çubuk olarak yer alır.",
+    "howto_menu_items": [
+      "<strong>Cursive uygulamasından neden ayrıdır:</strong> Cursive, Tam Erişim olmadan çalıştığı için (<code>RequestsOpenAccess = NO</code>), iOS klavye uzantısını ve Cursive uygulamasını ayrı korumalı alanlarda (sandbox) tutar. Klavye uygulama ayarlarınızı ve Kişisel sözlüğünüzü okuyabilir, ancak bunlara geri yazamaz — ve uygulama klavyenin öğrenilen kelime listelerine doğrudan göz atamaz (yalnızca tam bir <strong>Öğrenilen verileri sil</strong> temizliği sıraya koyabilir).",
+      "<strong>Neleri denetler:</strong> <strong>Dil</strong> açılır menüsüyle etkin diller arasında geçiş yapma (birden fazla dil yüklendiğinde her yüklü dil otomatik görünür); <strong>Gizli mod</strong>u açıp kapatma; iPhone'da (dikey) <strong>Tek elle</strong> modunu veya iPad ve açık geniş ekranlı telefonlarda <strong>Bölünmüş klavye</strong>yi açıp kapatma (siz uygulamada değiştirene kadar uygulama ayarını geçici olarak geçersiz kılar); iPhone'da klavyeyi gizleme; ve klavye içinde saklanan <strong>Öğrenilen kelimeler</strong>i yönetme (klavyenin kendi tuşlarıyla arama, A–Z veya kullanıma göre sıralama, <strong>Kaydırılabilir</strong> kelimeleri unutma, <strong>Henüz kaydırılamaz</strong> kelimeleri yükseltme veya unutma, <strong>Daha az önerilen</strong> kelimeleri geri yükleme, <strong>Eklediğim kelimeler</strong>i inceleyip uygulamanın Kişisel sözlüğüne <strong>Yaz</strong>ma veya iki dokunuşla <strong>Öğrenilen tüm verileri sil</strong>me).",
+      "<strong>Neleri denetlemez veya erişmez:</strong> uygulama genelindeki ayarlar (tema, harf düzeni, otomatik düzeltme gücü, rahatsız edici kelime tercihi, dokunsal geri bildirim, klavye yüksekliği, tek elle genişlik yüzdesi ve öğrenme anahtarları) ile <strong>Kişisel sözlüğünüz</strong> veya <strong>Sözlük paketleriniz</strong> — bunları <strong>Cursive uygulamasından</strong> değiştirin."
+    ],
+    "howto_dict_h3": "Kişisel sözlüğünüzü yönetin",
+    "howto_dict_p": "<strong>Cursive uygulaması → Öğrenme → Kişisel sözlük</strong> bölümünde bulunur (en fazla <strong>10,000 kelime</strong> tutar, Gizli modda bile her zaman kaydırılabilir, hiçbir zaman otomatik düzeltilmez ve klavyede hemen kullanılabilir).",
+    "howto_dict_items": [
+      "<strong>Kelime ekleyin:</strong> <strong>Kelime ekle</strong> (<code>+</code>) düğmesine dokunun ve kelimeleri satır başına bir tane ya da boşluk veya virgülle ayırarak girin (yalnızca adlar gibi her zaman büyük harfle başlaması gereken kelimeleri büyük harfle yazın). Klavyenin öneri çubuğunda <strong>“kelime” ekle</strong> seçeneğine dokunduğunuz kelimeleri aktarmak için <strong>Kişisel sözlük → Kelime ekle</strong> bölümünü açın, ardından klavyenin üst çubuk menüsü → <strong>Öğrenilen kelimeler → Eklediğim kelimeler → Yaz</strong> adımlarını izleyin (atlamak istediğiniz kelimelere önce dokunun) ve <strong>Ekle</strong>'ye dokunun.",
+      "<strong>Düzenleyin, arayın veya silin:</strong> arama alanıyla filtreleyin, düzenlemek veya silmek için bir kelimeye dokunun, kaldırmak için kelimenin üzerinde sola kaydırın ya da <strong>Tüm kelimeleri sil</strong>'e dokunun (yedek istiyorsanız önce dışa aktarın).",
+      "<strong>Dosyalar üzerinden içe ve dışa aktarma:</strong> <strong>Dosyalar'dan İçe Aktar</strong> düz kelime listelerini, sıklık listelerini, Android (AOSP, HeliBoard), Hunspell <code>.dic</code> ve Gboard dosyalarını (<code>.zip</code>, <code>.gz</code> ve <code>.tar.gz</code> içindekiler dahil, 200 MB'a kadar) okur ve ekleneceklerin önizlemesini gösterir; <strong>Dosyalar'a Dışa Aktar</strong> ise yedekleme veya aygıt değiştirme için satır başına tek kelimelik düz bir dosya kaydeder.",
+      "<strong>Yerleşik sözlük ve Sözlük paketleri:</strong> aynı ekrandan <strong>Yerleşik sözlük</strong>teki tekil kelimeleri arayabilir veya devre dışı bırakabilir ya da <strong>Kelime listeleri nerede bulunur</strong> bölümüne göz atabilirsiniz. 10,000 kelimeden büyük listeler için bunları 10,000 kelime sınırı olmadan <strong>Öğrenme → Sözlük paketleri</strong> altında derleyin."
+    ],
+    "howto_width_h3": "Daha dar (tek elle) klavye ve iPad düzenleri",
+    "howto_width_items": [
+      "<strong>iPhone (dikey):</strong> tuşları seçtiğiniz elinize (<strong>Tuşlar → El</strong>, Sol veya Sağ) doğru daraltmak için klavyenin üst çubuk menüsünden (Klavyeyi gizle düğmesinin yanındaki tek el simgesi) <strong>Tek elle</strong> modunu açın veya kapatın.",
+      "<strong>Genişliği ayarlayın:</strong> Cursive uygulamasında <strong>Tuşlar → El → Tek elle genişlik</strong> altında daraltılmış klavyeyi ekran genişliğinin <strong>65% ile 90%</strong> aralığında herhangi bir değere ayarlayın (varsayılan <strong>80%</strong>, %5 adımlarla).",
+      "<strong>Taraf değiştirin veya tam genişliğe dönün:</strong> daraltılmış tuşların yanındaki boş kenarda, tuşları karşı tarafa kaydırmak için oka veya tam genişliğe dönmek için genişletme düğmesine dokunun.",
+      "<strong>iPad:</strong> <strong>Tuşlar → iPad tuşları</strong> altında <strong>Tam genişlik</strong>, <strong>Kompakt</strong> (üzerinden kaydırması daha kısa, ortalanmış daha dar bir blok) veya <strong>Bölünmüş</strong> (iki başparmakla kaydırma için her kenarda yarısı) seçeneklerinden birini seçin; klavyenin üst çubuk menüsünde hızlı bir <strong>Bölünmüş</strong> kısayolu da bulunur."
+    ],
+    "howto_layouts_h3": "Düzenler, temalar ve motor konfor",
+    "howto_layouts_p": "<strong>Tuşlar → Düzen</strong> altında <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong> ve <strong>ClearFlow</strong> arasında geçiş yapın (ve etkin ayarınızı değiştirmeden <strong>Kaydırma alıştırması</strong> içinde bir düzeni öğrenin). <strong>Tema</strong> altında Açık ve Koyu paletler ile Liquid Glass'ı özelleştirin ya da <strong>Tuşlar</strong> ve <strong>Kaydırma</strong> altında <strong>Yapışkan Shift</strong>, <strong>Yapışkan 123</strong>, <strong>Tuşları her zaman büyük harfle göster</strong> ve daha geniş bir <strong>Kaydırma başlangıç mesafesi</strong> açın.",
+    "features_summary": "Özellikler",
+    "features_items": [
+      "<strong>Kelimeleriniz, sizin denetiminizde:</strong> argo ve küfürler gizli engelleme listeleri olmadan gerçek dünyadaki sıklıklarıyla kalır; yanlışlıkla kaymaları önlemek için hakaretler varsayılan olarak yakın eşitlikleri kaybeder ve istediğiniz zaman Filtresiz'e geçebilir, küfürleri de alt sıraya alabilir ya da herhangi bir tekil kelimeyi daha az önerebilir veya kapatabilirsiniz.",
+      "<strong>Canlı önizlemeyle kaydırın veya dokunun:</strong> Core ML kaydırma çözme (FUTO'nun herkese açık kaydırma veri kümesi üzerine kurulu), bir kelimeyi büyük harf yapmak veya tek bir büyük harf eklemek için üst sıranın üzerine yukarı kaydırma (uygulamada etkileşimli bir rehberle), öneri çubuğu alternatifleri ve isteğe bağlı sonraki kelime tahminleri.",
+      "<strong>Kişisel sözlük ve sözlük paketleri:</strong> tek dokunuşla kelime ekleyin, kişisel sözlüğünüzü yönetin veya Dosyalar'dan büyük kelime listelerini 10,000 kelime sınırı olmadan derleyin.",
+      "<strong>RAM'de Kişiler ve Metin Değiştirme:</strong> Tam Erişim veya diske yazma olmadan kişi adlarını tanır ve iOS Metin Değiştirme kısayollarınızı genişletir.",
+      "<strong>İsteğe bağlı öğrenme ve gizli mod:</strong> yazım hatası korumasıyla aygıt içinde kelimeleri (ve isteğe bağlı kelime çiftlerini) öğrenir, gizli modda duraklar ve hassas alanlarda asla öğrenmez.",
+      "<strong>Yerelleştirilmiş arayüzle 25 dil ve 21 düzen:</strong> İngilizce (ABD) çevrimdışı pakete dahil, artı talep üzerine Apple tarafından barındırılan 24 isteğe bağlı paket (İngilizce UK/CA/AU, İspanyolca, Fransızca FR/CA, Almanca, Portekizce, İtalyanca, Felemenkçe, Türkçe, Lehçe, İsveççe, Norveççe, Danca, Fince, Çekçe, Slovakça, Macarca, Rumence, Katalanca, Endonezce, Vietnamca ve Malayca); QWERTY, QWERTY (Ñ), Türkçe Q, Türkçe F, QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ), QWERTZ, QWERTZ (ÄÖÜ), AZERTY, BÉPO, Neo 2, Dvorak, Dvorak (DE), Dvorak (Ñ), Nativo, Colemak, Colemak-DH, Workman ile birlikte yeni klavye düzenlerini öğrenmenize yardımcı olan bir oyunla KASROZ ve ClearFlow dahil 21 bölgesel ve ergonomik düzen; Apple şablonu noktalama işaretleri ve etkin dili izleyen 7 dilli arayüz menüleri.",
+      "<strong>iPhone ve iPad için geliştirildi:</strong> iPhone'da tek elle mod; iPad'de her iki başparmağın tek kelimeyi kaydırabildiği tam genişlikte, kompakt ve bölünmüş klavyeler; tamamen özelleştirilebilir renk paletleri, Açık/Koyu temalar ve Liquid Glass.",
+      "<strong>Erişilebilirlik ve motor seçenekler:</strong> VoiceOver, Voice Control, Dynamic Type ve Kalın Metin, her zaman büyük harfli tuşlar, yüksek kontrast uyarlaması, Hareketi Azalt, Yapışkan Shift ile Yapışkan 123 ve ayarlanabilir kaydırma başlangıç mesafesi."
+    ],
+    "screenshots_summary": "Ekran görüntüleri",
+    "shot_swiping_alt": "Deneyin alanında tuşlar üzerindeki kaydırma izi ve üstlerindeki alternatiflerle bir kelime kaydırma",
+    "shot_practice_alt": "Süreli kelime oyununda kelimenin tuşları vurgulanmış olarak beş sıralı KASROZ kaydırma düzeniyle alıştırma yapma",
+    "shot_themes_alt": "Liquid Glass açıkken bir klavye teması seçme",
+    "shot_dictionary_alt": "Yerleşik sözlükte arama yapma",
+    "shot_privacy_alt": "Hakkında ekranının gizlilik özeti",
+    "faq_summary": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "Cursive, iPhone veya iPad'de Tam Erişim gerektirir mi?",
+        "a_html": "Hayır. Cursive <code>RequestsOpenAccess = NO</code> değerini ayarlar; bu yüzden iOS'in kendisi klavye uzantısının ağı kullanmasını engeller ve Ayarlar'da “Tam Erişime İzin Ver” anahtarını bile göstermez.",
+        "a_text": "Hayır. Cursive, RequestsOpenAccess değerini NO olarak ayarlar; bu yüzden iOS'in kendisi klavye uzantısının ağı kullanmasını engeller ve Ayarlar'da Tam Erişime İzin Ver anahtarını bile göstermez."
+      },
+      {
+        "q": "Cursive kaydırırken küfürleri sansürler veya ifadeleri engeller mi?",
+        "a_html": "Hayır. ~173,000 kelimelik yerleşik sözlüğündeki argo ve küfürler dahil her kelime, gizli kaydırma veya ifade engelleme listeleri olmadan gerçek dünyadaki sıklığıyla kaydırılabilir kalır. Yanlışlıkla komşu harflere kaymaları önlemek için hakaretler varsayılan olarak yakın eşitlikleri kaybeder; istediğiniz zaman Filtresiz'e geçebilir, küfürleri de alt sıraya alabilir ya da herhangi bir tekil kelimeyi daha az önerebilir veya kapatabilirsiniz.",
+        "a_text": "Hayır. ~173,000 kelimelik yerleşik sözlüğündeki argo ve küfürler dahil her kelime, gizli kaydırma veya ifade engelleme listeleri olmadan gerçek dünyadaki sıklığıyla kaydırılabilir kalır. Yanlışlıkla komşu harflere kaymaları önlemek için hakaretler varsayılan olarak yakın eşitlikleri kaybeder; istediğiniz zaman Filtresiz'e geçebilir, küfürleri de alt sıraya alabilir ya da herhangi bir tekil kelimeyi daha az önerebilir veya kapatabilirsiniz."
+      },
+      {
+        "q": "Cursive'in otomatik düzeltmesi demek istediğimi değiştirmekten nasıl kaçınır?",
+        "a_html": "Otomatik düzeltme varsayılan olarak Dengeli düzeyde açıktır ve tamamen kullanıcı tarafından denetlenebilir (Temkinli, Dengeli, İstekli veya kapalı). Gürültülü kanal modeli, 2B dokunma konumlarını ve bellek içi oturum dokunma kalibrasyonunu en fazla 16 önceki kelimelik cümle bağlamıyla tartar, yararlı olduğunda iki adımlı geriye bakışla önceki bir kelimeyi gözden geçirir ve tek bir silme tuşuyla geri aldığınız her düzeltmeden kalıcı olarak vazgeçer.",
+        "a_text": "Otomatik düzeltme varsayılan olarak Dengeli düzeyde açıktır ve tamamen kullanıcı tarafından denetlenebilir (Temkinli, Dengeli, İstekli veya kapalı). Gürültülü kanal modeli, 2B dokunma konumlarını ve bellek içi oturum dokunma kalibrasyonunu en fazla 16 önceki kelimelik cümle bağlamıyla tartar, yararlı olduğunda iki adımlı geriye bakışla önceki bir kelimeyi gözden geçirir ve tek bir silme tuşuyla geri alınan her düzeltmeden kalıcı olarak vazgeçer."
+      },
+      {
+        "q": "Cursive abonelik mi yoksa tek seferlik satın alma mı?",
+        "a_html": "Cursive, Apple App Store'da abonelik, reklam, hesap ve uygulama içi satın alma olmadan $2.99 USD tek seferlik satın almadır ve kaynak kodu GitHub'da Apache License 2.0 altında açıktır.",
+        "a_text": "Cursive, Apple App Store'da abonelik, reklam, hesap ve uygulama içi satın alma olmadan $2.99 USD tek seferlik satın almadır ve kaynak kodu GitHub'da Apache License 2.0 altında açıktır."
+      }
+    ]
+  },
+  "details": {
+    "title": "Cursive Teknik Ayrıntılar — Accent Research",
+    "description": "Cursive Swipe Keyboard'un aygıt içinde nasıl çalıştığı: Core ML kaydırma ve bağlam modelleri, gürültülü kanal otomatik düzeltmesi, işleme diyagramı ve uygulama dosya boyutu dökümü.",
+    "og_description": "Cursive'in iPhone veya iPad'inizde kaydırmaları ve dokunuşları yerel olarak nasıl metne dönüştürdüğü ve uygulama paketinin nelerden oluştuğu.",
+    "h1": "Cursive teknik ayrıntıları",
+    "lead": "Cursive'in iPhone veya iPad'inizde kaydırmaları ve dokunuşları yerel olarak nasıl metne dönüştürdüğü ve uygulama paketinin nelerden oluştuğu.",
+    "how_summary": "Cursive nasıl çalışır",
+    "how_p": "Her şey iPhone veya iPad'inizde milisaniyeler içinde yerel olarak çalışır; tuşların tepkisel kalması için klavye ana iş parçacığının dışında çalışır:",
+    "how_items": [
+      "<strong>Aygıt içi Core ML modelleri:</strong> 0.64M parametreli bir kaydırma kodlayıcısı parmak izinizi harf olasılıklarına dönüştürür ve 11.6M parametreli bir cümle bağlam dönüştürücüsü (bir n-gram tablosuyla harmanlanarak) adayları en fazla 16 önceki kelimeye göre puanlar.",
+      "<strong>Kullanıcı denetimli gürültülü kanal otomatik düzeltmesi:</strong> varsayılan olarak Dengeli düzeyde açıktır (Temkinli, İstekli veya kapalı olarak ayarlanabilir); 2B dokunma konumlarını cümle bağlamına göre tartar, bir sonraki kelime netleştirdiğinde önceki bir kelimeyi düzeltebilir ve bir düzeltmeyi tek bir silme tuşuyla geri alırsanız kalıcı olarak geri çekilir.",
+      "<strong>Sözlükler ve bellek içi bağlam:</strong> ~173,000 kelimelik filtresiz yerleşik sözlük, Kişisel sözlüğünüz, derlenmiş Dosyalar sözlük paketleri ve yalnızca bellekte tutulan Kişiler adlarınız ile iOS Metin Değiştirme kısayollarınız.",
+      "<strong>Tasarım gereği gizlilik:</strong> Cursive, <code>RequestsOpenAccess = NO</code> değerini ayarlar; bu yüzden iOS klavye uzantısını ağdan engeller ve Ayarlar'da “Tam Erişime İzin Ver” anahtarını göstermez ve CI derleme denetimleri ağ API'lerini yasaklar."
+    ],
+    "diagram_alt": "Cursive'in bir kaydırmayı veya yazılan kelimeyi nasıl metne dönüştürdüğünü gösteren blok diyagram",
+    "size_summary": "Uygulama boyutu dökümü",
+    "size_p1": "İngilizcenin kutudan çıktığı gibi çevrimdışı çalışması için Cursive çekirdek modelleri ve İngilizce (<code>en-US</code>) sözlüğünü temel uygulamanın içine yerleştirir; isteğe bağlı ek dil paketleri Apple (Yönetilen Arka Plan Varlıkları) tarafından barındırılır ve yalnızca <strong>Ayarlar → Diller</strong> bölümünden talep üzerine indirilir (yedeklemelerin dışında tutulur). Aygıta özel App Store inceltmesinden (Thinning) önce, yüklü <code>arm64</code> temel paketi <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> sıkıştırılmış indirme) boyutundadır — bunun yaklaşık <strong>84%</strong>'ü çevrimdışı dil ve hareket verisi, <strong>3.1 MB</strong>'ı ise sıfır üçüncü taraf çerçeveyle derlenmiş Swift kodudur.",
+    "th_component": "Bileşen",
+    "th_installed": "Yüklü",
+    "th_download": "İndirme",
+    "rows": [
+      [
+        "Sinirsel bağlam modeli",
+        "fp16 hassasiyetinde 11.6M parametreli 256×4 Core ML dönüştürücü ve 32,768 kelimelik ikili sözcük dağarcığı",
+        "24.2 MB (40.4%)",
+        "21.8 MB"
+      ],
+      [
+        "3-gram bağlam tablosu",
+        "Sinirsel modelle harmanlanan yerel geri çekilmeli n-gram tablosu",
+        "17.2 MB (28.7%)",
+        "11.5 MB"
+      ],
+      [
+        "Yerleşik İngilizce sözlük",
+        "Gerçek dünya sıklıklarına sahip bellek eşlemeli ~173,000 kelimelik trie sözlüğü",
+        "7.4 MB (12.3%)",
+        "3.3 MB"
+      ],
+      [
+        "Derlenmiş uygulama simgeleri",
+        "App Store tarafından aygıta göre inceltilen, önceden işlenmiş açık, koyu, tonlu ve Liquid Glass simge katmanları",
+        "6.4 MB (10.6%)",
+        "6.3 MB"
+      ],
+      [
+        "Tüm derlenmiş Swift kodu",
+        "Kapsayıcı uygulama, klavye uzantısı ve paylaşılan motor; sıfır üçüncü taraf SDK",
+        "3.1 MB (5.1%)",
+        "1.3 MB"
+      ],
+      [
+        "Kaydırma hareketi kodlayıcısı",
+        "0.64M parametreli ConvNeXt CTC Core ML kaydırma modeli",
+        "1.4 MB (2.3%)",
+        "1.2 MB"
+      ],
+      [
+        "Emoji, filtreler ve bildirimler",
+        "Çevrimdışı emoji arama kataloğu, isteğe bağlı eşitlik bozma kelime listesi, lisanslar ve kod imzaları",
+        "0.3 MB (0.5%)",
+        "0.1 MB"
+      ]
+    ],
+    "total_label": "Toplam (inceltme öncesi)",
+    "total_installed": "59.8 MB (100%)",
+    "total_download": "45.4 MB",
+    "size_p2": "iOS, derlenmiş Core ML ağırlıklarını, ikili sözcük dağarcığını, trie sözlüğünü ve n-gram tablosunu doğrudan diskten temiz salt okunur sayfalar olarak belleğe eşler; böylece ~50 MB çevrimdışı dil verisi içermesine rağmen klavye uzantısının etkin RAM kullanımı hafif kalır."
+  },
+  "cursive_privacy": {
+    "title": "Cursive Gizlilik Politikası — Accent Research",
+    "description": "Cursive hiçbir veri toplamaz. Sakladığı her şey aygıtınızda kalır.",
+    "h1": "Cursive gizlilik politikası",
+    "updated": "Son güncelleme: 23 Aralık 2026. Accent Research LLC (“biz”) Cursive'i yayımlar.",
+    "lead": "<strong>Cursive hiçbir veri toplamaz.</strong> Yazdığınız hiçbir şey ve uygulamayı nasıl kullandığınıza dair hiçbir bilgi bize veya başka birine gönderilmez.",
+    "net_h2": "Ağ erişimi yok",
+    "net_p1": "Cursive klavyesi hiçbir zaman <strong>Tam Erişim</strong> istemez; bu nedenle iOS ağı kullanmasını engeller. Cursive uygulaması hiçbir özel ağ kodu içermez: analiz yok, çökme bildirimi yok, reklam yok, izleme yok, üçüncü taraf SDK yok ve özel sunucu yok. İngilizce (<code>en-US</code>) ve çekirdek modeller uygulamanın içine yerleştirilmiştir; uygulamanın tek ağ etkinliği, <strong>Ayarlar → Diller</strong> bölümünde açıkça <strong>İndir</strong>'e dokunduğunuzda Apple tarafından barındırılan dil paketlerinin isteğe bağlı ve yalnızca talep üzerine indirilmesidir. Genel ağ API'lerini yasaklayan derleme denetimi dahil olmak üzere Cursive'in kaynak kodu <a href=\"https://github.com/accent-research/cursive\">GitHub</a> üzerinde Apache License 2.0 altında açıktır.",
+    "net_p2": "Parola alanlarında iOS kendi klavyesini kullanır; bu yüzden Cursive bunları asla görmez.",
+    "stays_h2": "Aygıtınızda ne kalır",
+    "stays_items": [
+      "Uygulamada seçtiğiniz <strong>ayarlar ve temalar</strong>.",
+      "<strong>Kişisel sözlüğünüz</strong>: kendiniz eklediğiniz veya içe aktardığınız kelimeler.",
+      "<strong>Sözlük paketleri</strong>: klavyenin okuması için Dosyalar'dan içe aktarıp uygulamada derlediğiniz kelime listeleri.",
+      "<strong>Dil paketleri</strong>: <strong>Ayarlar → Diller</strong> bölümünde Apple'dan talep üzerine indirmeyi seçtiğiniz statik sözlük ve bağlam dosyaları (yedeklemelerin dışında tutulur; yazılan veya kişisel hiçbir şey içermez).",
+      "<strong>Öğrenilen kelimeler</strong> (varsayılan olarak açıktır, kapatılabilir): yazmayı tamamladığınız kelimeler ve bunları ne sıklıkla kullandığınız; hiçbir zaman cümleler değil. İsteğe bağlı <strong>kelime çiftleri</strong> (varsayılan olarak kapalıdır) yalnızca hangi kelimeden hemen sonra hangisini kullandığınızı tutar; hiçbir zaman ikiden fazla kelimeyi bir arada tutmaz. Gizli modda ya da bir uygulamanın parola, kod, kart numarası, e-posta adresi ve web adresi gibi hassas olarak işaretlediği alanlarda hiçbir şey öğrenilmez.",
+      "Klavyede seçtiğiniz <strong>son emojiler</strong>."
+    ],
+    "stays_p1": "Kaydırmalarınızın şekilleri saklanmaz. Klavye açıkken, imleçten önceki kelimeler — ve öğrenme açıkken geçerli metin alanındaki son kelimelerin kısa bir sayımı ile isteğe bağlı kelime çiftleri — yalnızca önerileri ve düzeltmeleri sıralamak için bellekte tutulur ve alan değiştirdiğinizde, gizli modu açtığınızda, öğrenilen verileri sildiğinizde veya klavyeyi kapattığınızda temizlenir. <strong>Otomatik düzeltme</strong> açıkken (varsayılan olarak açıktır ve uygulamada istenildiği zaman kapatılabilir), geçerli kelimeye ait dokunma konumları ve tek kelimelik geriye bakış da benzer şekilde yalnızca bellekte tutulur ve kelime bittiğinde ya da imleci taşıdığınızda, alan değiştirdiğinizde veya klavyeyi kapattığınızda silinir.",
+    "stays_p2": "Etkin olduğu sırada klavye, Tam Erişim olmadan iOS'ten (<code>UILexicon</code>) Kişiler adlarınızı ve iOS Sistem Metin Değiştirme kısayollarınızı da okur. Her ikisi de yalnızca geçerli klavye oturumu boyunca bellekte kalır ve hiçbir zaman diske yazılmaz.",
+    "backups_h2": "Yedeklemeler",
+    "backups_p": "Ayarlar, temalar, kişisel sözlüğünüz ve içe aktardığınız tüm sözlük paketleri, diğer tüm uygulama ayarları gibi iPhone ve iPad yedeklemelerinize dahil edilir. İsteğe bağlı indirilen dil paketleri, Apple'dan her zaman yeniden indirilebildiği için yedeklemelerin dışında tutulur. <strong>Aygıt yedeklemelerine dahil et</strong> seçeneğini açmadığınız sürece öğrenilen kelimeler, kelime çiftleri ve son emojiler yedeklemelerin dışında tutulur. iCloud Yedekleme yalnızca İleri Düzey Veri Koruma açıkken uçtan uca şifrelenir; aksi durumda anahtarlar Apple'da bulunur. Bu seçeneği yalnızca yedeklemeleriniz uçtan uca şifreliyse açın.",
+    "control_h2": "Denetiminiz",
+    "control_p": "Cursive'in öğrendiklerini uygulama içinden veya klavyenin ayarlarından görebilir, kapatabilir ve silebilirsiniz. Uygulamayı silmek aygıtta sakladığı her şeyi kaldırır.",
+    "children_h2": "Çocuklar",
+    "children_p": "Cursive, çocuklar dahil hiç kimseden bilgi toplamaz.",
+    "changes_h2": "Değişiklikler",
+    "changes_p": "Bu politika değişirse, yeni sürüm yeni bir tarihle bu sayfada yayımlanacaktır. Hiçbir zaman veri toplamayı planlamıyoruz.",
+    "contact_h2": "İletişim"
+  },
+  "support": {
+    "title": "Cursive Destek — Accent Research",
+    "description": "iPhone ve iPad'de Cursive Swipe Keyboard için kurulum adımları, sık sorulan sorular ve destek.",
+    "h1": "Destek",
+    "intro": "Cursive hakkında sorular, sorunlar veya fikirler için <a href=\"mailto:support@accentresearch.dev\">support@accentresearch.dev</a> adresine e-posta gönderin veya <a href=\"https://github.com/accent-research/cursive/issues\">GitHub'da bir sorun bildirin</a>. Lütfen aygıt modelinizi ve iOS sürümünüzü belirtin.",
+    "setup_h2": "Klavyeyi kurma",
+    "setup_steps": [
+      "Cursive uygulamasında <strong>Ayarlar → Klavyeler'de Cursive'i Aç</strong> seçeneğine dokunun ve <strong>Cursive</strong>'i açın (veya <strong>Ayarlar → Genel → Klavye → Klavyeler → Yeni Klavye Ekle…</strong> yolunu açıp <strong>Cursive</strong>'i seçin).",
+      "Herhangi bir metin alanında dünya tuşunu basılı tutun ve Cursive'i seçin."
+    ],
+    "setup_p": "Cursive Tam Erişim gerektirmez ve iOS onun için bu anahtarı sunmaz.",
+    "faq_h2": "Sık sorulan sorular",
+    "q1": "<strong>Neden bazı alanlarda Apple'ın klavyesi görünüyor?</strong> iOS, parola ve telefon numarası alanları için her zaman kendi klavyesini kullanır.",
+    "q2": "<strong>Cursive'in öğrendiklerini nasıl silerim?</strong> Cursive uygulamasında <strong>Öğrenme → Öğrenilen verileri sil</strong> bölümünü açın veya klavye ayarlarında <strong>Öğrenilen tüm verileri sil</strong> seçeneğini kullanın."
+  },
+  "hydroponics": {
+    "title": "Hidroponik kontrol — Accent Research",
+    "description": "Seranın kendi ağında çalışan otomatik bir hidroponik kontrol sistemi.",
+    "h1": "Hidroponik kontrol",
+    "lead": "Hidroponik yetiştiricilik için bulut hizmeti olmadan seranın kendi ağında çalışan otomatik bir kontrol sistemi.",
+    "p1": "Her yetişme bölgesinin suyundan örnek alır, neye ihtiyacı olduğunu hesaplar ve hedef değere geri getirmek için besin ve pH düzeltme dozajı yapar. Depoları ayarlanan seviyelerinde tutar ve her yetişme alanındaki fanları, havalandırmaları ve ışıkları çalıştırır. Operatör, seranın ağındaki herhangi bir bilgisayar, tablet veya telefondaki web tarayıcısından her şeyi izler ve ayarlar.",
+    "status": "Ticari bir serada saha denemesi planlanmış olup geliştirme aşamasındadır.",
+    "does_h2": "Ne yapar",
+    "does_items": [
+      "<strong>Besinler:</strong> her bölgeden merkezi bir örnekleme kabına örnek çeker; pH, iletkenlik, sıcaklık ve çözünmüş oksijeni ölçer ve her konsantreyi sırayla dozlar. Kalsiyumun çökmemesi için A Bölümü ve B Bölümü bölgeye ulaşana kadar ayrı kalır.",
+      "<strong>Su:</strong> vanaların titrememesi için bir ölü bant ile merkezi tankı ve her bölge deposunu ayarlanan seviyelerinde tutar. Her vana normalde kapalıdır; bu nedenle bir elektrik veya ağ kesintisi sistemin taşması ya da boşalması yerine kapalı kalmasını sağlar.",
+      "<strong>Ortam:</strong> denetleyicinin zamanlamalarına bağlı fanlar, havalandırmalar ve yetiştirme ışıklarıyla her yetişme alanında sıcaklık, nem, CO₂ ve ışık.",
+      "<strong>Yetiştirme yöntemleri:</strong> bölge başına seçilen NFT, derin su kültürü (durgun ve akan), gelgit (ebb and flow) ve Hollanda kovaları ile daha yumuşak akışlara ve daha düşük besin hedeflerine sahip bir fide bölgesi.",
+      "<strong>Hijyen:</strong> bölgeler arasında dozaj hattını su ve havayla temizler ve mahsuller arasında bir bölgeyi her adım arasında suyla durulayarak ayrı kimyasal adımlarla sterilize eder."
+    ],
+    "built_h2": "Nasıl inşa edildi",
+    "built_items": [
+      "Merkezi denetleyici olarak yaygın biçimde kullanılan açık kaynaklı otomasyon platformu Home Assistant'ı çalıştıran bir Raspberry Pi 4.",
+      "Tesisin yeni sinyal kablolamasına ihtiyaç duymaması için Zigbee kablosuz ağı üzerinde çalışan sensörler, vanalar, pompalar ve ışıklar.",
+      "Hazır parçaların yetersiz kaldığı yerlerde kendi sensörlerimiz; örneğin her dozaj ve temizlemenin ulaştığını doğrulamak için 3/8″ boru içinde suyu havadan ayırt eden temassız kapasitif sensör."
+    ]
+  },
+  "privacy": {
+    "title": "Gizlilik — Accent Research",
+    "description": "Accent Research'te ve bu web sitesinde gizlilik.",
+    "h1": "Gizlilik",
+    "apps_p": "<strong>Uygulamalarımız:</strong> <a href=\"/cursive/privacy/\">Cursive gizlilik politikası</a>na bakın. Cursive hiçbir veri toplamaz.",
+    "site_h2": "Bu web sitesi",
+    "site_p1": "Bu site sade sayfalardan oluşur: analiz yok, izleme yok ve bize ait betik veya çerez yok. Siteyi sunmak ve korumak için IP adresleri gibi standart istek bilgilerini işleyen Cloudflare tarafından barındırılmaktadır; bu bilgileri ziyaretçileri tanımlamak veya izlemek için kullanmıyoruz.",
+    "site_p2": "Siteyi işletmenin ve korumanın bir parçası olarak Cloudflare:",
+    "site_items": [
+      "trafiği otomatik görünen bir ziyaretçiden bir doğrulamayı tamamlamasını isteyebilir ve ardından geçtiğini kaydeden bir çerez (<code>cf_clearance</code>) ayarlar.",
+      "ağ sorunlarını tespit edebilmek için tarayıcılardan siteye yapılan başarısız bağlantıları Cloudflare'e bildirmelerini ister. Başarılı ziyaretler bildirilmez.",
+      "bazı sayfa yüklemelerinde, orada olmaması gereken betikleri tespit edebilmek için tarayıcıdan sayfanın çalıştırdığı betikleri sayfanın adresiyle birlikte bildirmesini ister. Bu bildirimler Cloudflare'e gider ve sayfanın yaptıklarını değiştirmez."
+    ],
+    "email_h2": "E-posta",
+    "email_p": "Bize e-posta gönderirseniz, iletinizi ve adresinizi yalnızca size yanıt vermek için kullanırız.",
+    "contact_h2": "İletişim"
+  }
+}

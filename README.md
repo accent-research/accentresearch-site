@@ -1,6 +1,6 @@
 # accentresearch.dev
 
-Static website for Accent Research LLC, served by Cloudflare Workers Static Assets (`wrangler.jsonc` → `public/`). No build step: the site is the `public/` folder as it is.
+Static website for Accent Research LLC, served by Cloudflare Workers Static Assets (`wrangler.jsonc` → `public/`). Localized HTML pages (`en` at `/` plus `ar`, `de`, `es`, `fr`, `it`, `ko`, `nl`, `pl`, `pt`, `ru`, `tr`, `uk` under `/<lang>/`) and `public/sitemap.xml` are generated with pure Python stdlib via `python3 scripts/build_i18n.py` from `scripts/i18n/<locale>.json` (zero JS, zero external assets, static output checked into `public/`).
 
 - `/` company page (no email addresses: support@ is on `/support/`, privacy@ on the privacy pages, security@ only in `security.txt`)
 - `/cursive/` and `/cursive/privacy/` the app page and its privacy policy (the App Store privacy policy URL)

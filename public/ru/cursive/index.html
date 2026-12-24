@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursive Swipe Keyboard — Приватная iOS-клавиатура без цензуры</title>
+<meta name="description" content="Cursive — приватная автономная клавиатура без цензуры для ввода свайпом и нажатиями на iPhone и iPad. Работает без полного доступа, ноль телеметрии, открытый код.">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="Cursive Swipe Keyboard — Приватная iOS-клавиатура без цензуры">
+<meta property="og:description" content="Локальное распознавание свайпов на базе Core ML и настраиваемая автокоррекция по модели зашумлённого канала, которая набирает именно то, что вы имеете в виду. Работает без полного доступа — нулевой доступ к сети, ноль телеметрии, открытый исходный код.">
+<meta property="og:url" content="https://accentresearch.dev/ru/cursive/">
+<meta property="og:image" content="https://accentresearch.dev/cursive/media/swiping-dark.webp">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="1304">
+<meta property="og:image:alt" content="Ввод слова свайпом в Cursive Swipe Keyboard на iPhone в тёмной теме">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "Cursive Swipe Keyboard",
+      "alternateName": "Cursive",
+      "url": "https://accentresearch.dev/ru/cursive/",
+      "inLanguage": "ru",
+      "downloadUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
+      "installUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
+      "operatingSystem": "iOS 26.0 или новее, iPadOS 26.0 или новее",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "1.2",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "isAccessibleForFree": false,
+      "image": "https://accentresearch.dev/cursive/media/swiping-dark.webp",
+      "description": "Cursive — приватная автономная клавиатура без цензуры для ввода свайпом и нажатиями на iPhone и iPad. Работает без полного доступа, ноль телеметрии, открытый код.",
+      "author": {
+        "@type": "Organization",
+        "name": "Accent Research LLC",
+        "url": "https://accentresearch.dev/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "2.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://apps.apple.com/app/cursive-swipe/id6834829912"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ru",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Требуется ли для Cursive полный доступ на iPhone или iPad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. В Cursive задано RequestsOpenAccess = NO, поэтому сама iOS блокирует расширению клавиатуры доступ к сети и даже не показывает переключатель «Разрешить полный доступ» в Настройках."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Цензурирует ли Cursive ругательства или блокирует фразы при вводе свайпом?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Каждое слово во встроенном словаре объёмом ~173,000 слов остаётся доступным для свайпа с его реальной частотностью, включая сленг и брань, без скрытых списков блокировки свайпов или фраз. Оскорбления по умолчанию проигрывают в спорных ситуациях, чтобы предотвратить случайные промахи по соседним буквам, но вы в любой момент можете переключиться на режим «Без фильтра», также понизить частоту ненормативной лексики либо реже предлагать или отключить любое отдельное слово."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как автокоррекция Cursive избегает искажения смысла?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Автоматическое исправление включено по умолчанию на уровне «Сбалансированные» и полностью контролируется пользователем («Осторожные», «Сбалансированные», «Активные» или выключено). Модель зашумлённого канала взвешивает 2D-координаты касаний и калибровку нажатий в памяти текущего сеанса относительно контекста до 16 предыдущих слов предложения, при необходимости пересматривает предыдущее слово с оглядкой на два шага назад и навсегда отменяет конкретное исправление, если вы вернули его одним нажатием Backspace."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cursive распространяется по подписке или как разовая покупка?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cursive — это разовая покупка за $2.99 USD в Apple App Store без подписок, рекламы, регистрации и встроенных покупок, а её исходный код открыт под лицензией Apache 2.0 на GitHub."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="canonical" href="https://accentresearch.dev/ru/cursive/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/ru/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/ru/hydroponics/">Гидропоника</a><a href="/ru/cursive/">Cursive</a><a href="/ru/support/">Поддержка</a><a href="/ru/privacy/">Конфиденциальность</a></nav>
+  <details class="lang-picker"><summary>Русский</summary><div class="lang-menu"><a href="/cursive/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/cursive/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/cursive/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/cursive/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/" hreflang="ru" lang="ru" dir="ltr" aria-current="page">Русский</a><a href="/tr/cursive/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/" hreflang="uk" lang="uk" dir="ltr">Українська</a></div></details>
+</header>
+<main>
+<h1 class="app"><img src="/cursive/media/icon.svg" alt="" width="76" height="76">Cursive</h1>
+<p class="lead">Приватная клавиатура со свайпом без цензуры для iPhone и iPad, которая хранит всё набранное вами на вашем устройстве.</p>
+<p>Cursive работает при выключенном полном доступе, поэтому сама iOS блокирует ей выход в сеть, а в приложении нет аналитики, рекламы, трекинга или собственных серверов (дополнительные языковые пакеты размещены на серверах Apple и загружаются строго по запросу в <strong>Настройки → Языки</strong>). Каждое слово в словаре сохраняет свою реальную частотность без <a href="https://swipeblocked.com">скрытых списков блокировки свайпов и фраз</a> и без незаметной подмены смысла. Обучение необязательно, прозрачно и очищается в одно касание. Подробнее о работе локальных моделей и распределении размера приложения читайте в разделе <a href="/ru/cursive/details/">Технические детали</a>.</p>
+<p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912"><strong>Доступно в App Store</strong></a> для iPhone и iPad — разовая покупка за $2.99. Без подписок, без аккаунтов, без облака и без телеметрии. <a href="https://github.com/accent-research/cursive">Открытый исходный код на GitHub</a> (Apache 2.0).</p>
+
+<details class="section" id="how-to">
+<summary><h2>Инструкция</h2></summary>
+<div class="section-body">
+<h3>Как включить клавиатуру</h3>
+<p>Откройте Cursive, нажмите <strong>Открыть Cursive в Настройки → Клавиатуры</strong> и включите <strong>Cursive</strong>, затем удерживайте клавишу глобуса в любом текстовом поле, чтобы переключиться на неё (переключатель «Полный доступ» не нужен и не отображается).</p>
+<h3>Свайпы, заглавные буквы и быстрые жесты</h3>
+<p>Проведите пальцем по буквам, чтобы ввести слово свайпом (в разделённой раскладке или при включённой опции <strong>Клавиши → Свайп двумя большими пальцами</strong> оба больших пальца могут продолжать одно слово; цифровая панель тоже поддерживает свайп). Чтобы сделать слово с заглавной буквы, проведите от первой буквы слова вверх на панель подсказок и продолжайте свайп — или оторвите палец над верхним рядом, чтобы ввести одну заглавную букву (потренироваться можно в разделе <strong>Свайп вверх для заглавной буквы</strong>). Удерживайте и отпускайте <code>Q</code>–<code>P</code> для ввода <code>1</code>–<code>0</code> или другие клавиши для символов и диакритических знаков, перетаскивайте пробел для перемещения курсора и используйте кнопки <code>https://</code>, <code>www.</code> и <code>.com</code>/<code>.org</code>/<code>.net</code> в адресных строках браузера.</p>
+<h3>Настройка исправлений, отмена и фильтрация слов</h3>
+<p>Нажмите <strong>Backspace</strong> один раз сразу после автоисправления (или нажмите на исходное слово на панели), чтобы восстановить его и запретить это исправление до конца сеанса. Удерживайте <strong>Backspace</strong>, чтобы отслеживать удаления с момента первого касания и ускоряться до удаления целых слов (<strong>Клавиши → Удалять слова целиком</strong>), с появлением кнопки <strong>Отменить</strong> на панели при отпускании; скольжение с <strong>Backspace</strong> на две буквы плавно преобразует жест в свайп. Однозначные имена собственные и фразы из 2–3 слов аккуратно пишутся с заглавной буквы автоматически, а подсказки при вводе предлагают дополнения по словообразовательным префиксам даже при небольших опечатках. Настройте параметры <strong>Ввод → Исправления</strong> (<strong>Осторожные</strong>, <strong>Сбалансированные</strong>, <strong>Активные</strong> или выкл.) и <strong>Обучение → Ненормативная лексика</strong> (<strong>Меньше оскорблений</strong> по умолчанию, <strong>Меньше оскорблений и ругательств</strong> или <strong>Без фильтра</strong>).</p>
+<h3>Языки и раскладки</h3>
+<p>Английский (США) встроен в приложение и работает офлайн. В разделе <strong>Настройки → Языки</strong> можно строго по запросу загрузить дополнительные языковые пакеты от Apple для языков: <strong>Английский (Великобритания, Канада, Австралия)</strong>, <strong>Испанский</strong>, <strong>Французский (Франция, Канада)</strong>, <strong>Немецкий</strong>, <strong>Португальский</strong>, <strong>Итальянский</strong>, <strong>Нидерландский</strong>, <strong>Турецкий</strong>, <strong>Польский</strong>, <strong>Шведский</strong>, <strong>Норвежский</strong>, <strong>Датский</strong>, <strong>Финский</strong>, <strong>Чешский</strong>, <strong>Словацкий</strong>, <strong>Венгерский</strong>, <strong>Румынский</strong>, <strong>Каталанский</strong>, <strong>Индонезийский</strong>, <strong>Вьетнамский</strong> и <strong>Малайский</strong> (24 дополнительных пакета; исключены из резервных копий; никогда не загружаются автоматически). Для каждого языка отображаются только его аутентичные региональные и эргономичные раскладки — всего 21 вариант, включая <strong>QWERTY (Ñ)</strong>, <strong>Türkçe Q</strong>, <strong>Türkçe F</strong>, <strong>QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)</strong>, <strong>QWERTZ</strong>, <strong>QWERTZ (ÄÖÜ)</strong>, <strong>AZERTY</strong> (с <code>'</code>), <strong>BÉPO</strong>, <strong>Neo 2</strong>, <strong>Dvorak (DE)</strong>, <strong>Dvorak (Ñ)</strong> и <strong>Nativo</strong> — со стандартной пунктуацией Apple (<code>¿</code>/<code>¡</code> на <code>123</code> и по долгому нажатию на <code>V</code>/<code>B</code> в испанской и каталанской буквенных раскладках, локализованные домены <code>.com</code>, турецкий регистр <code>i</code>/<code>İ</code> и <code>ı</code>/<code>I</code>). Меню приложения и клавиатуры локализованы на 7 языков и автоматически следуют за активным языком (или языком устройства, если перевод отсутствует).</p>
+<h3>Приватный режим</h3>
+<ul>
+  <li><strong>Что это такое:</strong> приостанавливает запоминание слов и словосочетаний, перестаёт использовать выученные слова для ранжирования, отключает автокоррекцию и скрывает эхо-повтор набранного слова, дополнения, предсказания следующего слова, повторно вызванные свайпы и кнопки отмены на панели подсказок. Ваш <strong>Личный словарь</strong> продолжает работать. Когда режим активен, рядом со значком меню на верхней панели появляется перечёркнутый глаз.</li>
+  <li><strong>Зачем он нужен:</strong> даже несмотря на полную автономность Cursive (<code>RequestsOpenAccess = NO</code>), вы можете не хотеть, чтобы конфиденциальные слова, коды или личная переписка попадали в локальный список выученных слов или отображались на панели там, где их может увидеть кто-то рядом.</li>
+  <li><strong>Когда он включается:</strong> активируется <strong>автоматически</strong> в конфиденциальных полях (пароли, одноразовые коды, номера банковских карт, имена пользователей, электронная почта, URL, числовые/телефонные поля и поля веб-поиска — в стандартных полях пароля и телефона сама iOS использует системную клавиатуру). Вы также можете включать и выключать его <strong>вручную</strong> в верхнем меню клавиатуры: тогда он остаётся активным во всех полях, пока вы его не отключите — это удобно для удалённого рабочего стола, терминала или нестандартных полей, не отмеченных приложениями как конфиденциальные.</li>
+</ul>
+<h3>Верхнее меню клавиатуры (ползунки / кнопка меню)</h3>
+<p>Находится в правом верхнем углу клавиатуры (в левом верхнем, если в разделе <strong>Клавиши → Рука</strong> выбрано <strong>Левая</strong>) и выглядит как три горизонтальных ползунка.</p>
+<ul>
+  <li><strong>Почему оно отделено от приложения Cursive:</strong> поскольку Cursive работает без полного доступа (<code>RequestsOpenAccess = NO</code>), iOS изолирует расширение клавиатуры и приложение Cursive в разных песочницах. Клавиатура может читать настройки приложения и Личный словарь, но не может записывать в них изменения — а приложение не может напрямую просматривать списки выученных клавиатурой слов (оно может лишь поставить в очередь полную очистку через <strong>Удалить данные обучения</strong>).</li>
+  <li><strong>Чем оно управляет:</strong> переключением активных языков через выпадающий список <strong>Язык</strong> (каждый установленный язык появляется автоматически, если установлено больше одного); переключением <strong>Приватного режима</strong>; включением <strong>Однорукого режима</strong> на iPhone (в портретной ориентации) или <strong>Разделённой клавиатуры</strong> на iPad и раскрытых широкоэкранных смартфонах (временно переопределяет настройку приложения, пока вы не измените её в приложении); скрытием клавиатуры на iPhone; а также управлением <strong>Выученными словами</strong>, хранящимися внутри клавиатуры (поиск с помощью самой клавиатуры, сортировка от A до Z или по частоте использования, удаление слов из <strong>Доступных для свайпа</strong>, перевод в активные или удаление слов из <strong>Пока не для свайпа</strong>, восстановление слов из <strong>Предлагать реже</strong>, просмотр <strong>Моих добавленных слов</strong> и кнопка <strong>Набрать</strong> для переноса их в Личный словарь приложения, либо <strong>Удалить все данные обучения</strong> в два касания).</li>
+  <li><strong>К чему у него нет доступа:</strong> к общим настройкам приложения (тема, буквенная раскладка, сила автокоррекции, фильтр ненормативной лексики, тактильный отклик, высота клавиатуры, процент ширины в одноруком режиме и переключатели обучения), а также к <strong>Личному словарю</strong> и <strong>Словарным пакетам</strong> — меняйте их в <strong>приложении Cursive</strong>.</li>
+</ul>
+<h3>Управление личным словарём</h3>
+<p>Находится в разделе <strong>приложение Cursive → Обучение → Личный словарь</strong> (вмещает до <strong>10,000 слов</strong>, всегда доступен для свайпа даже в приватном режиме, никогда не подвергается автокоррекции и сразу доступен клавиатуре).</p>
+<ul>
+  <li><strong>Добавление слов:</strong> нажмите <strong>Добавить слова</strong> (<code>+</code>) и введите слова по одному в строке либо через пробел или запятую (пишите с заглавной буквы только те слова, которые всегда должны оставаться заглавными, например имена). Чтобы перенести слова, для которых вы нажимали <strong>Добавить «слово»</strong> на панели подсказок клавиатуры, откройте <strong>Личный словарь → Добавить слова</strong>, затем откройте верхнее меню клавиатуры → <strong>Выученные слова → Мои добавленные слова → Набрать</strong> (сначала нажмите на любое слово, чтобы пропустить его) и нажмите <strong>Добавить</strong>.</li>
+  <li><strong>Редактирование, поиск и удаление:</strong> фильтруйте через поле поиска, нажмите на слово для редактирования или удаления, смахните влево по слову для удаления или нажмите <strong>Удалить все слова</strong> (сначала экспортируйте, если нужна резервная копия).</li>
+  <li><strong>Импорт и экспорт через «Файлы»:</strong> <strong>Импорт из «Файлов»</strong> читает обычные списки слов, частотные списки, файлы Android (AOSP, HeliBoard), Hunspell <code>.dic</code> и Gboard (в том числе внутри архивов <code>.zip</code>, <code>.gz</code> и <code>.tar.gz</code> размером до 200 MB) и показывает предпросмотр перед добавлением; <strong>Экспорт в «Файлы»</strong> сохраняет обычный файл по одному слову на строку для резервного копирования или переноса на другое устройство.</li>
+  <li><strong>Встроенный словарь &amp; Словарные пакеты:</strong> на том же экране можно искать или отключать отдельные слова во <strong>Встроенном словаре</strong> или открыть раздел <strong>Где найти списки слов</strong>. Для списков объёмом более 10,000 слов скомпилируйте их в разделе <strong>Обучение → Словарные пакеты</strong> без ограничения в 10,000 слов.</li>
+</ul>
+<h3>Суженная (однорукая) клавиатура и раскладки для iPad</h3>
+<ul>
+  <li><strong>iPhone (портретная ориентация):</strong> включайте и отключайте <strong>Однорукий</strong> режим в верхнем меню клавиатуры (значок одной руки рядом с кнопкой скрытия клавиатуры), чтобы сдвинуть и сузить клавиши к выбранной руке (<strong>Клавиши → Рука</strong>: Левая или Правая).</li>
+  <li><strong>Настройка ширины:</strong> в приложении Cursive в разделе <strong>Клавиши → Рука → Ширина одной рукой</strong> задайте ширину суженной клавиатуры в пределах от <strong>65% до 90%</strong> ширины экрана (по умолчанию <strong>80%</strong>, с шагом 5%).</li>
+  <li><strong>Смена стороны или возврат к полной ширине:</strong> в пустом поле сбоку от суженных клавиш нажмите стрелку, чтобы перенести клавиши на противоположную сторону, или кнопку расширения, чтобы вернуть полную ширину.</li>
+  <li><strong>iPad:</strong> выберите режим <strong>Во всю ширину</strong>, <strong>Компактная</strong> (более узкий блок по центру с более короткими движениями свайпа) или <strong>Разделённая</strong> (половинки по краям экрана для свайпа двумя большими пальцами) в разделе <strong>Клавиши → Клавиши iPad</strong>; быстрый переключатель <strong>Разделённая</strong> также есть в верхнем меню клавиатуры.</li>
+</ul>
+<h3>Раскладки, темы и комфорт при наборе</h3>
+<p>Переключайтесь между <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong> и <strong>ClearFlow</strong> в разделе <strong>Клавиши → Раскладка</strong> (а изучить новую раскладку без смены текущей настройки можно в разделе <strong>Тренировка свайпа</strong>). Настраивайте светлую и тёмную палитры и Liquid Glass в разделе <strong>Тема</strong>, либо включите <strong>Залипание Shift</strong>, <strong>Залипание 123</strong>, <strong>Всегда заглавные клавиши</strong> и увеличенную <strong>Дистанцию начала свайпа</strong> в разделах <strong>Клавиши</strong> и <strong>Свайпы</strong>.</p>
+</div>
+</details>
+
+<details class="section" id="features">
+<summary><h2>Возможности</h2></summary>
+<div class="section-body">
+<ul>
+  <li><strong>Ваши слова под вашим контролем:</strong> сленг и брань сохраняют реальную частотность без скрытых чёрных списков; оскорбления по умолчанию проигрывают в спорных случаях, чтобы избежать случайных опечаток, при этом вы можете включить режим «Без фильтра», понизить частоту ругательств, либо реже предлагать или отключить любое отдельное слово.</li>
+  <li><strong>Свайп или нажатия с мгновенным предпросмотром:</strong> декодер свайпов на базе Core ML (обученный на открытом наборе данных свайпов FUTO), свайп вверх над верхним рядом для заглавной буквы в слове или ввода одной заглавной буквы (с интерактивным обучением в приложении), варианты на панели подсказок и необязательное предсказание следующего слова.</li>
+  <li><strong>Личный словарь и словарные пакеты:</strong> добавляйте слова в одно касание, ведите личный словарь или компилируйте большие списки слов из «Файлов» без ограничения в 10,000 слов.</li>
+  <li><strong>Контакты &amp; Замены текста в RAM:</strong> распознаёт имена из контактов и раскрывает ваши системные сочетания замены текста iOS без полного доступа и без записи на диск.</li>
+  <li><strong>Необязательное обучение &amp; приватный режим:</strong> запоминает слова (и по желанию пары слов) локально с защитой от опечаток, ставится на паузу в приватном режиме и никогда не обучается в конфиденциальных полях.</li>
+  <li><strong>25 языков &amp; 21 раскладка с локализованным интерфейсом:</strong> английский (США) встроен офлайн, плюс 24 дополнительных пакета на серверах Apple по запросу (английский UK/CA/AU, испанский, французский FR/CA, немецкий, португальский, итальянский, нидерландский, турецкий, польский, шведский, норвежский, датский, финский, чешский, словацкий, венгерский, румынский, каталанский, индонезийский, вьетнамский и малайский); 21 региональная и эргономичная раскладка, включая QWERTY, QWERTY (Ñ), Türkçe Q, Türkçe F, QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ), QWERTZ, QWERTZ (ÄÖÜ), AZERTY, BÉPO, Neo 2, Dvorak, Dvorak (DE), Dvorak (Ñ), Nativo, Colemak, Colemak-DH, Workman, а также KASROZ и ClearFlow с игрой для освоения новых раскладок; пунктуация по шаблонам Apple и меню на 7 языках, которые автоматически следуют за активным языком.</li>
+  <li><strong>Создано для iPhone &amp; iPad:</strong> однорукий режим на iPhone; полноразмерная, компактная и разделённая клавиатуры на iPad, где оба больших пальца могут вводить одно слово свайпом; полностью настраиваемые цветовые палитры, светлая/тёмная темы и Liquid Glass.</li>
+  <li><strong>Универсальный доступ и моторика:</strong> VoiceOver, Voice Control, Dynamic Type &amp; Жирный текст, всегда заглавные клавиши, адаптация высокой контрастности, Уменьшение движения, Залипание Shift и Залипание 123, а также регулируемая дистанция начала свайпа.</li>
+</ul>
+</div>
+</details>
+
+<details class="section" id="screenshots">
+<summary><h2>Скриншоты</h2></summary>
+<div class="section-body">
+<div class="shots">
+  <button type="button" popovertarget="shot-swiping"><picture><source srcset="/cursive/media/swiping-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/swiping-light.webp" alt="Ввод слова свайпом в поле «Попробовать» со следом свайпа на клавишах и вариантами сверху" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-practice"><picture><source srcset="/cursive/media/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/practice-light.webp" alt="Тренировка пятирядной свайп-раскладки KASROZ в игре на время с подсветкой клавиш слова" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-themes"><picture><source srcset="/cursive/media/themes-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/themes-light.webp" alt="Выбор темы клавиатуры с включённым эффектом Liquid Glass" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-dictionary"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="Поиск по встроенному словарю" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-privacy"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="Сводка о приватности на экране «О приложении»" width="600" height="1304" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="shot-swiping" popover><button type="button" popovertarget="shot-swiping" popovertargetaction="hide" aria-label="Закрыть"><picture><source srcset="/cursive/media/swiping-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/swiping-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-practice" popover><button type="button" popovertarget="shot-practice" popovertargetaction="hide" aria-label="Закрыть"><picture><source srcset="/cursive/media/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/practice-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-themes" popover><button type="button" popovertarget="shot-themes" popovertargetaction="hide" aria-label="Закрыть"><picture><source srcset="/cursive/media/themes-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/themes-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-dictionary" popover><button type="button" popovertarget="shot-dictionary" popovertargetaction="hide" aria-label="Закрыть"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-privacy" popover><button type="button" popovertarget="shot-privacy" popovertargetaction="hide" aria-label="Закрыть"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="faq">
+<summary><h2>Часто задаваемые вопросы</h2></summary>
+<div class="section-body">
+<h3>Требуется ли для Cursive полный доступ на iPhone или iPad?</h3>
+<p>Нет. В Cursive задано <code>RequestsOpenAccess = NO</code>, поэтому сама iOS блокирует расширению клавиатуры доступ к сети и даже не показывает переключатель «Разрешить полный доступ» в Настройках.</p>
+<h3>Цензурирует ли Cursive ругательства или блокирует фразы при вводе свайпом?</h3>
+<p>Нет. Каждое слово во встроенном словаре объёмом ~173,000 слов остаётся доступным для свайпа с его реальной частотностью, включая сленг и брань, без скрытых списков блокировки свайпов или фраз. Оскорбления по умолчанию проигрывают в спорных ситуациях, чтобы предотвратить случайные промахи по соседним буквам, но вы в любой момент можете переключиться на режим «Без фильтра», также понизить частоту ненормативной лексики либо реже предлагать или отключить любое отдельное слово.</p>
+<h3>Как автокоррекция Cursive избегает искажения смысла?</h3>
+<p>Автоматическое исправление включено по умолчанию на уровне «Сбалансированные» и полностью контролируется пользователем («Осторожные», «Сбалансированные», «Активные» или выключено). Модель зашумлённого канала взвешивает 2D-координаты касаний и калибровку нажатий в памяти текущего сеанса относительно контекста до 16 предыдущих слов предложения, при необходимости пересматривает предыдущее слово с оглядкой на два шага назад и навсегда отменяет конкретное исправление, если вы вернули его одним нажатием Backspace.</p>
+<h3>Cursive распространяется по подписке или как разовая покупка?</h3>
+<p>Cursive — это разовая покупка за $2.99 USD в Apple App Store без подписок, рекламы, регистрации и встроенных покупок, а её исходный код открыт под лицензией Apache 2.0 на GitHub.</p>
+</div>
+</details>
+
+<p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">Исходный код (GitHub)</a> · <a href="/ru/cursive/details/">Технические детали</a> · <a href="/ru/cursive/privacy/">Политика конфиденциальности</a> · <a href="/ru/support/">Поддержка</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>
