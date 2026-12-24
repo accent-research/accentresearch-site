@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursive 技术细节 — Accent Research</title>
+<meta name="description" content="Cursive Swipe Keyboard 的端侧工作原理：Core ML 滑动与上下文模型、噪声信道自动更正、处理流程图与应用体积构成。">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="Cursive 技术细节 — Accent Research">
+<meta property="og:description" content="Cursive 如何在你的 iPhone 或 iPad 本地将滑动与点按转化为文字，以及应用包的组成明细。">
+<meta property="og:url" content="https://accentresearch.dev/zh-hans/cursive/details/">
+<link rel="canonical" href="https://accentresearch.dev/zh-hans/cursive/details/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/">
+<link rel="alternate" hreflang="zh-Hans" href="https://accentresearch.dev/zh-hans/cursive/details/">
+<link rel="alternate" hreflang="zh-Hant" href="https://accentresearch.dev/zh-hant/cursive/details/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/zh-hans/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/zh-hans/hydroponics/">水培</a><a href="/zh-hans/cursive/">Cursive</a><a href="/zh-hans/support/">支持</a><a href="/zh-hans/privacy/">隐私</a></nav>
+  <details class="lang-picker"><summary><svg class="lang-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>简体中文</summary><div class="lang-menu"><a href="/cursive/details/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/details/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/cursive/details/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/details/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/details/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/cursive/details/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/cursive/details/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/details/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/details/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/details/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/details/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/cursive/details/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/details/" hreflang="uk" lang="uk" dir="ltr">Українська</a><a href="/zh-hans/cursive/details/" hreflang="zh-Hans" lang="zh-Hans" dir="ltr" aria-current="page">简体中文</a><a href="/zh-hant/cursive/details/" hreflang="zh-Hant" lang="zh-Hant" dir="ltr">繁體中文</a></div></details>
+</header>
+<main>
+<h1>Cursive 技术细节</h1>
+<p class="lead">Cursive 如何在你的 iPhone 或 iPad 本地将滑动与点按转化为文字，以及应用包的组成明细。</p>
+
+<details class="section" id="how-it-works">
+<summary><h2>Cursive 的工作原理</h2></summary>
+<div class="section-body">
+<p>所有计算均在你的 iPhone 或 iPad 本地以毫秒级完成，键盘逻辑运行在主线程之外，确保按键始终灵敏跟手：</p>
+<ul>
+  <li><strong>端侧 Core ML 模型：</strong>一个 0.64M 参数的滑动编码器将你的手指轨迹转化为字母概率；一个 11.6M 参数的句子上下文 Transformer 模型（与 n-gram 表混合）结合最多前 16 个词对候选词打分。</li>
+  <li><strong>用户可控的噪声信道自动更正：</strong>默认以“平衡”挡位开启（可调整为谨慎、积极或关闭），综合权衡二维点按位置与句子上下文；当下一个词澄清语义时可修订前一个词；若你用一次退格键撤销某个更正，它会永久退让。</li>
+  <li><strong>词典与内存上下文：</strong>包括约 173,000 词的无过滤内置词典、你的个人词典、由“文件”编译的词典包，以及严格仅保留在内存中的通讯录姓名和 iOS 文本替换。</li>
+  <li><strong>从架构上保障隐私：</strong>Cursive 设置了 <code>RequestsOpenAccess = NO</code>，由 iOS 阻止键盘扩展访问网络且不在“设置”中显示“允许完全访问”开关；CI 构建检查也会禁止使用网络 API。</li>
+</ul>
+<div class="diagram">
+  <button type="button" popovertarget="diagram-processing-chain"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img src="/cursive/media/processing-chain.svg" alt="展示 Cursive 如何将滑动或输入的单词转化为文字的框图" width="1400" height="802" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="关闭"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="app-size">
+<summary><h2>应用体积构成</h2></summary>
+<div class="section-body">
+<p>Cursive 将核心模型和英语（<code>en-US</code>）词典打包在基础应用内，因此英语开箱即用且完全离线；可选的额外语言包由 Apple 托管（Managed Background Assets），仅在你于<strong>设置 → 语言</strong>中操作时按需下载（不纳入备份）。在 App Store 按设备瘦身（Thinning）之前，已安装的 <code>arm64</code> 基础应用包为 <strong>59.8 MB</strong>（压缩下载体积约 <strong>~45.4 MB</strong>）——其中约 <strong>84%</strong> 是离线语言与手势数据，<strong>3.1 MB</strong> 是不含任何第三方框架的已编译 Swift 代码。</p>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">组件</th>
+      <th class="num" scope="col">安装大小</th>
+      <th class="num" scope="col">下载大小</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>神经上下文模型</strong><br><span class="muted">fp16 精度的 11.6M 参数 256×4 Core ML Transformer 及 32,768 词二进制词表</span></td>
+      <td class="num">24.2 MB (40.4%)</td>
+      <td class="num">21.8 MB</td>
+    </tr>
+    <tr>
+      <td><strong>3-gram 上下文表</strong><br><span class="muted">与神经模型混合使用的本地回退 n-gram 表</span></td>
+      <td class="num">17.2 MB (28.7%)</td>
+      <td class="num">11.5 MB</td>
+    </tr>
+    <tr>
+      <td><strong>内置英语词典</strong><br><span class="muted">内存映射的约 173,000 词前缀树（trie）词库，含真实词频</span></td>
+      <td class="num">7.4 MB (12.3%)</td>
+      <td class="num">3.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>已编译应用图标</strong><br><span class="muted">预渲染的浅色、深色、色调和 Liquid Glass 图标图层，由 App Store 按设备瘦身</span></td>
+      <td class="num">6.4 MB (10.6%)</td>
+      <td class="num">6.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>全部已编译 Swift 代码</strong><br><span class="muted">宿主应用、键盘扩展与共享引擎；零第三方 SDK</span></td>
+      <td class="num">3.1 MB (5.1%)</td>
+      <td class="num">1.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>滑动手势编码器</strong><br><span class="muted">0.64M 参数 ConvNeXt CTC Core ML 滑动模型</span></td>
+      <td class="num">1.4 MB (2.3%)</td>
+      <td class="num">1.2 MB</td>
+    </tr>
+    <tr>
+      <td><strong>表情符号、过滤与声明</strong><br><span class="muted">离线表情符号搜索目录、可选平局判定词表、开源许可与代码签名</span></td>
+      <td class="num">0.3 MB (0.5%)</td>
+      <td class="num">0.1 MB</td>
+    </tr>
+    <tr class="total">
+      <td>合计（瘦身前）</td>
+      <td class="num">59.8 MB (100%)</td>
+      <td class="num">45.4 MB</td>
+    </tr>
+  </tbody>
+</table>
+<p>iOS 会将已编译的 Core ML 权重、二进制词表、前缀树词典和 n-gram 表作为干净的只读页面直接从磁盘内存映射，因此尽管内置了约 ~50 MB 的离线语言数据，键盘扩展的活跃内存占用依然非常轻量。</p>
+</div>
+</details>
+
+<p><a href="/zh-hans/cursive/">关于 Cursive</a> · <a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">源代码（GitHub）</a> · <a href="/zh-hans/cursive/privacy/">隐私政策</a> · <a href="/zh-hans/support/">支持</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>
