@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水耕栽培制御システム — Accent Research</title>
+<meta name="description" content="農場内のネットワーク上で動作する、自動化された水耕栽培制御システム。">
+<link rel="canonical" href="https://accentresearch.dev/ja/hydroponics/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/">
+<link rel="alternate" hreflang="ja" href="https://accentresearch.dev/ja/hydroponics/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/">
+<link rel="alternate" hreflang="zh-Hans" href="https://accentresearch.dev/zh-hans/hydroponics/">
+<link rel="alternate" hreflang="zh-Hant" href="https://accentresearch.dev/zh-hant/hydroponics/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/ja/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/ja/hydroponics/">水耕栽培</a><a href="/ja/cursive/">Cursive</a><a href="/ja/support/">サポート</a><a href="/ja/privacy/">プライバシー</a></nav>
+  <details class="lang-picker"><summary><svg class="lang-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>日本語</summary><div class="lang-menu"><a href="/hydroponics/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/hydroponics/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/hydroponics/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/hydroponics/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/hydroponics/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/hydroponics/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ja/hydroponics/" hreflang="ja" lang="ja" dir="ltr" aria-current="page">日本語</a><a href="/ko/hydroponics/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/hydroponics/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/hydroponics/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/hydroponics/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/hydroponics/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/hydroponics/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/hydroponics/" hreflang="uk" lang="uk" dir="ltr">Українська</a><a href="/zh-hans/hydroponics/" hreflang="zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a><a href="/zh-hant/hydroponics/" hreflang="zh-Hant" lang="zh-Hant" dir="ltr">繁體中文</a></div></details>
+</header>
+<main>
+<h1>水耕栽培制御システム</h1>
+<p class="lead">クラウドサービスを使わず農場内のネットワーク上で動作する、水耕栽培向けの自動制御システムです。</p>
+<p>各栽培区画の水質をサンプリングして必要な成分を算出し、養液と pH 調整剤を投入して目標値に戻します。また各タンクの水位を維持し、栽培エリアごとのファン・換気口・照明を制御します。オペレーターは農場ネットワーク上のパソコン、タブレット、スマートフォンの Web ブラウザからすべてを監視・調整できます。</p>
+<p class="status">現在開発中で、商業農場での実証試験を計画しています。</p>
+
+<h2>主な機能</h2>
+<ul>
+  <li><strong>養液管理：</strong>各区画から中央サンプリング槽へ水サンプルを採取し、pH・電気伝導度・水温・溶存酸素を測定して各濃縮液を順番に投入します。カルシウムの沈殿を防ぐため、A 液と B 液は区画へ到達するまで別々に保ちます。</li>
+  <li><strong>水循環：</strong>中央タンクと各区画のリザーバーを設定水位に保ち、バルブのチャタリングを防ぐデッドバンドを設けています。すべてのバルブはノーマルクローズ仕様のため、停電やネットワーク障害時にも冠水や排水を防いで閉じた状態を保ちます。</li>
+  <li><strong>環境制御：</strong>各栽培エリアの温度・湿度・CO₂・照度を管理し、コントローラーのスケジュールに従ってファン・換気口・育成ライトを運転します。</li>
+  <li><strong>栽培方式：</strong>区画ごとに NFT、湛液式水耕（静水／循環）、エブ＆フロー、ダッチバケットを選択でき、さらに穏やかな水流と低めの養液目標値を持つ育苗区画にも対応します。</li>
+  <li><strong>衛生管理：</strong>区画を切り替える際は水と空気で投入ラインをパージし、作付けの合間には各工程の間に水パージを挟んで個別の薬液ステップで区画を除菌します。</li>
+</ul>
+
+<h2>システム構成</h2>
+<ul>
+  <li>中央コントローラーとして、広く使われているオープンソース自動化プラットフォーム Home Assistant を実行する Raspberry Pi 4 を採用。</li>
+  <li>センサー、バルブ、ポンプ、照明を Zigbee ワイヤレスメッシュで接続し、施設内の新規信号配線を不要に。</li>
+  <li>3/8″ チューブ内の水と空気を識別して各投入とパージの到達を確認する非接触静電容量センサーなど、市販品では要件を満たせない箇所には独自センサーを設計。</li>
+</ul>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>
