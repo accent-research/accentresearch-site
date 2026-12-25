@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generates localized static HTML pages and multilingual sitemap.xml for accentresearch.dev.
 
-Pure Python 3 standard library. Reads `scripts/i18n/<locale>.json` for all 15 locales matching
+Pure Python 3 standard library. Reads `scripts/i18n/<locale>.json` for all 16 locales matching
 Cursive's UI localizations and writes static HTML pages into `public/` with zero JavaScript,
 zero external assets, exact `html-validate` void-element formatting, RTL support for Arabic,
 canonical links, and full `hreflang` alternates.
@@ -25,6 +25,7 @@ LOCALES: list[tuple[str, str, str]] = [
     ("es", "Español", "ltr"),
     ("fr", "Français", "ltr"),
     ("it", "Italiano", "ltr"),
+    ("ja", "日本語", "ltr"),
     ("ko", "한국어", "ltr"),
     ("nl", "Nederlands", "ltr"),
     ("pl", "Polski", "ltr"),

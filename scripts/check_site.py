@@ -32,7 +32,7 @@ REQUIRED_PAGES = [
     PUBLIC / "style.css",
 ]
 
-SITE_LOCALES = ("en", "ar", "de", "es", "fr", "it", "ko", "nl", "pl", "pt", "ru", "tr", "uk", "zh-Hans", "zh-Hant")
+SITE_LOCALES = ("en", "ar", "de", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt", "ru", "tr", "uk", "zh-Hans", "zh-Hant")
 EXPECTED_HREFLANGS = set(SITE_LOCALES) | {"x-default"}
 
 ALLOWED_PUBLIC_SUFFIXES = {".html", ".css", ".png", ".svg", ".ico", ".webp", ".txt", ".xml"}
