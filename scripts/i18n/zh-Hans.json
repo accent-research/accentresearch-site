@@ -1,0 +1,240 @@
+{
+  "nav": {
+    "hydroponics": "水培",
+    "cursive": "Cursive",
+    "support": "支持",
+    "privacy": "隐私"
+  },
+  "footer": "© 2026 Accent Research LLC",
+  "common": {
+    "close": "关闭",
+    "app_store": "App Store",
+    "github": "GitHub",
+    "source_github": "源代码（GitHub）",
+    "about_cursive": "关于 Cursive",
+    "technical_details": "技术细节",
+    "privacy_policy": "隐私政策",
+    "cursive_privacy_policy": "Cursive 隐私政策",
+    "how_to": "使用指南",
+    "support": "支持"
+  },
+  "home": {
+    "title": "Accent Research — 隐私优先的软件与端侧系统",
+    "description": "Accent Research LLC 开发隐私优先的软件与系统，将你的数据始终留在你自己的设备上。",
+    "lead": "Accent Research LLC 开发将你的数据始终留在你自己的设备上的软件与系统。",
+    "hydro_h2": "水培控制",
+    "hydro_p": "一套面向水培农场的自动化控制系统，可完成采样、配液与种植环境调控，完全运行在农场本地网络上，无需任何云服务。目前正在开发中。",
+    "hydro_link": "了解水培控制系统",
+    "cursive_h2": "Cursive",
+    "cursive_p": "<strong>Cursive Swipe Keyboard</strong> 是一款面向 iPhone 和 iPad 的无过滤、开源滑动与点按键盘，绝不会将任何内容发送至任何地方（$2.99 一次性买断）。它可在关闭“完全访问”的情况下运行，由 iOS 系统本身阻止其访问网络。",
+    "contact_h2": "联系我们",
+    "contact_p": "如需 Cursive 使用帮助，请查看<a href=\"/support/\">支持</a>。如有隐私相关问题，请查看<a href=\"/privacy/\">隐私</a>。"
+  },
+  "cursive": {
+    "title": "Cursive Swipe Keyboard — 私密、无审查的 iOS 键盘",
+    "description": "Cursive 是一款面向 iPhone 和 iPad 的私密、无审查、离线滑动与点按键盘。无需“完全访问”，零遥测，完全开源。",
+    "og_description": "端侧 Core ML 滑动识别与用户可控的噪声信道自动更正，精准输入你的本意。无需“完全访问”——零网络访问、零遥测、完全开源。",
+    "og_image_alt": "在深色模式下的 iPhone 上使用 Cursive Swipe Keyboard 滑动输入单词",
+    "ld_os": "iOS 26.0 或更高版本，iPadOS 26.0 或更高版本",
+    "lead": "一款面向 iPhone 和 iPad 的私密、无审查滑动键盘，让你输入的内容始终留在设备上。",
+    "intro_p1": "Cursive 可在关闭“完全访问”的情况下运行，因此 iOS 系统本身会阻止它访问网络；应用内也不包含任何分析、广告、跟踪或自建服务器（可选的额外语言包由 Apple 托管，仅在你于<strong>设置 → 语言</strong>中手动操作时按需下载）。词典中的每个词都保留真实世界的使用频率，不存在<a href=\"https://swipeblocked.com\">隐藏的滑动或短语屏蔽列表</a>，也不会悄悄替换你的本意。学习功能可选、透明可见，并可一键清空。想了解端侧模型的工作原理与应用体积构成，请参阅<a href=\"/cursive/details/\">技术细节</a>。",
+    "intro_p2": "<a href=\"https://apps.apple.com/app/cursive-swipe/id6834829912\"><strong>已在 App Store 上架</strong></a>，支持 iPhone 和 iPad——$2.99 一次性买断。无订阅、无账号、无云端、无遥测。<a href=\"https://github.com/accent-research/cursive\">GitHub 开源</a>（Apache 2.0）。",
+    "howto_summary": "使用指南",
+    "howto_enable_h3": "启用键盘",
+    "howto_enable_p": "打开 Cursive，轻点<strong>在“设置 → 键盘”中打开 Cursive</strong>，开启 <strong>Cursive</strong>，然后在任意输入框中长按地球键切换至 Cursive（无需也看不到“允许完全访问”开关）。",
+    "howto_swipe_h3": "滑动输入、大写与快捷操作",
+    "howto_swipe_p": "在字母上滑过即可输入单词（在拆分布局下，或开启<strong>按键 → 双拇指滑动</strong>后，可用双手拇指接力完成同一个词；数字小键盘同样支持滑动）。要输入大写，从单词首字母向上滑入候选栏后继续滑动；若只想输入单个大写字母，在最上排按键上方抬起手指即可（可在<strong>上滑输入大写</strong>中练习）。按住并松开 <code>Q</code>–<code>P</code> 可输入 <code>1</code>–<code>0</code>，按住其他按键可输入符号与重音字符；拖动空格键可移动光标；在网页地址栏中可使用 <code>https://</code>、<code>www.</code> 以及 <code>.com</code>/<code>.org</code>/<code>.net</code> 快捷标签。",
+    "howto_tune_h3": "调整更正、撤销与词汇过滤",
+    "howto_tune_p": "在自动更正后立即轻点一次<strong>退格键</strong>（或轻点候选栏中的原词），即可还原原词，并在本次会话剩余时间内不再重复该更正。长按<strong>退格键</strong>会从首次按下时开始追踪删除，并加速进入整词删除（<strong>按键 → 删除整词</strong>），松手后候选栏会出现<strong>撤销</strong>标签；若从<strong>退格键</strong>滑过两个字母，手势会自动无缝切换为滑动输入。明确的专有名词和 2–3 个词的短语会自动准确大写；即使有轻微拼写错误，打字候选也能提供词族前缀补全。你可以在<strong>输入 → 更正</strong>（<strong>谨慎</strong>、<strong>平衡</strong>、<strong>积极</strong>或关闭）和<strong>学习 → 冒犯性词汇</strong>（默认为<strong>减少侮辱性词汇</strong>，可选<strong>减少侮辱性词汇和粗口</strong>或<strong>不过滤</strong>）中进行调整。",
+    "howto_langs_h3": "语言与布局",
+    "howto_langs_p": "英语（美国）已离线内置。在<strong>设置 → 语言</strong>中，可严格按需下载由 Apple 托管的可选语言包：<strong>英语（英国、加拿大、澳大利亚）</strong>、<strong>西班牙语</strong>、<strong>法语（法国、加拿大）</strong>、<strong>德语</strong>、<strong>葡萄牙语</strong>、<strong>意大利语</strong>、<strong>荷兰语</strong>、<strong>土耳其语</strong>、<strong>波兰语</strong>、<strong>瑞典语</strong>、<strong>挪威语</strong>、<strong>丹麦语</strong>、<strong>芬兰语</strong>、<strong>捷克语</strong>、<strong>斯洛伐克语</strong>、<strong>匈牙利语</strong>、<strong>罗马尼亚语</strong>、<strong>加泰罗尼亚语</strong>、<strong>印度尼西亚语</strong>、<strong>越南语</strong>和<strong>马来语</strong>（共 24 个可选包；不纳入备份；绝不自动下载）。每种语言仅显示其地道的区域与人体工学布局，共计 21 种，包括 <strong>QWERTY (Ñ)</strong>、<strong>Türkçe Q</strong>、<strong>Türkçe F</strong>、<strong>QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)</strong>、<strong>QWERTZ</strong>、<strong>QWERTZ (ÄÖÜ)</strong>、<strong>AZERTY</strong>（含 <code>'</code>）、<strong>BÉPO</strong>、<strong>Neo 2</strong>、<strong>Dvorak (DE)</strong>、<strong>Dvorak (Ñ)</strong> 和 <strong>Nativo</strong>；并配有 Apple 模板标点（<code>123</code> 键盘中提供 <code>¿</code>/<code>¡</code>，在西班牙语/加泰罗尼亚语字母布局上也可长按 <code>V</code>/<code>B</code> 输入；本地化 <code>.com</code> 顶级域名；土耳其语 <code>i</code>/<code>İ</code> 与 <code>ı</code>/<code>I</code> 大小写规则）。应用与键盘菜单已本地化为 7 种语言，并会自动跟随当前启用语言（若该语言暂无译文，则回退至设备语言）。",
+    "howto_private_h3": "隐私模式",
+    "howto_private_items": [
+      "<strong>它是什么：</strong>暂停词汇和词对学习，停止使用已学词汇进行排序，禁用自动更正，并在候选栏中隐藏已输词回显、补全、下一词预测、回溯滑动结果和撤销标签。你的<strong>个人词典</strong>仍然有效。开启后，顶部菜单图标旁会出现一个带斜线的眼睛图标。",
+      "<strong>为何提供：</strong>虽然 Cursive 完全离线（<code>RequestsOpenAccess = NO</code>），但你可能仍不希望敏感词汇、验证码或私密聊天内容被写入本地已学词列表，或显示在候选栏中被旁人看到。",
+      "<strong>何时启用：</strong>在敏感输入框中会<strong>自动</strong>开启（密码、一次性验证码、信用卡号、用户名、电子邮件、URL、数字/电话及网页搜索框——在标准密码与电话输入框中，iOS 本身会直接切换为系统键盘）。你也可以在键盘顶部菜单中<strong>手动</strong>开关；手动开启后会跨输入框保持生效，直至你再次关闭，适合未将自身标记为敏感框的远程桌面、终端或自定义输入框。"
+    ],
+    "howto_menu_h3": "键盘顶部菜单（滑块 / 汉堡按钮）",
+    "howto_menu_p": "位于键盘右上角（若<strong>按键 → 惯用手</strong>设为<strong>左手</strong>，则位于左上角），图标为三条水平滑块条。",
+    "howto_menu_items": [
+      "<strong>为何与 Cursive 应用分开：</strong>由于 Cursive 在关闭“完全访问”（<code>RequestsOpenAccess = NO</code>）的状态下运行，iOS 将键盘扩展与 Cursive 应用隔离在各自独立的沙盒中。键盘可以读取你的应用设置和个人词典，但无法回写；应用也无法直接浏览键盘里的已学词列表（只能发起一次完整的<strong>删除已学数据</strong>清空操作）。",
+      "<strong>它能控制什么：</strong>通过<strong>语言</strong>下拉菜单切换当前语言（安装超过一种语言后，所有已安装语言会自动显示）；开关<strong>隐私模式</strong>；在 iPhone（竖屏）上开关<strong>单手</strong>模式，或在 iPad 及展开的大屏手机上开关<strong>拆分键盘</strong>（临时覆盖应用设置，直至你在应用内更改）；在 iPhone 上隐藏键盘；以及管理存储在键盘内的<strong>已学词汇</strong>（可用键盘自身按键搜索、按 A–Z 或使用频率排序、忘掉<strong>可滑动输入</strong>词汇、提升或忘掉<strong>暂不可滑动输入</strong>词汇、恢复<strong>减少推荐</strong>词汇、查看<strong>我添加的词</strong>并将其<strong>输入</strong>至应用的个人词典，或轻点两次<strong>删除所有已学数据</strong>）。",
+      "<strong>它无法控制或访问什么：</strong>应用级设置（主题、字母布局、自动更正强度、冒犯性词汇偏好、触感反馈、键盘高度、单手宽度百分比和学习开关）以及你的<strong>个人词典</strong>和<strong>词典包</strong>——这些请在 <strong>Cursive 应用</strong>中调整。"
+    ],
+    "howto_dict_h3": "管理个人词典",
+    "howto_dict_p": "位于 <strong>Cursive 应用 → 学习 → 个人词典</strong>（最多可容纳 <strong>10,000 个词</strong>，即使在隐私模式下也可滑动输入，绝不会被自动更正，并会立即在键盘中生效）。",
+    "howto_dict_items": [
+      "<strong>添加词汇：</strong>轻点<strong>添加词汇</strong>（<code>+</code>），每行输入一个词，或用空格、逗号分隔（仅对需要始终大写的词如人名使用大写）。要迁入此前在键盘候选栏轻点<strong>添加“某词”</strong>保存的词汇，请打开<strong>个人词典 → 添加词汇</strong>，再打开键盘顶部菜单 → <strong>已学词汇 → 我添加的词 → 输入</strong>（可先轻点任意词以跳过），最后轻点<strong>添加</strong>。",
+      "<strong>编辑、搜索或删除：</strong>使用搜索框筛选，轻点单词可编辑或删除，左滑可移除单词，或轻点<strong>删除所有词汇</strong>（如需备份请先导出）。",
+      "<strong>通过“文件”导入与导出：</strong><strong>从“文件”导入</strong>支持读取纯词表、词频表、Android（AOSP、HeliBoard）、Hunspell <code>.dic</code> 和 Gboard 文件（包括位于 <code>.zip</code>、<code>.gz</code>、<code>.tar.gz</code> 压缩包内的文件，最大 200 MB），并会预览即将添加的内容；<strong>导出到“文件”</strong>会保存为每行一词的纯文本文件，方便备份或迁移设备。",
+      "<strong>内置词典与词典包：</strong>在同一界面，你可以搜索或停用<strong>内置词典</strong>中的单个词汇，或浏览<strong>在哪里寻找词表</strong>。对于超过 10,000 个词的大型词表，可在<strong>学习 → 词典包</strong>中编译，不受 10,000 词上限限制。"
+    ],
+    "howto_width_h3": "窄宽度（单手）键盘与 iPad 布局",
+    "howto_width_items": [
+      "<strong>iPhone（竖屏）：</strong>在键盘顶部菜单中开启或关闭<strong>单手</strong>模式（隐藏键盘旁的图标），将按键向你选择的惯用手一侧收窄（<strong>按键 → 惯用手</strong>，左手或右手）。",
+      "<strong>调整宽度：</strong>在 Cursive 应用的<strong>按键 → 惯用手 → 单手宽度</strong>中，可将收窄后的键盘宽度设为屏幕宽度的 <strong>65% 至 90%</strong>（默认 <strong>80%</strong>，以 5% 步进）。",
+      "<strong>切换左右或恢复全宽：</strong>在收窄按键旁的空白边距处，轻点箭头可将按键移到另一侧，或轻点展开按钮恢复全宽。",
+      "<strong>iPad：</strong>在<strong>按键 → iPad 按键</strong>中选择<strong>全宽</strong>、<strong>紧凑</strong>（居中收窄，滑动距离更短）或<strong>拆分</strong>（分居两侧边缘，便于双拇指滑动）；键盘顶部菜单中也提供快捷的<strong>拆分</strong>按钮。"
+    ],
+    "howto_layouts_h3": "布局、主题与操作舒适度",
+    "howto_layouts_p": "在<strong>按键 → 布局</strong>中可在 <strong>QWERTY</strong>、<strong>Dvorak</strong>、<strong>Colemak</strong>、<strong>Colemak-DH</strong>、<strong>Workman</strong>、<strong>KASROZ</strong> 和 <strong>ClearFlow</strong> 之间切换（也可在<strong>练习滑动</strong>中体验新布局，而不改变当前设置）。在<strong>主题</strong>中自定义浅色与深色配色及 Liquid Glass 效果，或在<strong>按键</strong>和<strong>滑动</strong>中开启<strong>粘滞 Shift</strong>、<strong>粘滞 123</strong>、<strong>始终显示大写字母键</strong>以及更大的<strong>滑动起始距离</strong>。",
+    "features_summary": "功能特性",
+    "features_items": [
+      "<strong>你的词汇，由你掌控：</strong>俚语与粗口保持真实使用频率，没有隐藏屏蔽列表；为避免误触邻键，侮辱性词汇默认在接近的候选平局中靠后，你也可以随时切换为“不过滤”、同时调低粗口优先级，或减少推荐及关闭任意单个词汇。",
+      "<strong>滑动或点按，实时预览：</strong>基于 Core ML 的滑动解码（基于 FUTO 公开滑动数据集构建），从最上排向上滑动即可将词首大写或输入单个大写字母（应用内提供交互式指引），并支持候选栏备选词和可选的下一词预测。",
+      "<strong>个人词典与词典包：</strong>一键添加词汇、管理个人词典，或从“文件”编译大型词表，无 10,000 词上限。",
+      "<strong>内存中的通讯录与文本替换：</strong>无需“完全访问”或写入磁盘，即可识别联系人姓名并展开你的 iOS 文本替换快捷短语。",
+      "<strong>可选学习与隐私模式：</strong>在端侧学习词汇（及可选的词对），内置拼写错误防护；在隐私模式下暂停学习，绝不在敏感输入框中学习。",
+      "<strong>25 种语言与 21 种布局，界面本地化：</strong>离线内置英语（美国），另提供 24 个由 Apple 托管的可选按需语言包（英语 UK/CA/AU、西班牙语、法语 FR/CA、德语、葡萄牙语、意大利语、荷兰语、土耳其语、波兰语、瑞典语、挪威语、丹麦语、芬兰语、捷克语、斯洛伐克语、匈牙利语、罗马尼亚语、加泰罗尼亚语、印度尼西亚语、越南语和马来语）；21 种区域与人体工学布局，包括 QWERTY、QWERTY (Ñ)、Türkçe Q、Türkçe F、QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)、QWERTZ、QWERTZ (ÄÖÜ)、AZERTY、BÉPO、Neo 2、Dvorak、Dvorak (DE)、Dvorak (Ñ)、Nativo、Colemak、Colemak-DH、Workman，以及自带新布局学习小游戏的 KASROZ 和 ClearFlow；配有 Apple 模板标点和跟随当前语言的 7 种语言 UI 菜单。",
+      "<strong>专为 iPhone 与 iPad 打造：</strong>iPhone 支持单手模式；iPad 提供全宽、紧凑和拆分键盘（双拇指可接力滑动同一单词）；支持高度自定义配色、浅色/深色主题与 Liquid Glass。",
+      "<strong>辅助功能与运动舒适选项：</strong>支持旁白（VoiceOver）、语音控制（Voice Control）、动态字体（Dynamic Type）与粗体文本、始终大写按键、高对比度自适应、减弱动态效果、粘滞 Shift 与粘滞 123，以及可调节的滑动起始距离。"
+    ],
+    "screenshots_summary": "屏幕截图",
+    "shot_swiping_alt": "在“试一试”输入框中滑动输入单词，按键上显示滑动轨迹，上方显示备选词",
+    "shot_practice_alt": "在限时单词游戏中练习五行 KASROZ 滑动布局，当前单词的按键高亮显示",
+    "shot_themes_alt": "在开启 Liquid Glass 效果时选择键盘主题",
+    "shot_dictionary_alt": "搜索内置词典",
+    "shot_privacy_alt": "“关于”界面中的隐私摘要",
+    "faq_summary": "常见问题",
+    "faq": [
+      {
+        "q": "Cursive 在 iPhone 或 iPad 上需要“完全访问”吗？",
+        "a_html": "不需要。Cursive 将 <code>RequestsOpenAccess = NO</code>，因此 iOS 系统本身就会阻止键盘扩展使用网络，甚至不会在“设置”中显示“允许完全访问”开关。",
+        "a_text": "不需要。Cursive 将 RequestsOpenAccess 设为 NO，因此 iOS 系统本身就会阻止键盘扩展使用网络，甚至不会在设置中显示“允许完全访问”开关。"
+      },
+      {
+        "q": "Cursive 在滑动时会审查粗口或屏蔽短语吗？",
+        "a_html": "不会。约 173,000 词的内置词典中，每个词（包括俚语和粗口）都按真实使用频率保持可滑动输入，不存在隐藏的滑动或短语屏蔽列表。为避免误触邻键，侮辱性词汇默认在接近的候选平局中靠后；你随时可以切换为“不过滤”、同时调低粗口优先级，或减少推荐、关闭任意单个词汇。",
+        "a_text": "不会。约 173,000 词的内置词典中，每个词（包括俚语和粗口）都按真实使用频率保持可滑动输入，不存在隐藏的滑动或短语屏蔽列表。为避免误触邻键，侮辱性词汇默认在接近的候选平局中靠后；你随时可以切换为“不过滤”、同时调低粗口优先级，或减少推荐、关闭任意单个词汇。"
+      },
+      {
+        "q": "Cursive 的自动更正如何避免篡改我的本意？",
+        "a_html": "自动更正默认以“平衡”挡位开启，完全由用户掌控（谨慎、平衡、积极，或关闭）。它的噪声信道模型会将二维点按位置及仅驻留内存的会话触控校准数据，与最多前 16 个词的句子上下文综合权衡；在有帮助时可回溯两轮修订前面的单词；对于你用一次退格键撤销的任何更正，都会永久退让。",
+        "a_text": "自动更正默认以“平衡”挡位开启，完全由用户掌控（谨慎、平衡、积极，或关闭）。它的噪声信道模型会将二维点按位置及仅驻留内存的会话触控校准数据，与最多前 16 个词的句子上下文综合权衡；在有帮助时可回溯两轮修订前面的单词；对于你用一次退格键撤销的任何更正，都会永久退让。"
+      },
+      {
+        "q": "Cursive 是订阅制还是一次性买断？",
+        "a_html": "Cursive 在 Apple App Store 上为 $2.99 USD 一次性买断，无订阅、无广告、无账号、无应用内购买，源代码已在 GitHub 上以 Apache License 2.0 协议开源。",
+        "a_text": "Cursive 在 Apple App Store 上为 $2.99 USD 一次性买断，无订阅、无广告、无账号、无应用内购买，源代码已在 GitHub 上以 Apache License 2.0 协议开源。"
+      }
+    ]
+  },
+  "details": {
+    "title": "Cursive 技术细节 — Accent Research",
+    "description": "Cursive Swipe Keyboard 的端侧工作原理：Core ML 滑动与上下文模型、噪声信道自动更正、处理流程图与应用体积构成。",
+    "og_description": "Cursive 如何在你的 iPhone 或 iPad 本地将滑动与点按转化为文字，以及应用包的组成明细。",
+    "h1": "Cursive 技术细节",
+    "lead": "Cursive 如何在你的 iPhone 或 iPad 本地将滑动与点按转化为文字，以及应用包的组成明细。",
+    "how_summary": "Cursive 的工作原理",
+    "how_p": "所有计算均在你的 iPhone 或 iPad 本地以毫秒级完成，键盘逻辑运行在主线程之外，确保按键始终灵敏跟手：",
+    "how_items": [
+      "<strong>端侧 Core ML 模型：</strong>一个 0.64M 参数的滑动编码器将你的手指轨迹转化为字母概率；一个 11.6M 参数的句子上下文 Transformer 模型（与 n-gram 表混合）结合最多前 16 个词对候选词打分。",
+      "<strong>用户可控的噪声信道自动更正：</strong>默认以“平衡”挡位开启（可调整为谨慎、积极或关闭），综合权衡二维点按位置与句子上下文；当下一个词澄清语义时可修订前一个词；若你用一次退格键撤销某个更正，它会永久退让。",
+      "<strong>词典与内存上下文：</strong>包括约 173,000 词的无过滤内置词典、你的个人词典、由“文件”编译的词典包，以及严格仅保留在内存中的通讯录姓名和 iOS 文本替换。",
+      "<strong>从架构上保障隐私：</strong>Cursive 设置了 <code>RequestsOpenAccess = NO</code>，由 iOS 阻止键盘扩展访问网络且不在“设置”中显示“允许完全访问”开关；CI 构建检查也会禁止使用网络 API。"
+    ],
+    "diagram_alt": "展示 Cursive 如何将滑动或输入的单词转化为文字的框图",
+    "size_summary": "应用体积构成",
+    "size_p1": "Cursive 将核心模型和英语（<code>en-US</code>）词典打包在基础应用内，因此英语开箱即用且完全离线；可选的额外语言包由 Apple 托管（Managed Background Assets），仅在你于<strong>设置 → 语言</strong>中操作时按需下载（不纳入备份）。在 App Store 按设备瘦身（Thinning）之前，已安装的 <code>arm64</code> 基础应用包为 <strong>59.8 MB</strong>（压缩下载体积约 <strong>~45.4 MB</strong>）——其中约 <strong>84%</strong> 是离线语言与手势数据，<strong>3.1 MB</strong> 是不含任何第三方框架的已编译 Swift 代码。",
+    "th_component": "组件",
+    "th_installed": "安装大小",
+    "th_download": "下载大小",
+    "rows": [
+      ["神经上下文模型", "fp16 精度的 11.6M 参数 256×4 Core ML Transformer 及 32,768 词二进制词表", "24.2 MB (40.4%)", "21.8 MB"],
+      ["3-gram 上下文表", "与神经模型混合使用的本地回退 n-gram 表", "17.2 MB (28.7%)", "11.5 MB"],
+      ["内置英语词典", "内存映射的约 173,000 词前缀树（trie）词库，含真实词频", "7.4 MB (12.3%)", "3.3 MB"],
+      ["已编译应用图标", "预渲染的浅色、深色、色调和 Liquid Glass 图标图层，由 App Store 按设备瘦身", "6.4 MB (10.6%)", "6.3 MB"],
+      ["全部已编译 Swift 代码", "宿主应用、键盘扩展与共享引擎；零第三方 SDK", "3.1 MB (5.1%)", "1.3 MB"],
+      ["滑动手势编码器", "0.64M 参数 ConvNeXt CTC Core ML 滑动模型", "1.4 MB (2.3%)", "1.2 MB"],
+      ["表情符号、过滤与声明", "离线表情符号搜索目录、可选平局判定词表、开源许可与代码签名", "0.3 MB (0.5%)", "0.1 MB"]
+    ],
+    "total_label": "合计（瘦身前）",
+    "total_installed": "59.8 MB (100%)",
+    "total_download": "45.4 MB",
+    "size_p2": "iOS 会将已编译的 Core ML 权重、二进制词表、前缀树词典和 n-gram 表作为干净的只读页面直接从磁盘内存映射，因此尽管内置了约 ~50 MB 的离线语言数据，键盘扩展的活跃内存占用依然非常轻量。"
+  },
+  "cursive_privacy": {
+    "title": "Cursive 隐私政策 — Accent Research",
+    "description": "Cursive 不收集任何数据。它保存的所有内容都留在你的设备上。",
+    "h1": "Cursive 隐私政策",
+    "updated": "最后更新于 2026 年 12 月 23 日。Accent Research LLC（“我们”）发布 Cursive。",
+    "lead": "<strong>Cursive 不收集任何数据。</strong>你输入的内容以及你如何使用本应用的任何信息，都不会发送给我们或其他任何人。",
+    "net_h2": "无网络访问",
+    "net_p1": "Cursive 键盘从不请求<strong>完全访问</strong>，因此 iOS 会阻止它使用网络。Cursive 应用也不包含任何自定义网络代码：无分析、无崩溃报告、无广告、无跟踪、无第三方 SDK，也无自建服务器。英语（<code>en-US</code>）及核心模型均内置在应用中；应用唯一的网络活动，仅发生在你在<strong>设置 → 语言</strong>中明确轻点<strong>下载</strong>时，按需下载由 Apple 托管的语言包。Cursive 的源代码——包括禁止通用网络 API 的构建检查——已在 <a href=\"https://github.com/accent-research/cursive\">GitHub</a> 上以 Apache License 2.0 协议开源。",
+    "net_p2": "在密码输入框中，iOS 会使用系统自带键盘，Cursive 永远无法看到其中的内容。",
+    "stays_h2": "哪些内容会留在你的设备上",
+    "stays_items": [
+      "你在应用中选择的<strong>设置与主题</strong>。",
+      "<strong>你的个人词典</strong>：你自己添加或导入的词汇。",
+      "<strong>词典包</strong>：你从“文件”导入并在应用内编译、供键盘读取的词表。",
+      "<strong>语言包</strong>：你选择在<strong>设置 → 语言</strong>中从 Apple 按需下载的静态词典和上下文文件（不纳入备份；不含任何输入内容或个人信息）。",
+      "<strong>已学词汇</strong>（默认开启，可关闭）：你输入完成的单词及其使用频率，绝不记录句子。可选的<strong>词对</strong>（默认关闭）仅记录哪个词紧跟在哪个词之后，绝不超过两个词的组合。在隐私模式下，或任何被应用标记为敏感的输入框（如密码、验证码、卡号、电子邮箱和网址）中，都不会进行任何学习。",
+      "你在键盘中选择过的<strong>最近使用的表情符号</strong>。"
+    ],
+    "stays_p1": "你的滑动轨迹形状不会被存储。键盘打开期间，光标之前的单词——以及开启学习时当前输入框中少量的近期词汇与可选词对计数——仅保存在内存中用于排序候选词与更正建议，并会在你切换输入框、开启隐私模式、删除已学数据或关闭键盘时立即清除。开启<strong>自动更正</strong>时（默认开启，可随时在应用中关闭），当前单词的点按位置及向前一词的回溯信息同样仅保存在内存中，并会在单词结束、移动光标、切换输入框或关闭键盘时立即丢弃。",
+    "stays_p2": "键盘处于激活状态时，还会在无需“完全访问”的情况下从 iOS 读取你的通讯录姓名和 iOS 系统文本替换快捷短语（<code>UILexicon</code>）。这两者都严格仅保留在当前键盘会话的内存中，绝不会写入磁盘。",
+    "backups_h2": "备份",
+    "backups_p": "设置、主题、你的个人词典以及你导入的任何词典包，会像其他应用的设置一样包含在你的 iPhone 和 iPad 备份中。可选下载的语言包不会纳入备份，因为你可以随时从 Apple 重新下载。除非你开启<strong>包含在设备备份中</strong>，否则已学词汇、词对和最近使用的表情符号不会进入备份。iCloud 云备份仅在开启“高级数据保护”时才是端到端加密的，否则密钥由 Apple 持有。请仅在备份已开启端到端加密时再启用该选项。",
+    "control_h2": "你的控制权",
+    "control_p": "你可以在应用内或键盘设置中查看、关闭并删除 Cursive 已学习的内容。删除应用会移除它在设备上存储的一切数据。",
+    "children_h2": "儿童",
+    "children_p": "Cursive 不收集包括儿童在内的任何人的任何信息。",
+    "changes_h2": "变更",
+    "changes_p": "如果本政策发生变更，新版本将在本页面发布并更新日期。我们从未计划收集任何数据。",
+    "contact_h2": "联系我们"
+  },
+  "support": {
+    "title": "Cursive 支持 — Accent Research",
+    "description": "Cursive Swipe Keyboard 在 iPhone 和 iPad 上的设置步骤、常见问题与支持渠道。",
+    "h1": "支持",
+    "intro": "如对 Cursive 有任何疑问、问题或建议，请发邮件至 <a href=\"mailto:support@accentresearch.dev\">support@accentresearch.dev</a>，或在 <a href=\"https://github.com/accent-research/cursive/issues\">GitHub 提交 issue</a>。来信时请附上你的设备型号和 iOS 版本。",
+    "setup_h2": "设置键盘",
+    "setup_steps": [
+      "在 Cursive 应用中，轻点<strong>在“设置 → 键盘”中打开 Cursive</strong> 并开启 <strong>Cursive</strong>（或前往<strong>设置 → 通用 → 键盘 → 键盘 → 添加新键盘…</strong>，然后选择 <strong>Cursive</strong>）。",
+      "在任意输入框中长按地球键，然后选择 Cursive。"
+    ],
+    "setup_p": "Cursive 不需要“完全访问”，iOS 也不会为它显示该开关。",
+    "faq_h2": "常见问题",
+    "q1": "<strong>为什么有些输入框里会出现 Apple 自带键盘？</strong> iOS 在密码和电话号码输入框中始终使用系统自带键盘。",
+    "q2": "<strong>如何删除 Cursive 已学习的内容？</strong> 在 Cursive 应用中打开<strong>学习 → 删除已学数据</strong>，或在键盘设置中使用<strong>删除所有已学数据</strong>。"
+  },
+  "hydroponics": {
+    "title": "水培控制 — Accent Research",
+    "description": "一套运行在农场本地网络上的自动化水培控制系统。",
+    "h1": "水培控制",
+    "lead": "一套面向水培种植的自动化控制系统，运行在农场本地网络上，无需任何云服务。",
+    "p1": "它会从每个种植区采集水样，计算所需成分，并按需定量投加营养液和 pH 调节剂，使水质回归目标值；同时维持各储液槽液位，并控制各区域的风扇、通风口和照明。操作人员可在农场网络上的任意电脑、平板或手机浏览器中监控和调整所有参数。",
+    "status": "目前正在开发中，计划在商业农场开展实地测试。",
+    "does_h2": "它的功能",
+    "does_items": [
+      "<strong>营养液：</strong>从每个种植区抽取水样至中央采样槽，测量 pH、电导率、温度和溶解氧，并依次投加各浓缩液。A 液与 B 液在进入种植区前保持分离，避免钙离子沉淀。",
+      "<strong>水路：</strong>将中央水箱及各区储液槽维持在设定液位，并设置死区以防阀门频繁抖动。所有阀门均为常闭设计，即使发生断电或断网，系统也会保持关闭，避免溢水或排空。",
+      "<strong>环境：</strong>监测每个种植区的温度、湿度、CO₂ 和光照，并由控制器按计划调度风扇、通风口和补光灯。",
+      "<strong>种植模式：</strong>可按种植区选择 NFT（营养液膜技术）、深水培（静水与循环）、潮汐式和荷兰桶，另设育苗区以提供更温和的水流和更低的营养液目标浓度。",
+      "<strong>卫生：</strong>在切换种植区时用水和空气冲洗加药管线；在换茬期间按独立化学步骤对种植区进行消毒，各步骤之间均以清水冲洗。"
+    ],
+    "built_h2": "系统架构",
+    "built_items": [
+      "采用运行 Home Assistant（广受使用的开源自动化平台）的 Raspberry Pi 4 作为中央控制器。",
+      "传感器、阀门、水泵和灯具通过 Zigbee 无线 Mesh 网络互联，厂房无需新增信号布线。",
+      "在市售部件无法满足需求的环节采用自研传感器，例如用于分辨 3/8″ 管路内是水还是空气的非接触电容式传感器，以确认每次加药与冲洗均已到位。"
+    ]
+  },
+  "privacy": {
+    "title": "隐私 — Accent Research",
+    "description": "Accent Research 及本网站的隐私说明。",
+    "h1": "隐私",
+    "apps_p": "<strong>我们的应用：</strong>请参阅 <a href=\"/cursive/privacy/\">Cursive 隐私政策</a>。Cursive 不收集任何数据。",
+    "site_h2": "本网站",
+    "site_p1": "本网站为纯静态页面：无分析、无跟踪，也没有我们自己的脚本或 Cookie。网站托管于 Cloudflare，后者会处理 IP 地址等标准请求信息以传输和保护站点；我们不会利用这些信息来识别或跟踪访客。",
+    "site_p2": "作为站点运营与防护的一部分，Cloudflare：",
+    "site_items": [
+      "可能会要求流量看似自动化的访客完成验证检查，随后设置一个 Cookie（<code>cf_clearance</code>）以记录已通过验证。",
+      "会请求浏览器将连接本网站失败的情况报告给 Cloudflare，以便排查网络问题。正常访问不会被上报。",
+      "在部分页面加载时，会请求浏览器报告页面运行了哪些脚本以及对应页面地址，以便发现异常脚本。这些报告发送给 Cloudflare，不会改变页面行为。"
+    ],
+    "email_h2": "电子邮件",
+    "email_p": "如果你向我们发送邮件，我们仅会将你的邮件内容和地址用于回复你。",
+    "contact_h2": "联系我们"
+  }
+}

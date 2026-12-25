@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generates localized static HTML pages and multilingual sitemap.xml for accentresearch.dev.
 
-Pure Python 3 standard library. Reads `scripts/i18n/<locale>.json` for all 13 locales matching
+Pure Python 3 standard library. Reads `scripts/i18n/<locale>.json` for all 15 locales matching
 Cursive's UI localizations and writes static HTML pages into `public/` with zero JavaScript,
 zero external assets, exact `html-validate` void-element formatting, RTL support for Arabic,
 canonical links, and full `hreflang` alternates.
@@ -32,6 +32,8 @@ LOCALES: list[tuple[str, str, str]] = [
     ("ru", "Русский", "ltr"),
     ("tr", "Türkçe", "ltr"),
     ("uk", "Українська", "ltr"),
+    ("zh-Hans", "简体中文", "ltr"),
+    ("zh-Hant", "繁體中文", "ltr"),
 ]
 NATIVE_BY_CODE = {code: native for code, native, _ in LOCALES}
 DIR_BY_CODE = {code: direction for code, _, direction in LOCALES}
@@ -54,7 +56,7 @@ def esc(text: str) -> str:
 
 
 def locale_prefix(lang: str) -> str:
-    return "" if lang == "en" else f"/{lang}"
+    return "" if lang == "en" else f"/{lang.lower()}"
 
 
 def page_path(lang: str, rel_dir: str) -> str:
@@ -75,7 +77,7 @@ def localize_html_links(fragment: str, lang: str) -> str:
     def _replace(match: re.Match[str]) -> str:
         target, anchor = match.group(1), match.group(2) or ""
         if target in INTERNAL_PAGE_PATHS:
-            return f'href="/{lang}{target}{anchor}"'
+            return f'href="{locale_prefix(lang)}{target}{anchor}"'
         return match.group(0)
 
     return HREF_RE.sub(_replace, fragment)

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水耕控制 — Accent Research</title>
+<meta name="description" content="運作於農場自有網路上的自動化水耕控制系統。">
+<link rel="canonical" href="https://accentresearch.dev/zh-hant/hydroponics/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/hydroponics/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/hydroponics/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/hydroponics/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/hydroponics/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/hydroponics/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/hydroponics/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/hydroponics/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/hydroponics/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/hydroponics/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/hydroponics/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/hydroponics/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/hydroponics/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/hydroponics/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/hydroponics/">
+<link rel="alternate" hreflang="zh-Hans" href="https://accentresearch.dev/zh-hans/hydroponics/">
+<link rel="alternate" hreflang="zh-Hant" href="https://accentresearch.dev/zh-hant/hydroponics/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/zh-hant/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/zh-hant/hydroponics/">水耕</a><a href="/zh-hant/cursive/">Cursive</a><a href="/zh-hant/support/">支援</a><a href="/zh-hant/privacy/">隱私</a></nav>
+  <details class="lang-picker"><summary><svg class="lang-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>繁體中文</summary><div class="lang-menu"><a href="/hydroponics/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/hydroponics/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/hydroponics/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/hydroponics/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/hydroponics/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/it/hydroponics/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ko/hydroponics/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/hydroponics/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/hydroponics/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/hydroponics/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/hydroponics/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/hydroponics/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/hydroponics/" hreflang="uk" lang="uk" dir="ltr">Українська</a><a href="/zh-hans/hydroponics/" hreflang="zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a><a href="/zh-hant/hydroponics/" hreflang="zh-Hant" lang="zh-Hant" dir="ltr" aria-current="page">繁體中文</a></div></details>
+</header>
+<main>
+<h1>水耕控制</h1>
+<p class="lead">一套專為水耕栽培設計的自動化控制系統，運作於農場自身的網路上，無需雲端服務。</p>
+<p>系統會對每個栽培區的水質進行取樣，計算所需成分，並注入養液與 pH 調整劑以恢復目標數值。它能將儲水槽維持在設定水位，並控制各栽培區的風扇、通風口與燈光。操作人員可透過農場網路上任何電腦、平板或手機的網頁瀏覽器，隨時監控並調整所有參數。</p>
+<p class="status">目前開發中，並計畫在商業農場進行實地測試。</p>
+
+<h2>系統功能</h2>
+<ul>
+  <li><strong>養液：</strong>從各區抽取水樣至中央取樣槽，量測 pH 值、電導度、溫度與溶氧量，再依序注入各項濃縮液。A 劑與 B 劑在抵達栽培區前會保持分離，避免鈣沉澱。</li>
+  <li><strong>水循環：</strong>將中央水箱與各區儲水槽維持在設定水位，並設有死區（deadband）以避免閥門頻繁啟閉。所有閥門皆為常閉（normally closed）設計，萬一發生停電或網路中斷，系統會保持關閉，不致淹水或排空。</li>
+  <li><strong>環境：</strong>監控各栽培區的溫度、濕度、CO₂ 與光照，並依控制器排程驅動風扇、通風口與生長燈。</li>
+  <li><strong>栽培模式：</strong>各區可個別選用 NFT、深水耕作（靜水與流動）、潮汐灌溉與荷蘭桶，另設有水流更柔和、養液目標值較低的育苗區。</li>
+  <li><strong>衛生：</strong>切換區域時會以清水與空氣沖洗加藥管路；更換作物時，則會以獨立的化學殺菌步驟進行消毒，每一步驟之間均會以清水沖洗。</li>
+</ul>
+
+<h2>系統架構</h2>
+<ul>
+  <li>以執行開源自動化平台 Home Assistant 的 Raspberry Pi 4 作為中央控制器。</li>
+  <li>感測器、閥門、幫浦與燈光皆透過 Zigbee 無線網狀網路連線，場地無需重新佈設訊號線。</li>
+  <li>針對市售零件不足之處自行開發感測器，例如可辨識 3/8″ 管路內部是水還是空氣的非接觸式電容感測器，用來確認每次加藥與沖洗皆已確實送達。</li>
+</ul>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>
