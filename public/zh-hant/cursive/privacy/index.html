@@ -43,7 +43,7 @@
 <p class="lead"><strong>Cursive 不收集任何資料。</strong>你輸入的任何內容，以及你如何使用此 App 的任何資訊，都不會傳送給我們或任何其他人。</p>
 
 <h2>無網路存取</h2>
-<p>Cursive 鍵盤絕不會要求<strong>完整取用權</strong>，因此 iOS 會阻止它使用網路。Cursive App 不含任何自訂網路程式碼：沒有分析、沒有當機回報、沒有廣告、沒有追蹤、沒有第三方 SDK，也沒有自訂伺服器。英文（<code>en-US</code>）與核心模型已內建於 App 中；App 唯一的網路活動，是你在<strong>設定 → 語言</strong>中明確點一下<strong>下載</strong>時，依需求選用下載由 Apple 託管的語言套件。Cursive 的原始碼——包含禁止一般網路連線 API 的建置檢查——已以 Apache License 2.0 授權開源於 <a href="https://github.com/accent-research/cursive">GitHub</a>。</p>
+<p>Cursive 鍵盤絕不會要求<strong>完整取用權</strong>，因此 iOS 會阻止它使用網路。Cursive App 不含任何自訂網路程式碼：沒有分析、沒有當機回報、沒有廣告、沒有追蹤、沒有第三方 SDK，也沒有自訂伺服器。英文（<code>en-US</code>）與核心模型已內建於 App 中；App 唯一的網路活動，是在首次啟動時下載一次符合你裝置語言、由 Apple 託管的語言套件（若有提供且尚未選取），在已安裝選用語言套件時向 Apple 檢查更新，以及當你在<strong>設定 → 語言</strong>中點一下<strong>下載</strong>、<strong>更新</strong>或<strong>全部更新</strong>時下載額外套件或更新。Cursive 的原始碼——包含禁止一般網路連線 API 的建置檢查——已以 Apache License 2.0 授權開源於 <a href="https://github.com/accent-research/cursive">GitHub</a>。</p>
 <p>在密碼欄位中，iOS 會使用自己的系統鍵盤，因此 Cursive 永遠不會看到密碼內容。</p>
 
 <h2>留在你裝置上的資料</h2>
@@ -51,7 +51,7 @@
   <li>你在 App 中選擇的<strong>設定與主題</strong>。</li>
   <li><strong>個人辭典</strong>：你自己新增或匯入的字詞。</li>
   <li><strong>辭典套件</strong>：你從「檔案」匯入並在 App 內編譯供鍵盤讀取的字詞清單。</li>
-  <li><strong>語言套件</strong>：你選擇在<strong>設定 → 語言</strong>中依需求向 Apple 下載的靜態辭典與語境檔案（排除於備份之外；不含任何輸入內容或個人資訊）。</li>
+  <li><strong>語言套件</strong>：由 Apple 託管的靜態辭典與語境檔案（如果你的裝置語言符合選用套件，會在首次啟動時下載一次；或當你在<strong>設定 → 語言</strong>中點一下<strong>下載</strong>、<strong>更新</strong>或<strong>全部更新</strong>時下載；排除於備份之外；不含任何輸入內容或個人資訊）。</li>
   <li><strong>已學習字詞</strong>（預設開啟，可關閉）：你完成輸入的字詞及其使用頻率，絕不儲存句子。選用的<strong>詞組搭配</strong>（預設關閉）只會記錄哪個字詞緊接在哪個字詞之後，絕不超過兩個字詞。在隱私模式或 App 標記為敏感的欄位（如密碼、驗證碼、卡號、電子郵件地址與網址）中，不會學習任何內容。</li>
   <li>你在鍵盤中選擇過的<strong>最近使用的表情符號</strong>。</li>
 </ul>

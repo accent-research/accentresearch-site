@@ -43,7 +43,7 @@
 <p class="lead"><strong>Cursive collects no data.</strong> Nothing you type, and nothing about how you use the app, is sent to us or to anyone else.</p>
 
 <h2>No network access</h2>
-<p>The Cursive keyboard never asks for <strong>Full Access</strong>, so iOS prevents it from using the network. The Cursive app contains no custom networking code: no analytics, no crash reporting, no ads, no tracking, no third-party SDKs, and no custom servers. English (<code>en-US</code>) and the core models are built into the app; the app’s only network activity is optional, strictly on-demand downloads of Apple-hosted language packs when you explicitly tap <strong>Download</strong> in <strong>Settings → Languages</strong>. Cursive’s source code — including the build check that forbids general networking APIs — is open under the Apache License 2.0 on <a href="https://github.com/accent-research/cursive">GitHub</a>.</p>
+<p>The Cursive keyboard never asks for <strong>Full Access</strong>, so iOS prevents it from using the network. The Cursive app contains no custom networking code: no analytics, no crash reporting, no ads, no tracking, no third-party SDKs, and no custom servers. English (<code>en-US</code>) and the core models are built into the app; the app’s only network activity is downloading your device’s matching Apple-hosted language pack once on first launch (if available and not already chosen), checking Apple for updates when optional language packs are installed, and downloading additional packs or updates when you tap <strong>Download</strong>, <strong>Update</strong>, or <strong>Update all</strong> in <strong>Settings → Languages</strong>. Cursive’s source code — including the build check that forbids general networking APIs — is open under the Apache License 2.0 on <a href="https://github.com/accent-research/cursive">GitHub</a>.</p>
 <p>In password fields iOS uses its own keyboard, so Cursive never sees them.</p>
 
 <h2>What stays on your device</h2>
@@ -51,7 +51,7 @@
   <li><strong>Settings and themes</strong> you choose in the app.</li>
   <li><strong>Your personal dictionary</strong>: words you add or import yourself.</li>
   <li><strong>Dictionary packs</strong>: word lists you import from Files and compile in the app for the keyboard to read.</li>
-  <li><strong>Language packs</strong>: static dictionary and context files you choose to download on demand from Apple in <strong>Settings → Languages</strong> (excluded from backups; nothing typed or personal).</li>
+  <li><strong>Language packs</strong>: static Apple-hosted dictionary and context files (downloaded once on first launch if your device language matches an optional pack, or when you tap <strong>Download</strong>, <strong>Update</strong>, or <strong>Update all</strong> in <strong>Settings → Languages</strong>; excluded from backups; nothing typed or personal).</li>
   <li><strong>Learned words</strong> (on by default, can be turned off): words you finish typing and how often you use them, never sentences. Optional <strong>word pairs</strong> (off by default) keep which word you used right after which, never more than two words together. Nothing is learned in private mode or in fields an app marks as sensitive, such as passwords, codes, card numbers, email addresses and web addresses.</li>
   <li><strong>Recent emoji</strong> you picked in the keyboard.</li>
 </ul>

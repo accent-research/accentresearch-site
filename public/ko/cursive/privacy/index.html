@@ -43,7 +43,7 @@
 <p class="lead"><strong>Cursive는 어떤 데이터도 수집하지 않습니다.</strong> 사용자가 입력하는 내용이나 앱 사용 방식에 관한 어떠한 정보도 당사나 제3자에게 전송되지 않습니다.</p>
 
 <h2>네트워크 접근 없음</h2>
-<p>Cursive 키보드는 절대 <strong>전체 접근</strong>을 요청하지 않으므로 iOS가 네트워크 사용을 원천 차단합니다. Cursive 앱에도 분석, 충돌 보고, 광고, 추적, 서드파티 SDK, 자체 서버 등 어떠한 맞춤형 네트워킹 코드도 없습니다. 영어(<code>en-US</code>)와 핵심 모델은 앱에 내장되어 있으며, 앱의 유일한 네트워크 활동은 사용자가 <strong>설정 → 언어</strong>에서 명시적으로 <strong>다운로드</strong>를 탭할 때 Apple 호스팅 언어 팩을 요청 시에만 선택적으로 내려받는 것입니다. 일반 네트워킹 API 사용을 금지하는 빌드 검사를 포함한 Cursive의 소스 코드는 <a href="https://github.com/accent-research/cursive">GitHub</a>에 Apache 2.0 라이선스로 공개되어 있습니다.</p>
+<p>Cursive 키보드는 절대 <strong>전체 접근</strong>을 요청하지 않으므로 iOS가 네트워크 사용을 원천 차단합니다. Cursive 앱에도 분석, 충돌 보고, 광고, 추적, 서드파티 SDK, 자체 서버 등 어떠한 맞춤형 네트워킹 코드도 없습니다. 영어(<code>en-US</code>)와 핵심 모델은 앱에 내장되어 있으며, 앱의 유일한 네트워크 활동은 첫 실행 시 기기 언어에 맞는 Apple 호스팅 언어 팩을 한 번 내려받고(사용 가능하고 아직 선택하지 않은 경우), 선택적 언어 팩이 설치되어 있을 때 Apple에서 업데이트를 확인하며, <strong>설정 → 언어</strong>에서 <strong>다운로드</strong>, <strong>업데이트</strong> 또는 <strong>모두 업데이트</strong>를 탭할 때 추가 팩이나 업데이트를 내려받는 것입니다. 일반 네트워킹 API 사용을 금지하는 빌드 검사를 포함한 Cursive의 소스 코드는 <a href="https://github.com/accent-research/cursive">GitHub</a>에 Apache 2.0 라이선스로 공개되어 있습니다.</p>
 <p>비밀번호 입력 필드에서는 iOS가 자체 키보드를 사용하므로 Cursive는 이를 전혀 볼 수 없습니다.</p>
 
 <h2>기기에 남는 항목</h2>
@@ -51,7 +51,7 @@
   <li>앱에서 선택한 <strong>설정 및 테마</strong>.</li>
   <li><strong>개인 사전</strong>: 사용자가 직접 추가하거나 가져온 단어.</li>
   <li><strong>사전 팩</strong>: 파일 앱에서 가져와 키보드가 읽을 수 있도록 앱 내에서 컴파일한 단어 목록.</li>
-  <li><strong>언어 팩</strong>: <strong>설정 → 언어</strong>에서 요청 시 Apple로부터 다운로드하기로 선택한 정적 사전 및 문맥 파일(백업에서 제외되며 입력 내용이나 개인 정보는 포함되지 않음).</li>
+  <li><strong>언어 팩</strong>: Apple이 호스팅하는 정적 사전 및 문맥 파일(기기 언어가 선택적 언어 팩과 일치하면 첫 실행 시 한 번 다운로드되며, <strong>설정 → 언어</strong>에서 <strong>다운로드</strong>, <strong>업데이트</strong> 또는 <strong>모두 업데이트</strong>를 탭할 때도 다운로드됨. 백업에서 제외되며 입력 내용이나 개인 정보는 포함되지 않음).</li>
   <li><strong>학습된 단어</strong>(기본 켜짐, 끌 수 있음): 입력을 마친 단어와 사용 빈도(문장은 절대 저장하지 않음). 선택적 <strong>단어 쌍</strong>(기본 꺼짐)은 어떤 단어 바로 뒤에 어떤 단어를 썼는지만 기록하며 두 단어를 초과해 저장하지 않습니다. 프라이빗 모드이거나 비밀번호, 인증 코드, 카드 번호, 이메일 주소, 웹 주소처럼 앱이 민감 필드로 표시한 입력창에서는 아무것도 학습하지 않습니다.</li>
   <li>키보드에서 선택한 <strong>최근 이모지</strong>.</li>
 </ul>

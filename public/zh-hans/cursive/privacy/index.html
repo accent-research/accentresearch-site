@@ -43,7 +43,7 @@
 <p class="lead"><strong>Cursive 不收集任何数据。</strong>你输入的内容以及你如何使用本应用的任何信息，都不会发送给我们或其他任何人。</p>
 
 <h2>无网络访问</h2>
-<p>Cursive 键盘从不请求<strong>完全访问</strong>，因此 iOS 会阻止它使用网络。Cursive 应用也不包含任何自定义网络代码：无分析、无崩溃报告、无广告、无跟踪、无第三方 SDK，也无自建服务器。英语（<code>en-US</code>）及核心模型均内置在应用中；应用唯一的网络活动，仅发生在你在<strong>设置 → 语言</strong>中明确轻点<strong>下载</strong>时，按需下载由 Apple 托管的语言包。Cursive 的源代码——包括禁止通用网络 API 的构建检查——已在 <a href="https://github.com/accent-research/cursive">GitHub</a> 上以 Apache License 2.0 协议开源。</p>
+<p>Cursive 键盘从不请求<strong>完全访问</strong>，因此 iOS 会阻止它使用网络。Cursive 应用也不包含任何自定义网络代码：无分析、无崩溃报告、无广告、无跟踪、无第三方 SDK，也无自建服务器。英语（<code>en-US</code>）及核心模型均内置在应用中；应用唯一的网络活动，仅限于在首次启动时下载一次与设备语言匹配的、由 Apple 托管的语言包（如有提供且尚未选择），在已安装可选语言包时向 Apple 检查更新，以及你在<strong>设置 → 语言</strong>中轻点<strong>下载</strong>、<strong>更新</strong>或<strong>全部更新</strong>时下载其他语言包或更新。Cursive 的源代码——包括禁止通用网络 API 的构建检查——已在 <a href="https://github.com/accent-research/cursive">GitHub</a> 上以 Apache License 2.0 协议开源。</p>
 <p>在密码输入框中，iOS 会使用系统自带键盘，Cursive 永远无法看到其中的内容。</p>
 
 <h2>哪些内容会留在你的设备上</h2>
@@ -51,7 +51,7 @@
   <li>你在应用中选择的<strong>设置与主题</strong>。</li>
   <li><strong>你的个人词典</strong>：你自己添加或导入的词汇。</li>
   <li><strong>词典包</strong>：你从“文件”导入并在应用内编译、供键盘读取的词表。</li>
-  <li><strong>语言包</strong>：你选择在<strong>设置 → 语言</strong>中从 Apple 按需下载的静态词典和上下文文件（不纳入备份；不含任何输入内容或个人信息）。</li>
+  <li><strong>语言包</strong>：由 Apple 托管的静态词典和上下文文件（如果你的设备语言与可选语言包匹配，则在首次启动时下载一次；或当你在<strong>设置 → 语言</strong>中轻点<strong>下载</strong>、<strong>更新</strong>或<strong>全部更新</strong>时下载；不纳入备份；不含任何输入内容或个人信息）。</li>
   <li><strong>已学词汇</strong>（默认开启，可关闭）：你输入完成的单词及其使用频率，绝不记录句子。可选的<strong>词对</strong>（默认关闭）仅记录哪个词紧跟在哪个词之后，绝不超过两个词的组合。在隐私模式下，或任何被应用标记为敏感的输入框（如密码、验证码、卡号、电子邮箱和网址）中，都不会进行任何学习。</li>
   <li>你在键盘中选择过的<strong>最近使用的表情符号</strong>。</li>
 </ul>
