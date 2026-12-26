@@ -344,6 +344,10 @@ def check_wrangler(errors: list[str]) -> None:
         return
     cleaned = re.sub(r"//.*", "", wrangler_path.read_text(encoding="utf-8"))
     data = json.loads(cleaned)
+    if data.get("main") != "./src/index.js":
+        errors.append("wrangler.jsonc: main must be './src/index.js'")
+    if not (ROOT / "src" / "index.js").is_file():
+        errors.append("missing edge locale router src/index.js")
     if data.get("workers_dev") is not False:
         errors.append("wrangler.jsonc: workers_dev must be false")
     if data.get("preview_urls") is not False:
@@ -351,8 +355,23 @@ def check_wrangler(errors: list[str]) -> None:
     assets = data.get("assets", {})
     if assets.get("directory") != "./public":
         errors.append("wrangler.jsonc: assets.directory must be './public'")
+    if assets.get("binding") != "ASSETS":
+        errors.append("wrangler.jsonc: assets.binding must be 'ASSETS'")
     if assets.get("not_found_handling") != "404-page":
         errors.append("wrangler.jsonc: assets.not_found_handling must be '404-page'")
+    required_routes = {
+        "/",
+        "/cursive/",
+        "/cursive/details/",
+        "/cursive/privacy/",
+        "/support/",
+        "/hydroponics/",
+        "/privacy/",
+    }
+    configured_routes = set(assets.get("run_worker_first", []))
+    missing_routes = sorted(required_routes - configured_routes)
+    if missing_routes:
+        errors.append(f"wrangler.jsonc: assets.run_worker_first missing {missing_routes}")
 
 
 def check_hygiene(errors: list[str]) -> None:
