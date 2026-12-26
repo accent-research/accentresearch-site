@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursive Swipe Keyboard — คีย์บอร์ด iOS ส่วนตัว ไม่เซ็นเซอร์</title>
+<meta name="description" content="Cursive คือคีย์บอร์ดปัดและแตะพิมพ์แบบออฟไลน์ ส่วนตัว และไม่เซ็นเซอร์สำหรับ iPhone และ iPad ทำงานได้โดยไม่ต้องเปิด Full Access ไม่มีเทเลเมทรี และเป็นโอเพนซอร์ส">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="Cursive Swipe Keyboard — คีย์บอร์ด iOS ส่วนตัว ไม่เซ็นเซอร์">
+<meta property="og:description" content="ระบบจดจำการปัดด้วย Core ML บนอุปกรณ์ และระบบแก้คำผิดอัตโนมัติแบบ noisy-channel ที่ผู้ใช้ควบคุมได้เอง พิมพ์ได้ตรงตามที่คุณต้องการ ทำงานโดยไม่ต้องเปิด Full Access — ไม่เชื่อมต่อเครือข่าย ไม่มีเทเลเมทรี เป็นโอเพนซอร์ส">
+<meta property="og:url" content="https://accentresearch.dev/th/cursive/">
+<meta property="og:image" content="https://accentresearch.dev/cursive/media/swiping-dark.webp">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="1304">
+<meta property="og:image:alt" content="การปัดพิมพ์คำใน Cursive Swipe Keyboard บน iPhone ในโหมดมืด">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "Cursive Swipe Keyboard",
+      "alternateName": "Cursive",
+      "url": "https://accentresearch.dev/th/cursive/",
+      "inLanguage": "th",
+      "downloadUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
+      "installUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
+      "operatingSystem": "iOS 26.0 หรือใหม่กว่า, iPadOS 26.0 หรือใหม่กว่า",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "1.2",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "isAccessibleForFree": false,
+      "image": "https://accentresearch.dev/cursive/media/swiping-dark.webp",
+      "description": "Cursive คือคีย์บอร์ดปัดและแตะพิมพ์แบบออฟไลน์ ส่วนตัว และไม่เซ็นเซอร์สำหรับ iPhone และ iPad ทำงานได้โดยไม่ต้องเปิด Full Access ไม่มีเทเลเมทรี และเป็นโอเพนซอร์ส",
+      "author": {
+        "@type": "Organization",
+        "name": "Accent Research LLC",
+        "url": "https://accentresearch.dev/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "2.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://apps.apple.com/app/cursive-swipe/id6834829912"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "th",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Cursive ต้องเปิด Full Access บน iPhone หรือ iPad หรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่จำเป็น Cursive ตั้งค่า RequestsOpenAccess เป็น NO ระบบ iOS จึงบล็อกส่วนขยายคีย์บอร์ดไม่ให้ใช้เครือข่ายโดยตรง และไม่แม้แต่จะแสดงสวิตช์ Allow Full Access ในการตั้งค่า"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cursive เซ็นเซอร์คำสบถหรือบล็อกวลีขณะปัดพิมพ์หรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่ พจนานุกรมในตัวกว่า ~173,000 คำเปิดให้ปัดพิมพ์ได้ทุกคำตามความถี่จริง รวมถึงคำสแลงและคำสบถ โดยไม่มีรายการบล็อกคำปัดหรือวลีที่ซ่อนไว้ คำเหยียดจะแพ้ในกรณีที่ก้ำกึ่งโดยค่าเริ่มต้นเพื่อป้องกันการปัดพลาดโดนปุ่มข้างเคียง และคุณสามารถสลับเป็นไม่กรอง ลดอันดับคำหยาบ หรือเลือกแนะนำน้อยลงและปิดคำใดคำหนึ่งได้ตลอดเวลา"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ระบบแก้คำผิดอัตโนมัติของ Cursive หลีกเลี่ยงการเปลี่ยนความหมายของคุณได้อย่างไร?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "การแก้คำอัตโนมัติเปิดเป็นค่าเริ่มต้นในระดับสมดุล และผู้ใช้ควบคุมได้เต็มที่ (ระมัดระวัง สมดุล กระตือรือร้น หรือปิด) โมเดล noisy-channel จะชั่งน้ำหนักตำแหน่งการแตะแบบ 2 มิติและการปรับเทียบการสัมผัสในหน่วยความจำของเซสชันเทียบกับบริบทประโยคก่อนหน้าสูงสุด 16 คำ สามารถแก้ไขคำก่อนหน้าย้อนหลังได้สองจังหวะเมื่อช่วยให้ชัดเจนขึ้น และจะหยุดแก้คำนั้นถาวรเมื่อคุณเลิกทำด้วยการกด Backspace เพียงครั้งเดียว"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cursive เป็นแบบสมัครสมาชิกหรือซื้อครั้งเดียว?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cursive เป็นการซื้อครั้งเดียวราคา $2.99 USD บน Apple App Store ไม่มีการสมัครสมาชิก ไม่มีโฆษณา ไม่ต้องมีบัญชี และไม่มีการซื้อภายในแอป โดยซอร์สโค้ดเปิดเผยภายใต้ Apache License 2.0 บน GitHub"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="canonical" href="https://accentresearch.dev/th/cursive/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/">
+<link rel="alternate" hreflang="hi" href="https://accentresearch.dev/hi/cursive/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/">
+<link rel="alternate" hreflang="ja" href="https://accentresearch.dev/ja/cursive/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/">
+<link rel="alternate" hreflang="th" href="https://accentresearch.dev/th/cursive/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/">
+<link rel="alternate" hreflang="zh-Hans" href="https://accentresearch.dev/zh-hans/cursive/">
+<link rel="alternate" hreflang="zh-Hant" href="https://accentresearch.dev/zh-hant/cursive/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/th/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/th/hydroponics/">ไฮโดรโปนิกส์</a><a href="/th/cursive/">Cursive</a><a href="/th/support/">ฝ่ายสนับสนุน</a><a href="/th/privacy/">ความเป็นส่วนตัว</a></nav>
+  <details class="lang-picker"><summary><svg class="lang-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>ไทย</summary><div class="lang-menu"><a href="/cursive/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/cursive/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/hi/cursive/" hreflang="hi" lang="hi" dir="ltr">हिन्दी</a><a href="/it/cursive/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ja/cursive/" hreflang="ja" lang="ja" dir="ltr">日本語</a><a href="/ko/cursive/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/th/cursive/" hreflang="th" lang="th" dir="ltr" aria-current="page">ไทย</a><a href="/tr/cursive/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/" hreflang="uk" lang="uk" dir="ltr">Українська</a><a href="/zh-hans/cursive/" hreflang="zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a><a href="/zh-hant/cursive/" hreflang="zh-Hant" lang="zh-Hant" dir="ltr">繁體中文</a></div></details>
+</header>
+<main>
+<h1 class="app"><img src="/cursive/media/icon.svg" alt="" width="76" height="76">Cursive</h1>
+<p class="lead">คีย์บอร์ดปัดพิมพ์ส่วนตัวและไม่เซ็นเซอร์สำหรับ iPhone และ iPad ที่เก็บสิ่งที่คุณพิมพ์ไว้บนอุปกรณ์ของคุณ</p>
+<p>Cursive ทำงานได้โดยปิด Full Access ไว้ ระบบ iOS จึงบล็อกการเข้าถึงเครือข่ายโดยตรง และตัวแอปไม่มีระบบวิเคราะห์ โฆษณา การติดตาม หรือเซิร์ฟเวอร์ภายนอกใดๆ (ชุดภาษาเพิ่มเติมแบบเลือกติดตั้งได้โฮสต์โดย Apple และดาวน์โหลดเฉพาะเมื่อคุณสั่งเท่านั้นใน <strong>การตั้งค่า → ภาษา</strong>) ทุกคำในพจนานุกรมยังคงความถี่ตามการใช้งานจริงโดยไม่มี <a href="https://swipeblocked.com">รายการบล็อกคำปัดหรือวลีที่ซ่อนไว้</a> และไม่แอบเปลี่ยนความหมายที่คุณต้องการพิมพ์ การเรียนรู้คำเป็นตัวเลือกเสริมที่มองเห็นได้ และล้างทิ้งได้ในแตะเดียว ดู <a href="/th/cursive/details/">รายละเอียดทางเทคนิค</a> เพื่อเรียนรู้วิธีทำงานของโมเดลบนอุปกรณ์และรายละเอียดขนาดแอป</p>
+<p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912"><strong>พร้อมใช้งานบน App Store</strong></a> สำหรับ iPhone และ iPad — ซื้อครั้งเดียว $2.99 ไม่มีการสมัครสมาชิก ไม่ต้องมีบัญชี ไม่ใช้คลาวด์ ไม่มีเทเลเมทรี <a href="https://github.com/accent-research/cursive">โอเพนซอร์สบน GitHub</a> (Apache 2.0)</p>
+
+<details class="section" id="how-to">
+<summary><h2>วิธีใช้งาน</h2></summary>
+<div class="section-body">
+<h3>เปิดใช้งานคีย์บอร์ด</h3>
+<p>เปิดแอป Cursive แตะ <strong>เปิด Cursive ในการตั้งค่า → แป้นพิมพ์</strong> แล้วเปิดสวิตช์ <strong>Cursive</strong> จากนั้นกดค้างที่ปุ่มลูกโลกในช่องข้อความใดก็ได้เพื่อสลับมาใช้งาน (ไม่จำเป็นต้องใช้และจะไม่แสดงสวิตช์ Full Access)</p>
+<h3>การปัดพิมพ์ ตัวพิมพ์ใหญ่ และทางลัด</h3>
+<p>ลากนิ้วผ่านตัวอักษรเพื่อปัดพิมพ์คำ (บนเลย์เอาต์แบบแยกส่วน หรือเมื่อเปิด <strong>ปุ่ม → การปัดด้วยสองนิ้วโป้ง</strong> คุณสามารถใช้ทั้งสองนิ้วโป้งปัดต่อกันให้เป็นคำเดียวได้ และแป้นตัวเลขก็ปัดได้เช่นกัน) หากต้องการพิมพ์ตัวแรกเป็นตัวพิมพ์ใหญ่ ให้ลากจากตัวอักษรแรกของคำขึ้นไปยังแถบคำแนะนำแล้วปัดต่อ — หรือยกนิ้วเหนือแถวบนสุดเพื่อพิมพ์ตัวพิมพ์ใหญ่เพียงตัวเดียว หากต้องการพิมพ์คำด้วย ALL CAPS ให้วนเหนือแถวบนสุด (หรือแตะขึ้นไปยังแถบคำแนะนำสองครั้ง) ก่อนปัดต่อ โดยคำแบบตัวพิมพ์เล็กจะยังคงแสดงอยู่ในแถบคำแนะนำ (ฝึกได้ใน <strong>ปัดขึ้นเพื่อเป็นตัวพิมพ์ใหญ่</strong>) กดค้างแล้วปล่อยที่ปุ่ม <code>Q</code>–<code>P</code> เพื่อพิมพ์ <code>1</code>–<code>0</code> หรือปุ่มอื่นสำหรับสัญลักษณ์และเครื่องหมายกำกับเสียง ลากที่แถบเว้นวรรคเพื่อเลื่อนเคอร์เซอร์ และใช้ปุ่มลัด <code>https://</code>, <code>www.</code> และ <code>.com</code>/<code>.org</code>/<code>.net</code> ในช่องที่อยู่เว็บไซต์</p>
+<h3>ปรับการแก้คำผิด การเลิกทำ และตัวกรองคำ</h3>
+<p>แตะ <strong>Backspace</strong> หนึ่งครั้งทันทีหลังระบบแก้คำอัตโนมัติ (หรือแตะคำเดิมของคุณในแถบคำแนะนำ) เพื่อคืนค่าคำเดิมและป้องกันการแก้คำนั้นตลอดเซสชัน กด <strong>Backspace</strong> ค้างไว้เพื่อลบต่อเนื่องจากจุดที่เริ่มแตะและเร่งความเร็วเป็นการลบทั้งคำ (<strong>ปุ่ม → ลบทั้งคำ</strong>) พร้อมปุ่ม <strong>เลิกทำ</strong> ในแถบคำแนะนำเมื่อยกนิ้ว การลากออกจาก <strong>Backspace</strong> ไปยังตัวอักษรสองตัวจะเปลี่ยนเป็นการปัดคำได้อย่างต่อเนื่อง ชื่อเฉพาะที่ชัดเจนและวลี 2–3 คำจะเปลี่ยนเป็นตัวพิมพ์ใหญ่อัตโนมัติอย่างเรียบร้อย และคำแนะนำขณะพิมพ์ยังเสนอคำเติมท้ายตามตระกูลคำแม้พิมพ์ผิดเล็กน้อย ปรับได้ที่ <strong>การพิมพ์ → การแก้ไข</strong> (<strong>ระมัดระวัง</strong>, <strong>สมดุล</strong>, <strong>กระตือรือร้น</strong> หรือปิด) และ <strong>การเรียนรู้ → คำไม่เหมาะสม</strong> (ค่าเริ่มต้นคือ <strong>ลดคำเหยียด</strong>, <strong>ลดคำเหยียดและคำหยาบ</strong> หรือ <strong>ไม่กรอง</strong>)</p>
+<h3>ภาษาและเลย์เอาต์</h3>
+<p>มีภาษาอังกฤษ (US) รวมมาแบบออฟไลน์แล้ว ใน <strong>การตั้งค่า → ภาษา</strong> คุณสามารถดาวน์โหลดชุดภาษาเพิ่มเติมที่โฮสต์โดย Apple เฉพาะเมื่อต้องการสำหรับ <strong>อังกฤษ (UK, แคนาดา, ออสเตรเลีย)</strong>, <strong>สเปน</strong>, <strong>ฝรั่งเศส (ฝรั่งเศส, แคนาดา)</strong>, <strong>เยอรมัน</strong>, <strong>โปรตุเกส</strong>, <strong>อิตาลี</strong>, <strong>ดัตช์</strong>, <strong>ตุรกี</strong>, <strong>โปแลนด์</strong>, <strong>สวีเดน</strong>, <strong>นอร์เวย์</strong>, <strong>เดนมาร์ก</strong>, <strong>ฟินแลนด์</strong>, <strong>เช็ก</strong>, <strong>สโลวัก</strong>, <strong>ฮังการี</strong>, <strong>โรมาเนีย</strong>, <strong>กาตาลัน</strong>, <strong>อินโดนีเซีย</strong>, <strong>เวียดนาม</strong> และ <strong>มาเลย์</strong> (24 ชุดภาษาเพิ่มเติม ไม่รวมอยู่ในข้อมูลสำรอง และไม่เคยดาวน์โหลดอัตโนมัติ) แต่ละภาษาจะแสดงเฉพาะเลย์เอาต์ประจำภูมิภาคและเลย์เอาต์ตามหลักสรีรศาสตร์ที่แท้จริง — รวม 21 แบบ ได้แก่ <strong>QWERTY (Ñ)</strong>, <strong>Türkçe Q</strong>, <strong>Türkçe F</strong>, <strong>QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)</strong>, <strong>QWERTZ</strong>, <strong>QWERTZ (ÄÖÜ)</strong>, <strong>AZERTY</strong> (มี <code>'</code>), <strong>BÉPO</strong>, <strong>Neo 2</strong>, <strong>Dvorak (DE)</strong>, <strong>Dvorak (Ñ)</strong> และ <strong>Nativo</strong> — พร้อมเครื่องหมายวรรคตอนตามแม่แบบของ Apple (<code>¿</code>/<code>¡</code> บน <code>123</code> และกดค้างที่ <code>V</code>/<code>B</code> บนเลย์เอาต์ตัวอักษรสเปน/กาตาลัน, โดเมน <code>.com</code> ที่แปลตามภาษา, และการสลับตัวพิมพ์ใหญ่-เล็กภาษาตุรกี <code>i</code>/<code>İ</code> และ <code>ı</code>/<code>I</code>) เมนูของแอปและคีย์บอร์ดแปลเป็น 7 ภาษาและเปลี่ยนตามภาษาที่ใช้งานอยู่โดยอัตโนมัติ (หากยังไม่มีคำแปลจะใช้ภาษาของอุปกรณ์แทน)</p>
+<h3>โหมดส่วนตัว</h3>
+<ul>
+  <li><strong>คืออะไร:</strong> หยุดการเรียนรู้คำและคู่คำชั่วคราว หยุดใช้คำที่เรียนรู้ในการจัดอันดับ ปิดการแก้คำอัตโนมัติ และซ่อนคำที่กำลังพิมพ์ คำเติมอัตโนมัติ คำทำนายคำถัดไป คำปัดที่เรียกคืน และปุ่มเลิกทำจากแถบคำแนะนำ แต่ <strong>พจนานุกรมส่วนตัว</strong> ยังคงทำงานตามปกติ ขณะเปิดใช้งานจะมีไอคอนดวงตาที่มีเส้นขีดทับแสดงข้างไอคอนเมนูแถบบน</li>
+  <li><strong>มีไว้ทำไม:</strong> แม้ว่า Cursive จะออฟไลน์โดยสมบูรณ์ (<code>RequestsOpenAccess = NO</code>) คุณอาจไม่ต้องการให้คำสำคัญ รหัส หรือบทสนทนาส่วนตัวถูกเพิ่มลงในรายการคำที่เรียนรู้บนเครื่อง หรือแสดงในแถบคำแนะนำที่คนใกล้ตัวอาจมองเห็นได้</li>
+  <li><strong>เปิดใช้งานเมื่อใด:</strong> เปิดขึ้น <strong>โดยอัตโนมัติ</strong> ในช่องข้อมูลที่ละเอียดอ่อน (รหัสผ่าน รหัสใช้ครั้งเดียว หมายเลขบัตรเครดิต ชื่อผู้ใช้ อีเมล URL ตัวเลข/โทรศัพท์ และช่องค้นหาเว็บ — โดย iOS จะใช้คีย์บอร์ดของระบบเองในช่องรหัสผ่านและเบอร์โทรศัพท์มาตรฐาน) คุณยังสามารถเปิดปิด <strong>ด้วยตนเอง</strong> ในเมนูแถบบนของคีย์บอร์ด ซึ่งจะเปิดค้างไว้ข้ามช่องข้อความจนกว่าคุณจะปิด — เหมาะสำหรับแอปรีโมทเดสก์ท็อป เทอร์มินัล หรือช่องข้อความที่แอปไม่ได้ระบุว่าละเอียดอ่อน</li>
+</ul>
+<h3>เมนูแถบบนของคีย์บอร์ด (ปุ่มแถบเลื่อน / แฮมเบอร์เกอร์)</h3>
+<p>อยู่ที่มุมขวาบนของคีย์บอร์ด (มุมซ้ายบนหากตั้งค่า <strong>ปุ่ม → มือ</strong> เป็น <strong>ซ้าย</strong>) แสดงเป็นเส้นแนวนอนสามเส้นแบบแถบเลื่อน</p>
+<ul>
+  <li><strong>ทำไมจึงแยกจากแอป Cursive:</strong> เนื่องจาก Cursive ทำงานโดยไม่มี Full Access (<code>RequestsOpenAccess = NO</code>) ระบบ iOS จึงแยกแซนด์บ็อกซ์ของส่วนขยายคีย์บอร์ดและแอป Cursive ออกจากกัน คีย์บอร์ดสามารถอ่านการตั้งค่าแอปและพจนานุกรมส่วนตัวของคุณได้ แต่ไม่สามารถเขียนกลับเข้าไปได้ — และตัวแอปก็ไม่สามารถดูรายการคำที่คีย์บอร์ดเรียนรู้ได้โดยตรง (ทำได้เพียงส่งคำสั่งล้างข้อมูลทั้งหมดผ่าน <strong>ลบข้อมูลที่เรียนรู้</strong> เท่านั้น)</li>
+  <li><strong>ควบคุมอะไรได้บ้าง:</strong> สลับภาษาที่ใช้งานผ่านเมนูแบบเลื่อนลง <strong>ภาษา</strong> (ทุกภาษาที่ติดตั้งไว้จะแสดงอัตโนมัติเมื่อมีมากกว่าหนึ่งภาษา) เปิด/ปิด <strong>โหมดส่วนตัว</strong> เปิด/ปิดโหมด <strong>มือเดียว</strong> บน iPhone (แนวตั้ง) หรือ <strong>แป้นพิมพ์แบบแยก</strong> บน iPad และโทรศัพท์จอใหญ่ที่กางออก (แทนที่การตั้งค่าแอปชั่วคราวจนกว่าคุณจะไปเปลี่ยนในแอป) ซ่อนคีย์บอร์ดบน iPhone และจัดการ <strong>คำที่เรียนรู้</strong> ที่เก็บไว้ในคีย์บอร์ด (ค้นหาด้วยปุ่มของคีย์บอร์ดเอง เรียง A–Z หรือตามการใช้งาน ลืมคำที่ <strong>ปัดพิมพ์ได้</strong> เลื่อนขั้นหรือลืมคำที่ <strong>ยังปัดพิมพ์ไม่ได้</strong> คืนค่าคำที่ <strong>แนะนำน้อยลง</strong> ตรวจดู <strong>คำที่ฉันเพิ่ม</strong> แล้วกด <strong>พิมพ์</strong> เพื่อนำเข้าพจนานุกรมส่วนตัวในแอป หรือ <strong>ลบข้อมูลที่เรียนรู้ทั้งหมด</strong> ในสองแตะ)</li>
+  <li><strong>สิ่งที่ไม่สามารถควบคุมหรือเข้าถึงได้:</strong> การตั้งค่าระดับแอป (ธีม เลย์เอาต์ตัวอักษร ระดับการแก้คำผิด การตั้งค่าคำไม่เหมาะสม การสั่นตอบสนอง ความสูงคีย์บอร์ด เปอร์เซ็นต์ความกว้างโหมดมือเดียว และสวิตช์การเรียนรู้) รวมถึง <strong>พจนานุกรมส่วนตัว</strong> และ <strong>ชุดพจนานุกรม</strong> — โปรดเปลี่ยนสิ่งเหล่านี้ใน <strong>แอป Cursive</strong></li>
+</ul>
+<h3>จัดการพจนานุกรมส่วนตัวของคุณ</h3>
+<p>อยู่ใน <strong>แอป Cursive → การเรียนรู้ → พจนานุกรมส่วนตัว</strong> (เก็บได้สูงสุด <strong>10,000 คำ</strong> ปัดพิมพ์ได้เสมอแม้ในโหมดส่วนตัว ไม่ถูกแก้คำอัตโนมัติ และใช้งานบนคีย์บอร์ดได้ทันที)</p>
+<ul>
+  <li><strong>เพิ่มคำ:</strong> แตะ <strong>เพิ่มคำ</strong> (<code>+</code>) แล้วใส่คำบรรทัดละคำ หรือคั่นด้วยเว้นวรรคหรือเครื่องหมายจุลภาค (ใส่ตัวพิมพ์ใหญ่เฉพาะคำที่ต้องเป็นตัวพิมพ์ใหญ่เสมอ เช่น ชื่อเฉพาะ) หากต้องการนำคำที่คุณเคยแตะ <strong>เพิ่ม “คำ”</strong> จากแถบคำแนะนำของคีย์บอร์ดเข้ามา ให้เปิด <strong>พจนานุกรมส่วนตัว → เพิ่มคำ</strong> จากนั้นเปิดเมนูแถบบนของคีย์บอร์ด → <strong>คำที่เรียนรู้ → คำที่ฉันเพิ่ม → พิมพ์</strong> (แตะคำใดก่อนเพื่อข้ามคำนั้น) แล้วแตะ <strong>เพิ่ม</strong></li>
+  <li><strong>แก้ไข ค้นหา หรือลบ:</strong> กรองด้วยช่องค้นหา แตะคำเพื่อแก้ไขหรือลบ ปัดซ้ายที่คำเพื่อนำออก หรือแตะ <strong>ลบคำทั้งหมด</strong> (ควรส่งออกก่อนหากต้องการสำรองข้อมูล)</li>
+  <li><strong>นำเข้าและส่งออกผ่านแอป Files:</strong> <strong>นำเข้าจาก Files</strong> อ่านไฟล์รายการคำทั่วไป รายการความถี่ ไฟล์ Android (AOSP, HeliBoard) ไฟล์ Hunspell <code>.dic</code> และไฟล์ Gboard (รวมถึงไฟล์ที่อยู่ใน <code>.zip</code>, <code>.gz</code> และ <code>.tar.gz</code> ขนาดสูงสุด 200 MB) พร้อมแสดงตัวอย่างสิ่งที่จะเพิ่ม ส่วน <strong>ส่งออกไปยัง Files</strong> จะบันทึกเป็นไฟล์ข้อความธรรมดาบรรทัดละหนึ่งคำเพื่อสำรองข้อมูลหรือย้ายอุปกรณ์</li>
+  <li><strong>พจนานุกรมในตัวและชุดพจนานุกรม:</strong> จากหน้าจอเดียวกัน คุณสามารถค้นหาหรือปิดใช้งานคำเฉพาะใน <strong>พจนานุกรมในตัว</strong> หรือดู <strong>แหล่งค้นหารายการคำ</strong> ได้ สำหรับรายการที่เกิน 10,000 คำ ให้คอมไพล์ภายใต้ <strong>การเรียนรู้ → ชุดพจนานุกรม</strong> ซึ่งไม่มีขีดจำกัด 10,000 คำ</li>
+</ul>
+<h3>คีย์บอร์ดความกว้างแคบลง (มือเดียว) และเลย์เอาต์ iPad</h3>
+<ul>
+  <li><strong>iPhone (แนวตั้ง):</strong> เปิดหรือปิดโหมด <strong>มือเดียว</strong> จากเมนูแถบบนของคีย์บอร์ด (ไอคอนมือเดียวข้างปุ่มซ่อนคีย์บอร์ด) เพื่อบีบปุ่มชิดฝั่งมือที่คุณเลือก (<strong>ปุ่ม → มือ</strong> ซ้ายหรือขวา)</li>
+  <li><strong>ปรับความกว้าง:</strong> ในแอป Cursive ไปที่ <strong>ปุ่ม → มือ → ความกว้างโหมดมือเดียว</strong> เพื่อกำหนดความกว้างของคีย์บอร์ดตั้งแต่ <strong>65% ถึง 90%</strong> ของความกว้างหน้าจอ (ค่าเริ่มต้น <strong>80%</strong> ปรับทีละ 5%)</li>
+  <li><strong>สลับฝั่งหรือกลับสู่เต็มความกว้าง:</strong> ในพื้นที่ว่างข้างแป้นพิมพ์ที่บีบแคบ แตะลูกศรเพื่อย้ายแป้นไปอีกฝั่ง หรือแตะปุ่มขยายเพื่อกลับสู่เต็มความกว้าง</li>
+  <li><strong>iPad:</strong> เลือก <strong>เต็มความกว้าง</strong>, <strong>กะทัดรัด</strong> (บล็อกตรงกลางที่แคบลงเพื่อให้ปัดได้สั้นลง) หรือ <strong>แยกส่วน</strong> (แบ่งครึ่งชิดขอบซ้ายขวาสำหรับปัดด้วยสองนิ้วโป้ง) ภายใต้ <strong>ปุ่ม → ปุ่มบน iPad</strong> พร้อมทางลัด <strong>แยกส่วน</strong> ในเมนูแถบบนของคีย์บอร์ด</li>
+</ul>
+<h3>เลย์เอาต์ ธีม และความสบายในการใช้งาน</h3>
+<p>สลับระหว่าง <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong> และ <strong>ClearFlow</strong> ได้ภายใต้ <strong>ปุ่ม → เลย์เอาต์</strong> (และฝึกเลย์เอาต์ใหม่โดยไม่ต้องเปลี่ยนค่าปัจจุบันได้ใน <strong>ฝึกการปัดพิมพ์</strong>) ปรับแต่งชุดสีสว่างและมืดรวมถึง Liquid Glass ได้ภายใต้ <strong>ธีม</strong> หรือเปิดใช้ <strong>Sticky Shift</strong>, <strong>Sticky 123</strong>, <strong>แสดงปุ่มเป็นตัวพิมพ์ใหญ่เสมอ</strong> และเพิ่ม <strong>ระยะเริ่มการปัด</strong> ภายใต้ <strong>ปุ่ม</strong> และ <strong>การปัด</strong></p>
+</div>
+</details>
+
+<details class="section" id="features">
+<summary><h2>คุณสมบัติ</h2></summary>
+<div class="section-body">
+<ul>
+  <li><strong>คำของคุณ อยู่ในการควบคุมของคุณ:</strong> คำสแลงและคำสบถยังคงความถี่ตามจริงโดยไม่มีรายการบล็อกที่ซ่อนอยู่ คำเหยียดจะแพ้ในกรณีที่ก้ำกึ่งโดยค่าเริ่มต้นเพื่อป้องกันการปัดพลาดโดยไม่ตั้งใจ และคุณสามารถสลับเป็นโหมดไม่กรอง ลดอันดับคำหยาบเพิ่มเติม หรือเลือกแนะนำน้อยลงและปิดคำใดคำหนึ่งได้ตามต้องการ</li>
+  <li><strong>ปัดหรือแตะพิมพ์พร้อมตัวอย่างสด:</strong> ถอดรหัสการปัดด้วย Core ML (สร้างจากชุดข้อมูลการปัดสาธารณะของ FUTO) ปัดขึ้นเหนือแถวบนสุดเพื่อทำตัวพิมพ์ใหญ่ วนเหนือแถวบนสุดสำหรับ ALL CAPS หรือพิมพ์ตัวพิมพ์ใหญ่เดี่ยว (มีคู่มือแบบโต้ตอบในแอป) พร้อมตัวเลือกในแถบคำแนะนำและการทำนายคำถัดไปแบบเลือกเปิดได้</li>
+  <li><strong>พจนานุกรมส่วนตัวและชุดพจนานุกรม:</strong> เพิ่มคำได้ในแตะเดียว จัดการพจนานุกรมส่วนตัวของคุณ หรือคอมไพล์รายการคำขนาดใหญ่จาก Files โดยไม่มีขีดจำกัด 10,000 คำ</li>
+  <li><strong>รายชื่อผู้ติดต่อและการแทนที่ข้อความใน RAM:</strong> จดจำชื่อผู้ติดต่อและขยายคำย่อการแทนที่ข้อความของ iOS โดยไม่ต้องใช้ Full Access และไม่เขียนลงดิสก์</li>
+  <li><strong>การเรียนรู้แบบเลือกได้และโหมดส่วนตัว:</strong> เรียนรู้คำ (และคู่คำเสริม) บนอุปกรณ์พร้อมระบบป้องกันคำพิมพ์ผิด หยุดชั่วคราวในโหมดส่วนตัว และไม่เคยเรียนรู้ในช่องข้อมูลที่ละเอียดอ่อน</li>
+  <li><strong>25 ภาษาและ 21 เลย์เอาต์ พร้อม UI ที่แปลแล้ว:</strong> ภาษาอังกฤษ (US) รวมมาแบบออฟไลน์ พร้อมชุดภาษาเพิ่มเติมที่โฮสต์โดย Apple อีก 24 ภาษาแบบดาวน์โหลดตามต้องการ (อังกฤษ UK/CA/AU, สเปน, ฝรั่งเศส FR/CA, เยอรมัน, โปรตุเกส, อิตาลี, ดัตช์, ตุรกี, โปแลนด์, สวีเดน, นอร์เวย์, เดนมาร์ก, ฟินแลนด์, เช็ก, สโลวัก, ฮังการี, โรมาเนีย, กาตาลัน, อินโดนีเซีย, เวียดนาม และมาเลย์); 21 เลย์เอาต์ภูมิภาคและสรีรศาสตร์ ได้แก่ QWERTY, QWERTY (Ñ), Türkçe Q, Türkçe F, QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ), QWERTZ, QWERTZ (ÄÖÜ), AZERTY, BÉPO, Neo 2, Dvorak, Dvorak (DE), Dvorak (Ñ), Nativo, Colemak, Colemak-DH, Workman รวมถึง KASROZ และ ClearFlow พร้อมเกมช่วยฝึกเลย์เอาต์คีย์บอร์ดใหม่; เครื่องหมายวรรคตอนตามแม่แบบ Apple และเมนู UI 7 ภาษาที่เปลี่ยนตามภาษาที่ใช้งานอยู่</li>
+  <li><strong>สร้างมาเพื่อ iPhone และ iPad:</strong> โหมดมือเดียวบน iPhone; แป้นพิมพ์เต็มความกว้าง กะทัดรัด และแยกส่วนบน iPad ที่ใช้สองนิ้วโป้งปัดคำเดียวกันได้; ปรับแต่งชุดสี ธีมสว่าง/มืด และ Liquid Glass ได้อย่างเต็มที่</li>
+  <li><strong>การช่วยการเข้าถึงและตัวเลือกการควบคุม:</strong> VoiceOver, การสั่งการด้วยเสียง, Dynamic Type และข้อความตัวหนา, แป้นตัวพิมพ์ใหญ่เสมอ, การปรับคอนทราสต์สูง, Reduce Motion, Sticky Shift และ Sticky 123 รวมถึงระยะเริ่มการปัดที่ปรับได้</li>
+</ul>
+</div>
+</details>
+
+<details class="section" id="screenshots">
+<summary><h2>ภาพหน้าจอ</h2></summary>
+<div class="section-body">
+<div class="shots">
+  <button type="button" popovertarget="shot-swiping"><picture><source srcset="/cursive/media/swiping-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/swiping-light.webp" alt="การปัดพิมพ์คำในช่องทดลองใช้ พร้อมเส้นทางการปัดบนปุ่มและคำตัวเลือกด้านบน" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-practice"><picture><source srcset="/cursive/media/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/practice-light.webp" alt="การฝึกเลย์เอาต์ปัดพิมพ์ KASROZ ห้าแถวในเกมคำศัพท์จับเวลา โดยไฮไลต์ปุ่มของคำนั้น" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-themes"><picture><source srcset="/cursive/media/themes-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/themes-light.webp" alt="การเลือกธีมคีย์บอร์ดขณะเปิดใช้งาน Liquid Glass" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-dictionary"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="การค้นหาในพจนานุกรมในตัว" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-privacy"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="สรุปความเป็นส่วนตัวในหน้าจอเกี่ยวกับ" width="600" height="1304" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="shot-swiping" popover><button type="button" popovertarget="shot-swiping" popovertargetaction="hide" aria-label="ปิด"><picture><source srcset="/cursive/media/swiping-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/swiping-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-practice" popover><button type="button" popovertarget="shot-practice" popovertargetaction="hide" aria-label="ปิด"><picture><source srcset="/cursive/media/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/practice-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-themes" popover><button type="button" popovertarget="shot-themes" popovertargetaction="hide" aria-label="ปิด"><picture><source srcset="/cursive/media/themes-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/themes-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-dictionary" popover><button type="button" popovertarget="shot-dictionary" popovertargetaction="hide" aria-label="ปิด"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-privacy" popover><button type="button" popovertarget="shot-privacy" popovertargetaction="hide" aria-label="ปิด"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="faq">
+<summary><h2>คำถามที่พบบ่อย</h2></summary>
+<div class="section-body">
+<h3>Cursive ต้องเปิด Full Access บน iPhone หรือ iPad หรือไม่?</h3>
+<p>ไม่จำเป็น Cursive ตั้งค่า <code>RequestsOpenAccess = NO</code> ระบบ iOS จึงบล็อกส่วนขยายคีย์บอร์ดไม่ให้ใช้เครือข่ายโดยตรง และไม่แม้แต่จะแสดงสวิตช์ “Allow Full Access” ในการตั้งค่า</p>
+<h3>Cursive เซ็นเซอร์คำสบถหรือบล็อกวลีขณะปัดพิมพ์หรือไม่?</h3>
+<p>ไม่ พจนานุกรมในตัวกว่า ~173,000 คำเปิดให้ปัดพิมพ์ได้ทุกคำตามความถี่จริง รวมถึงคำสแลงและคำสบถ โดยไม่มีรายการบล็อกคำปัดหรือวลีที่ซ่อนไว้ คำเหยียดจะแพ้ในกรณีที่ก้ำกึ่งโดยค่าเริ่มต้นเพื่อป้องกันการปัดพลาดโดนปุ่มข้างเคียง และคุณสามารถสลับเป็นไม่กรอง ลดอันดับคำหยาบ หรือเลือกแนะนำน้อยลงและปิดคำใดคำหนึ่งได้ตลอดเวลา</p>
+<h3>ระบบแก้คำผิดอัตโนมัติของ Cursive หลีกเลี่ยงการเปลี่ยนความหมายของคุณได้อย่างไร?</h3>
+<p>การแก้คำอัตโนมัติเปิดเป็นค่าเริ่มต้นในระดับสมดุล และผู้ใช้ควบคุมได้เต็มที่ (ระมัดระวัง สมดุล กระตือรือร้น หรือปิด) โมเดล noisy-channel จะชั่งน้ำหนักตำแหน่งการแตะแบบ 2 มิติและการปรับเทียบการสัมผัสในหน่วยความจำของเซสชันเทียบกับบริบทประโยคก่อนหน้าสูงสุด 16 คำ สามารถแก้ไขคำก่อนหน้าย้อนหลังได้สองจังหวะเมื่อช่วยให้ชัดเจนขึ้น และจะหยุดแก้คำนั้นถาวรเมื่อคุณเลิกทำด้วยการกด Backspace เพียงครั้งเดียว</p>
+<h3>Cursive เป็นแบบสมัครสมาชิกหรือซื้อครั้งเดียว?</h3>
+<p>Cursive เป็นการซื้อครั้งเดียวราคา $2.99 USD บน Apple App Store ไม่มีการสมัครสมาชิก ไม่มีโฆษณา ไม่ต้องมีบัญชี และไม่มีการซื้อภายในแอป โดยซอร์สโค้ดเปิดเผยภายใต้ Apache License 2.0 บน GitHub</p>
+</div>
+</details>
+
+<p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">ซอร์สโค้ด (GitHub)</a> · <a href="/th/cursive/details/">รายละเอียดทางเทคนิค</a> · <a href="/th/cursive/privacy/">นโยบายความเป็นส่วนตัว</a> · <a href="/th/support/">ฝ่ายสนับสนุน</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>รายละเอียดทางเทคนิคของ Cursive — Accent Research</title>
+<meta name="description" content="วิธีทำงานบนอุปกรณ์ของ Cursive Swipe Keyboard: โมเดล Core ML สำหรับการปัดและบริบท ระบบแก้คำผิด noisy-channel แผนผังการประมวลผล และรายละเอียดขนาดไฟล์แอป">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="รายละเอียดทางเทคนิคของ Cursive — Accent Research">
+<meta property="og:description" content="วิธีที่ Cursive แปลงการปัดและการแตะเป็นข้อความภายใน iPhone หรือ iPad ของคุณ และส่วนประกอบต่างๆ ของไฟล์แอป">
+<meta property="og:url" content="https://accentresearch.dev/th/cursive/details/">
+<link rel="canonical" href="https://accentresearch.dev/th/cursive/details/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/">
+<link rel="alternate" hreflang="hi" href="https://accentresearch.dev/hi/cursive/details/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/">
+<link rel="alternate" hreflang="ja" href="https://accentresearch.dev/ja/cursive/details/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/">
+<link rel="alternate" hreflang="th" href="https://accentresearch.dev/th/cursive/details/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/">
+<link rel="alternate" hreflang="zh-Hans" href="https://accentresearch.dev/zh-hans/cursive/details/">
+<link rel="alternate" hreflang="zh-Hant" href="https://accentresearch.dev/zh-hant/cursive/details/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/th/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/th/hydroponics/">ไฮโดรโปนิกส์</a><a href="/th/cursive/">Cursive</a><a href="/th/support/">ฝ่ายสนับสนุน</a><a href="/th/privacy/">ความเป็นส่วนตัว</a></nav>
+  <details class="lang-picker"><summary><svg class="lang-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>ไทย</summary><div class="lang-menu"><a href="/cursive/details/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/details/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/cursive/details/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/details/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/details/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/hi/cursive/details/" hreflang="hi" lang="hi" dir="ltr">हिन्दी</a><a href="/it/cursive/details/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ja/cursive/details/" hreflang="ja" lang="ja" dir="ltr">日本語</a><a href="/ko/cursive/details/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/details/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/details/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/details/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/details/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/th/cursive/details/" hreflang="th" lang="th" dir="ltr" aria-current="page">ไทย</a><a href="/tr/cursive/details/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/details/" hreflang="uk" lang="uk" dir="ltr">Українська</a><a href="/zh-hans/cursive/details/" hreflang="zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a><a href="/zh-hant/cursive/details/" hreflang="zh-Hant" lang="zh-Hant" dir="ltr">繁體中文</a></div></details>
+</header>
+<main>
+<h1>รายละเอียดทางเทคนิคของ Cursive</h1>
+<p class="lead">วิธีที่ Cursive แปลงการปัดและการแตะเป็นข้อความภายใน iPhone หรือ iPad ของคุณ และส่วนประกอบต่างๆ ของไฟล์แอป</p>
+
+<details class="section" id="how-it-works">
+<summary><h2>วิธีทำงานของ Cursive</h2></summary>
+<div class="section-body">
+<p>ทุกอย่างทำงานภายใน iPhone หรือ iPad ของคุณในระดับมิลลิวินาที โดยแยกการทำงานของคีย์บอร์ดออกจากเธรดหลักเพื่อให้แป้นพิมพ์ตอบสนองได้ไวอยู่เสมอ:</p>
+<ul>
+  <li><strong>โมเดล Core ML บนอุปกรณ์:</strong> ตัวเข้ารหัสการปัดขนาด 0.64M พารามิเตอร์จะแปลงเส้นทางนิ้วของคุณเป็นความน่าจะเป็นของตัวอักษร และทรานส์ฟอร์เมอร์บริบทประโยคขนาด 11.6M พารามิเตอร์ (ผสานกับตาราง n-gram) จะให้คะแนนคำตัวเลือกเทียบกับคำก่อนหน้าสูงสุด 16 คำ</li>
+  <li><strong>ระบบแก้คำผิดอัตโนมัติแบบ noisy-channel ที่ควบคุมได้:</strong> เปิดเป็นค่าเริ่มต้นที่ระดับสมดุล (ปรับเป็นระมัดระวัง กระตือรือร้น หรือปิดได้) โดยชั่งน้ำหนักตำแหน่งการแตะ 2 มิติเทียบกับบริบทประโยค สามารถแก้ไขคำก่อนหน้าเมื่อคำถัดไปทำให้บริบทชัดเจนขึ้น และหยุดแก้คำนั้นถาวรหากคุณเลิกทำด้วย Backspace ครั้งเดียว</li>
+  <li><strong>พจนานุกรมและบริบทในหน่วยความจำ:</strong> พจนานุกรมในตัวที่ไม่กรองคำกว่า ~173,000 คำ พจนานุกรมส่วนตัวของคุณ ชุดพจนานุกรมที่คอมไพล์จาก Files รวมถึงชื่อผู้ติดต่อและคำแทนที่ข้อความของ iOS ที่เก็บไว้ในหน่วยความจำเท่านั้น</li>
+  <li><strong>ความเป็นส่วนตัวตั้งแต่ระดับโครงสร้าง:</strong> Cursive ตั้งค่า <code>RequestsOpenAccess = NO</code> ระบบ iOS จึงบล็อกส่วนขยายคีย์บอร์ดจากเครือข่ายและไม่แสดงสวิตช์ “Allow Full Access” ในการตั้งค่า อีกทั้งมีการตรวจสอบในกระบวนการบิลด์ CI เพื่อห้ามใช้ API ด้านเครือข่าย</li>
+</ul>
+<div class="diagram">
+  <button type="button" popovertarget="diagram-processing-chain"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img src="/cursive/media/processing-chain.svg" alt="แผนภาพบล็อกแสดงวิธีที่ Cursive แปลงการปัดหรือคำที่พิมพ์ให้เป็นข้อความ" width="1400" height="802" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="ปิด"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="app-size">
+<summary><h2>รายละเอียดขนาดแอป</h2></summary>
+<div class="section-body">
+<p>Cursive รวมโมเดลหลักและพจนานุกรมภาษาอังกฤษ (<code>en-US</code>) ไว้ในแอปพื้นฐานเพื่อให้ภาษาอังกฤษใช้งานออฟไลน์ได้ทันที ชุดภาษาเพิ่มเติมแบบเลือกได้โฮสต์โดย Apple (Managed Background Assets) และดาวน์โหลดเฉพาะเมื่อคุณสั่งเท่านั้นใน <strong>การตั้งค่า → ภาษา</strong> (ไม่รวมอยู่ในข้อมูลสำรอง) ก่อนการปรับลดขนาดตามอุปกรณ์ของ App Store Thinning ตัวบันเดิลพื้นฐานแบบ <code>arm64</code> ที่ติดตั้งจะมีขนาด <strong>59.8 MB</strong> (ดาวน์โหลดแบบบีบอัด <strong>~45.4 MB</strong>) — ประมาณ <strong>84%</strong> เป็นข้อมูลภาษาและท่าทางออฟไลน์ และ <strong>3.1 MB</strong> เป็นโค้ด Swift ที่คอมไพล์แล้วโดยไม่มีเฟรมเวิร์กจากบุคคลที่สามเลย</p>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">ส่วนประกอบ</th>
+      <th class="num" scope="col">ติดตั้งแล้ว</th>
+      <th class="num" scope="col">ดาวน์โหลด</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>โมเดลบริบทประสาทเทียม</strong><br><span class="muted">ทรานส์ฟอร์เมอร์ Core ML ขนาด 11.6M พารามิเตอร์ 256×4 แบบ fp16 และคลังคำไบนารี 32,768 คำ</span></td>
+      <td class="num">24.2 MB (40.4%)</td>
+      <td class="num">21.8 MB</td>
+    </tr>
+    <tr>
+      <td><strong>ตารางบริบท 3-gram</strong><br><span class="muted">ตาราง n-gram แบบ backoff บนเครื่องที่ผสานกับโมเดลประสาทเทียม</span></td>
+      <td class="num">17.2 MB (28.7%)</td>
+      <td class="num">11.5 MB</td>
+    </tr>
+    <tr>
+      <td><strong>พจนานุกรมภาษาอังกฤษในตัว</strong><br><span class="muted">คลังคำแบบ trie กว่า ~173,000 คำที่ทำ memory-map พร้อมความถี่ตามการใช้งานจริง</span></td>
+      <td class="num">7.4 MB (12.3%)</td>
+      <td class="num">3.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>ไอคอนแอปที่คอมไพล์แล้ว</strong><br><span class="muted">เลเยอร์ไอคอนโหมดสว่าง มืด ย้อมสี และ Liquid Glass ที่เรนเดอร์ล่วงหน้า ซึ่ง App Store จะปรับขนาดตามอุปกรณ์</span></td>
+      <td class="num">6.4 MB (10.6%)</td>
+      <td class="num">6.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>โค้ด Swift ที่คอมไพล์ทั้งหมด</strong><br><span class="muted">แอปหลัก ส่วนขยายคีย์บอร์ด และเอนจินส่วนกลาง ไม่มี SDK ของบุคคลที่สามเลย</span></td>
+      <td class="num">3.1 MB (5.1%)</td>
+      <td class="num">1.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>ตัวเข้ารหัสท่าทางการปัด</strong><br><span class="muted">โมเดลการปัด ConvNeXt CTC Core ML ขนาด 0.64M พารามิเตอร์</span></td>
+      <td class="num">1.4 MB (2.3%)</td>
+      <td class="num">1.2 MB</td>
+    </tr>
+    <tr>
+      <td><strong>อิโมจิ ตัวกรอง และประกาศ</strong><br><span class="muted">แค็ตตาล็อกค้นหาอิโมจิออฟไลน์ รายการคำตัดสินกรณีเสมอกันแบบเลือกได้ สัญญาอนุญาต และลายเซ็นโค้ด</span></td>
+      <td class="num">0.3 MB (0.5%)</td>
+      <td class="num">0.1 MB</td>
+    </tr>
+    <tr class="total">
+      <td>รวม (ก่อนปรับลดขนาด)</td>
+      <td class="num">59.8 MB (100%)</td>
+      <td class="num">45.4 MB</td>
+    </tr>
+  </tbody>
+</table>
+<p>ระบบ iOS ทำ memory-map กับน้ำหนักโมเดล Core ML ที่คอมไพล์แล้ว คลังคำไบนารี พจนานุกรมแบบ trie และตาราง n-gram จากดิสก์โดยตรงเป็นหน้าข้อมูลแบบอ่านอย่างเดียว ช่วยให้ส่วนขยายคีย์บอร์ดใช้ RAM น้อยแม้จะบรรจุข้อมูลภาษาออฟไลน์ไว้ถึง ~50 MB</p>
+</div>
+</details>
+
+<p><a href="/th/cursive/">เกี่ยวกับ Cursive</a> · <a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">ซอร์สโค้ด (GitHub)</a> · <a href="/th/cursive/privacy/">นโยบายความเป็นส่วนตัว</a> · <a href="/th/support/">ฝ่ายสนับสนุน</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>
