@@ -1,7 +1,8 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "accentresearch-site",
-  "compatibility_date": "2026-11-27",
+  "main": "./src/index.js",
+  "compatibility_date": "2026-12-26",
   "workers_dev": false,
   "preview_urls": false,
   "routes": [
@@ -12,7 +13,23 @@
   ],
   "assets": {
     "directory": "./public",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/",
+      "/cursive",
+      "/cursive/",
+      "/cursive/details",
+      "/cursive/details/",
+      "/cursive/privacy",
+      "/cursive/privacy/",
+      "/support",
+      "/support/",
+      "/hydroponics",
+      "/hydroponics/",
+      "/privacy",
+      "/privacy/"
+    ]
   },
   "observability": {
     "enabled": true,
