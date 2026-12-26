@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursive Swipe Keyboard — निजी, बिना सेंसरशिप वाला iOS कीबोर्ड</title>
+<meta name="description" content="Cursive iPhone और iPad के लिए एक निजी, बिना सेंसरशिप वाला, ऑफ़लाइन स्वाइप और टैप कीबोर्ड है। पूर्ण एक्सेस की ज़रूरत नहीं, शून्य टेलीमेट्री, ओपन सोर्स।">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="Cursive Swipe Keyboard — निजी, बिना सेंसरशिप वाला iOS कीबोर्ड">
+<meta property="og:description" content="ऑन-डिवाइस Core ML स्वाइप पहचान और उपयोगकर्ता के नियंत्रण वाला नॉइज़ी-चैनल ऑटोकरेक्ट जो वही टाइप करता है जो आप कहना चाहते हैं। पूर्ण एक्सेस के बिना चलता है — शून्य नेटवर्क एक्सेस, शून्य टेलीमेट्री, ओपन सोर्स।">
+<meta property="og:url" content="https://accentresearch.dev/hi/cursive/">
+<meta property="og:image" content="https://accentresearch.dev/cursive/media/swiping-dark.webp">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="1304">
+<meta property="og:image:alt" content="डार्क मोड में iPhone पर Cursive Swipe Keyboard से शब्द स्वाइप किया जा रहा है">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "Cursive Swipe Keyboard",
+      "alternateName": "Cursive",
+      "url": "https://accentresearch.dev/hi/cursive/",
+      "inLanguage": "hi",
+      "downloadUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
+      "installUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
+      "operatingSystem": "iOS 26.0 या बाद का संस्करण, iPadOS 26.0 या बाद का संस्करण",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "1.2",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "isAccessibleForFree": false,
+      "image": "https://accentresearch.dev/cursive/media/swiping-dark.webp",
+      "description": "Cursive iPhone और iPad के लिए एक निजी, बिना सेंसरशिप वाला, ऑफ़लाइन स्वाइप और टैप कीबोर्ड है। पूर्ण एक्सेस की ज़रूरत नहीं, शून्य टेलीमेट्री, ओपन सोर्स।",
+      "author": {
+        "@type": "Organization",
+        "name": "Accent Research LLC",
+        "url": "https://accentresearch.dev/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "2.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://apps.apple.com/app/cursive-swipe/id6834829912"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "hi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्या iPhone या iPad पर Cursive को पूर्ण एक्सेस (Full Access) की ज़रूरत होती है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं। Cursive RequestsOpenAccess को NO पर सेट करता है, इसलिए iOS स्वयं कीबोर्ड एक्सटेंशन को नेटवर्क का उपयोग करने से रोकता है और सेटिंग्स में Allow Full Access स्विच दिखाता तक नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या Cursive स्वाइप करते समय गालियों को सेंसर करता है या वाक्यांशों को ब्लॉक करता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं। इसकी ~173,000 शब्दों की अंतर्निहित डिक्शनरी का हर शब्द — बोलचाल और गालियों सहित — बिना किसी छिपी स्वाइप या वाक्यांश ब्लॉकलिस्ट के अपनी वास्तविक आवृत्ति पर स्वाइप करने योग्य रहता है। बगल की कुंजी पर आकस्मिक फिसलन रोकने के लिए अपशब्द डिफ़ॉल्ट रूप से करीबी बराबरी में पीछे रहते हैं, और आप कभी भी बिना फ़िल्टर मोड पर स्विच कर सकते हैं, अश्लील शब्द भी कम कर सकते हैं, या किसी भी शब्द को कम सुझाने या बंद करने की सेटिंग चुन सकते हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cursive का ऑटोकरेक्ट मेरा आशय बदलने से कैसे बचता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ऑटोमैटिक सुधार डिफ़ॉल्ट रूप से संतुलित पर चालू है और पूरी तरह उपयोगकर्ता के नियंत्रण में है (सावधानीपूर्वक, संतुलित, उत्सुक, या बंद)। इसका नॉइज़ी-चैनल मॉडल 2D टैप स्थितियों और इन-मेमोरी सेशन टच कैलिब्रेशन को वाक्य के पिछले 16 शब्दों तक के संदर्भ से तौलता है, ज़रूरत पड़ने पर दो-टर्न पीछे देखकर पहले वाले शब्द को संशोधित करता है, और जिस सुधार को आप एक बार बैकस्पेस से पूर्ववत करते हैं उससे स्थायी रूप से पीछे हट जाता है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या Cursive सब्सक्रिप्शन है या एकमुश्त ख़रीद?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cursive Apple App Store पर $2.99 USD की एकमुश्त ख़रीद है, जिसमें कोई सब्सक्रिप्शन, कोई विज्ञापन, कोई खाता और कोई इन-ऐप ख़रीद नहीं है, और इसका सोर्स कोड GitHub पर Apache License 2.0 के अंतर्गत ओपन सोर्स है।"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="canonical" href="https://accentresearch.dev/hi/cursive/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/">
+<link rel="alternate" hreflang="hi" href="https://accentresearch.dev/hi/cursive/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/">
+<link rel="alternate" hreflang="ja" href="https://accentresearch.dev/ja/cursive/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/">
+<link rel="alternate" hreflang="zh-Hans" href="https://accentresearch.dev/zh-hans/cursive/">
+<link rel="alternate" hreflang="zh-Hant" href="https://accentresearch.dev/zh-hant/cursive/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/hi/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/hi/hydroponics/">हाइड्रोपोनिक्स</a><a href="/hi/cursive/">Cursive</a><a href="/hi/support/">सहायता</a><a href="/hi/privacy/">गोपनीयता</a></nav>
+  <details class="lang-picker"><summary><svg class="lang-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>हिन्दी</summary><div class="lang-menu"><a href="/cursive/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/cursive/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/hi/cursive/" hreflang="hi" lang="hi" dir="ltr" aria-current="page">हिन्दी</a><a href="/it/cursive/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ja/cursive/" hreflang="ja" lang="ja" dir="ltr">日本語</a><a href="/ko/cursive/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/cursive/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/" hreflang="uk" lang="uk" dir="ltr">Українська</a><a href="/zh-hans/cursive/" hreflang="zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a><a href="/zh-hant/cursive/" hreflang="zh-Hant" lang="zh-Hant" dir="ltr">繁體中文</a></div></details>
+</header>
+<main>
+<h1 class="app"><img src="/cursive/media/icon.svg" alt="" width="76" height="76">Cursive</h1>
+<p class="lead">iPhone और iPad के लिए एक निजी, बिना सेंसरशिप वाला स्वाइप कीबोर्ड जो आपके टाइप किए गए शब्दों को आपके डिवाइस पर ही रखता है।</p>
+<p>Cursive पूर्ण एक्सेस (Full Access) बंद होने पर भी काम करता है, इसलिए iOS स्वयं इसे नेटवर्क से ब्लॉक कर देता है, और ऐप में कोई एनालिटिक्स, विज्ञापन, ट्रैकिंग या कस्टम सर्वर नहीं है (वैकल्पिक अतिरिक्त भाषा पैक Apple द्वारा होस्ट किए जाते हैं और केवल मांगने पर <strong>सेटिंग्स → भाषाएँ</strong> से डाउनलोड होते हैं)। इसकी डिक्शनरी में हर शब्द की वास्तविक आवृत्ति बनी रहती है, न कोई <a href="https://swipeblocked.com">छिपी हुई स्वाइप या वाक्यांश ब्लॉकलिस्ट</a> है और न ही यह चुपचाप आपका आशय बदलता है। सीखना (लर्निंग) वैकल्पिक है, स्पष्ट दिखता है, और एक टैप में मिटाया जा सकता है। ऑन-डिवाइस मॉडल कैसे काम करते हैं और ऐप के आकार का विवरण जानने के लिए <a href="/hi/cursive/details/">तकनीकी विवरण</a> देखें।</p>
+<p>iPhone और iPad के लिए <a href="https://apps.apple.com/app/cursive-swipe/id6834829912"><strong>App Store पर उपलब्ध</strong></a> — $2.99 एकमुश्त ख़रीद। कोई सब्सक्रिप्शन नहीं, कोई खाता नहीं, कोई क्लाउड नहीं, कोई टेलीमेट्री नहीं। <a href="https://github.com/accent-research/cursive">GitHub पर ओपन सोर्स</a> (Apache 2.0)।</p>
+
+<details class="section" id="how-to">
+<summary><h2>उपयोग कैसे करें</h2></summary>
+<div class="section-body">
+<h3>कीबोर्ड सक्षम करें</h3>
+<p>Cursive खोलें, <strong>सेटिंग्स → कीबोर्ड में Cursive खोलें</strong> पर टैप करें और <strong>Cursive</strong> को चालू करें, फिर किसी भी टेक्स्ट फ़ील्ड में ग्लोब कुंजी को दबाए रखकर इस पर स्विच करें (पूर्ण एक्सेस स्विच की न तो ज़रूरत है और न ही वह दिखता है)।</p>
+<h3>स्वाइप करें, बड़ा अक्षर (कैपिटल) बनाएँ और शॉर्टकट उपयोग करें</h3>
+<p>शब्द स्वाइप करने के लिए अक्षरों पर उंगली फिसलाएँ (स्प्लिट लेआउट में या <strong>कुंजियाँ → दो-अंगूठा स्वाइप</strong> चालू होने पर, दोनों अंगूठे मिलकर एक ही शब्द को आगे बढ़ा सकते हैं; नंबर पैड भी स्वाइप करने योग्य है)। पहला अक्षर बड़ा करने के लिए, शब्द के पहले अक्षर से ऊपर सुझाव बार (suggestions bar) तक स्लाइड करें और स्वाइप करना जारी रखें — या केवल एक बड़ा अक्षर डालने के लिए सबसे ऊपर की पंक्ति के ऊपर उंगली उठाएँ (<strong>बड़ा करने के लिए ऊपर स्वाइप करें</strong> में अभ्यास करें)। <code>1</code>–<code>0</code> के लिए <code>Q</code>–<code>P</code> को, और चिह्नों तथा एक्सेंट के लिए अन्य कुंजियों को दबाकर छोड़ें; कर्सर हिलाने के लिए स्पेस बार को ड्रैग करें; और वेब एड्रेस बार में <code>https://</code>, <code>www.</code>, और <code>.com</code>/<code>.org</code>/<code>.net</code> चिप्स का उपयोग करें।</p>
+<h3>सुधार (करेक्शन), पूर्ववत (अनडू) और शब्द फ़िल्टरिंग समायोजित करें</h3>
+<p>किसी ऑटोमैटिक सुधार के तुरंत बाद एक बार <strong>Backspace</strong> टैप करें (या बार में अपने मूल शब्द पर टैप करें) तो वह वापस आ जाएगा और उस सेशन के लिए वही सुधार दोबारा नहीं होगा। <strong>Backspace</strong> को दबाए रखें ताकि शुरुआती टच से डिलीशन ट्रैक होकर तेज़ी से पूरे-पूरे शब्द मिटने लगें (<strong>कुंजियाँ → पूरे शब्द मिटाएँ</strong>), और उंगली उठाने पर बार में <strong>पूर्ववत करें (Undo)</strong> चिप दिखाई देगा; <strong>Backspace</strong> से दो अक्षरों पर फिसलने से वह जेस्चर सहज रूप से स्वाइप माना जाता है। स्पष्ट व्यक्तिवाचक संज्ञाएँ और 2–3 शब्दों के वाक्यांश साफ-सुथरे ढंग से ऑटो-कैपिटलाइज़ होते हैं, और छोटी टाइपो होने पर भी टाइपिंग सुझाव शब्द-परिवार के उपसर्ग पूर्णता विकल्प दिखाते हैं। <strong>टाइपिंग → सुधार</strong> (<strong>सावधानीपूर्वक</strong>, <strong>संतुलित</strong>, <strong>उत्सुक</strong>, या बंद) और <strong>सीखना → आपत्तिजनक शब्द</strong> (डिफ़ॉल्ट रूप से <strong>अपशब्द कम</strong>, <strong>अपशब्द और अश्लील शब्द कम</strong>, या <strong>बिना फ़िल्टर</strong>) को समायोजित करें।</p>
+<h3>भाषाएँ और लेआउट</h3>
+<p>अंग्रेज़ी (US) ऑफ़लाइन शामिल है। <strong>सेटिंग्स → भाषाएँ</strong> में, केवल मांगने पर Apple द्वारा होस्ट किए गए वैकल्पिक भाषा पैक डाउनलोड करें: <strong>अंग्रेज़ी (UK, कनाडा, ऑस्ट्रेलिया)</strong>, <strong>स्पेनिश</strong>, <strong>फ़्रेंच (फ़्रांस, कनाडा)</strong>, <strong>जर्मन</strong>, <strong>पुर्तगाली</strong>, <strong>इटैलियन</strong>, <strong>डच</strong>, <strong>तुर्की</strong>, <strong>पोलिश</strong>, <strong>स्वीडिश</strong>, <strong>नॉर्वेजियन</strong>, <strong>डेनिश</strong>, <strong>फ़िनिश</strong>, <strong>चेक</strong>, <strong>स्लोवाक</strong>, <strong>हंगेरियन</strong>, <strong>रोमानियाई</strong>, <strong>कैटलन</strong>, <strong>इंडोनेशियाई</strong>, <strong>वियतनामी</strong>, और <strong>मलय</strong> (24 वैकल्पिक पैक; बैकअप से बाहर; कभी अपने आप डाउनलोड नहीं होते)। हर भाषा केवल अपने प्रामाणिक क्षेत्रीय और एर्गोनॉमिक लेआउट दिखाती है — कुल 21, जिनमें <strong>QWERTY (Ñ)</strong>, <strong>Türkçe Q</strong>, <strong>Türkçe F</strong>, <strong>QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)</strong>, <strong>QWERTZ</strong>, <strong>QWERTZ (ÄÖÜ)</strong>, <strong>AZERTY</strong> (<code>'</code> सहित), <strong>BÉPO</strong>, <strong>Neo 2</strong>, <strong>Dvorak (DE)</strong>, <strong>Dvorak (Ñ)</strong>, और <strong>Nativo</strong> शामिल हैं — Apple-टेम्पलेट विराम चिह्नों (स्पेनिश/कैटलन अक्षर लेआउट पर <code>123</code> पर और <code>V</code>/<code>B</code> को दबाए रखने पर <code>¿</code>/<code>¡</code>, स्थानीयकृत <code>.com</code> TLD, और तुर्की <code>i</code>/<code>İ</code> व <code>ı</code>/<code>I</code> केसिंग) के साथ। ऐप और कीबोर्ड के मेन्यू 7 भाषाओं में स्थानीयकृत हैं और सक्रिय भाषा के अनुसार स्वतः बदल जाते हैं (अनुवाद न होने पर डिवाइस की भाषा पर लौट जाते हैं)।</p>
+<h3>निजी मोड (Private mode)</h3>
+<ul>
+  <li><strong>यह क्या है:</strong> शब्द और शब्द-जोड़ी सीखना रोक देता है, रैंकिंग के लिए सीखे गए शब्दों का उपयोग बंद करता है, ऑटोकरेक्ट अक्षम करता है, और सुझाव बार से टाइप किए गए शब्द की प्रतिध्वनि, पूर्णता, अगले शब्द की भविष्यवाणी, याद किए गए स्वाइप और अनडू चिप्स छिपा देता है। आपकी <strong>व्यक्तिगत डिक्शनरी</strong> फिर भी काम करती है। सक्रिय रहने पर शीर्ष-बार मेन्यू आइकन के बगल में क्रॉस की गई आँख का आइकन दिखता है।</li>
+  <li><strong>यह क्यों है:</strong> भले ही Cursive पूरी तरह ऑफ़लाइन है (<code>RequestsOpenAccess = NO</code>), आप शायद संवेदनशील शब्द, कोड या निजी बातचीत को अपनी स्थानीय सीखी हुई शब्द सूची में जोड़ना या सुझाव बार में दिखाना न चाहें जहाँ कोई पास बैठा व्यक्ति उन्हें देख सके।</li>
+  <li><strong>यह कब सक्रिय होता है:</strong> यह संवेदनशील फ़ील्ड (पासवर्ड, वन-टाइम कोड, क्रेडिट कार्ड नंबर, यूज़रनेम, ईमेल, URL, संख्यात्मक/फ़ोन, और वेब खोज फ़ील्ड — मानक पासवर्ड और फ़ोन फ़ील्ड में iOS स्वयं सिस्टम कीबोर्ड उपयोग करता है) में <strong>अपने आप</strong> चालू हो जाता है। आप इसे कीबोर्ड के शीर्ष-बार मेन्यू से <strong>मैन्युअली</strong> भी चालू या बंद कर सकते हैं, जहाँ यह तब तक सभी फ़ील्ड में चालू रहता है जब तक आप इसे बंद न करें — यह रिमोट-डेस्कटॉप, टर्मिनल या उन कस्टम फ़ील्ड में उपयोगी है जिन्हें ऐप संवेदनशील चिह्नित नहीं करते।</li>
+</ul>
+<h3>कीबोर्ड का शीर्ष-बार मेन्यू (स्लाइडर्स / हैमबर्गर बटन)</h3>
+<p>कीबोर्ड के ऊपर-दाएँ कोने में स्थित (यदि <strong>कुंजियाँ → हाथ</strong> को <strong>बायाँ</strong> चुना गया है तो ऊपर-बाएँ कोने में), यह तीन क्षैतिज स्लाइडर रेखाओं के रूप में दिखता है।</p>
+<ul>
+  <li><strong>यह Cursive ऐप से अलग क्यों है:</strong> चूँकि Cursive बिना पूर्ण एक्सेस (<code>RequestsOpenAccess = NO</code>) के चलता है, iOS कीबोर्ड एक्सटेंशन और Cursive ऐप को अलग-अलग सैंडबॉक्स में रखता है। कीबोर्ड आपकी ऐप सेटिंग्स और व्यक्तिगत डिक्शनरी पढ़ सकता है, पर उनमें वापस कुछ लिख नहीं सकता — और ऐप सीधे कीबोर्ड की सीखी गई शब्द सूचियाँ नहीं देख सकता (वह केवल पूरे <strong>सीखा गया डेटा मिटाएँ</strong> वाइप को कतार में लगा सकता है)।</li>
+  <li><strong>यह क्या नियंत्रित करता है:</strong> <strong>भाषा</strong> ड्रॉपडाउन के माध्यम से सक्रिय भाषाएँ बदलना (एक से अधिक भाषाएँ इंस्टॉल होने पर सभी स्वतः दिखती हैं); <strong>निजी मोड</strong> टॉगल करना; iPhone (पोर्ट्रेट) पर <strong>एक-हाथ</strong> मोड या iPad और खुले बड़े-स्क्रीन फ़ोन पर <strong>स्प्लिट कीबोर्ड</strong> टॉगल करना (ऐप में बदलने तक ऐप सेटिंग को अस्थायी रूप से ओवरराइड करते हुए); iPhone पर कीबोर्ड छिपाना; और कीबोर्ड के भीतर सहेजे गए <strong>सीखे गए शब्द</strong> प्रबंधित करना (कीबोर्ड की अपनी कुंजियों से खोजें, A–Z या उपयोग के क्रम में लगाएँ, <strong>स्वाइप करने योग्य</strong> शब्दों को भूलें, <strong>अभी स्वाइप योग्य नहीं</strong> शब्दों को प्रमोट करें या भूलें, <strong>कम सुझाएँ</strong> शब्दों को बहाल करें, <strong>मेरे जोड़े गए शब्द</strong> की समीक्षा करें और उन्हें ऐप की व्यक्तिगत डिक्शनरी में <strong>टाइप</strong> करें, या दो टैप में <strong>सारा सीखा गया डेटा मिटाएँ</strong>)।</li>
+  <li><strong>यह क्या नियंत्रित या एक्सेस नहीं करता:</strong> ऐप-व्यापी सेटिंग्स (थीम, अक्षर लेआउट, ऑटोकरेक्ट की तीव्रता, आपत्तिजनक शब्द प्राथमिकता, हैप्टिक्स, कीबोर्ड ऊँचाई, एक-हाथ चौड़ाई प्रतिशत और लर्निंग टॉगल) तथा आपकी <strong>व्यक्तिगत डिक्शनरी</strong> या <strong>डिक्शनरी पैक</strong> — इन्हें <strong>Cursive ऐप</strong> में बदलें।</li>
+</ul>
+<h3>अपनी व्यक्तिगत डिक्शनरी प्रबंधित करें</h3>
+<p><strong>Cursive ऐप → सीखना → व्यक्तिगत डिक्शनरी</strong> में स्थित है (<strong>10,000 शब्दों</strong> तक रखती है, निजी मोड में भी हमेशा स्वाइप करने योग्य रहती है, कभी ऑटोकरेक्ट नहीं होती, और कीबोर्ड को तुरंत उपलब्ध होती है)।</p>
+<ul>
+  <li><strong>शब्द जोड़ें:</strong> <strong>शब्द जोड़ें</strong> (<code>+</code>) पर टैप करें और प्रति पंक्ति एक शब्द या स्पेस या कॉमा से अलग करके शब्द लिखें (केवल उन शब्दों को कैपिटलाइज़ करें जिन्हें हमेशा बड़े अक्षर में रहना चाहिए, जैसे नाम)। जिन शब्दों पर आपने कीबोर्ड के सुझाव बार में <strong>“शब्द” जोड़ें</strong> टैप किया था उन्हें लाने के लिए, <strong>व्यक्तिगत डिक्शनरी → शब्द जोड़ें</strong> खोलें, फिर कीबोर्ड का शीर्ष-बार मेन्यू → <strong>सीखे गए शब्द → मेरे जोड़े गए शब्द → टाइप</strong> खोलें (किसी शब्द को छोड़ने के लिए पहले उस पर टैप करें), और <strong>जोड़ें</strong> पर टैप करें।</li>
+  <li><strong>संपादित करें, खोजें या मिटाएँ:</strong> खोज फ़ील्ड से फ़िल्टर करें, किसी शब्द को संपादित करने या मिटाने के लिए उस पर टैप करें, हटाने के लिए बाईं ओर स्वाइप करें, या <strong>सभी शब्द मिटाएँ</strong> पर टैप करें (बैकअप चाहिए तो पहले एक्सपोर्ट करें)।</li>
+  <li><strong>Files के माध्यम से इम्पोर्ट और एक्सपोर्ट:</strong> <strong>Files से इम्पोर्ट करें</strong> सादे शब्द सूचियाँ, आवृत्ति सूचियाँ, Android (AOSP, HeliBoard), Hunspell <code>.dic</code>, और Gboard फ़ाइलें (<code>.zip</code>, <code>.gz</code>, और <code>.tar.gz</code> के भीतर सहित, 200 MB तक) पढ़ता है और जोड़ने से पहले प्रीव्यू दिखाता है; <strong>Files में एक्सपोर्ट करें</strong> बैकअप या डिवाइस बदलने के लिए प्रति पंक्ति एक शब्द वाली सादी फ़ाइल सहेजता है।</li>
+  <li><strong>अंतर्निहित डिक्शनरी और डिक्शनरी पैक:</strong> इसी स्क्रीन से आप <strong>अंतर्निहित डिक्शनरी</strong> में अलग-अलग शब्दों को खोज या अक्षम कर सकते हैं या <strong>शब्द सूचियाँ कहाँ मिलें</strong> देख सकते हैं। 10,000 से अधिक शब्दों की सूचियों के लिए, उन्हें बिना 10,000-शब्द की सीमा के <strong>सीखना → डिक्शनरी पैक</strong> के अंतर्गत कम्पाइल करें।</li>
+</ul>
+<h3>संकरे आकार (एक-हाथ) का कीबोर्ड और iPad लेआउट</h3>
+<ul>
+  <li><strong>iPhone (पोर्ट्रेट):</strong> अपनी चुनी हुई दिशा (<strong>कुंजियाँ → हाथ</strong>, बायाँ या दायाँ) की ओर कुंजियों को संकरा करने के लिए कीबोर्ड के शीर्ष-बार मेन्यू से (कीबोर्ड छिपाएँ के बगल वाला एक-हाथ आइकन) <strong>एक-हाथ</strong> मोड चालू या बंद करें।</li>
+  <li><strong>चौड़ाई समायोजित करें:</strong> Cursive ऐप में <strong>कुंजियाँ → हाथ → एक-हाथ चौड़ाई</strong> के अंतर्गत, संकरे कीबोर्ड को स्क्रीन की चौड़ाई के <strong>65% से 90%</strong> तक (डिफ़ॉल्ट <strong>80%</strong>, 5% के चरणों में) सेट करें।</li>
+  <li><strong>दिशा बदलें या पूरी चौड़ाई पर लौटें:</strong> संकरी कुंजियों के बगल के खाली हिस्से में, कुंजियों को दूसरी ओर ले जाने के लिए तीर पर टैप करें, या पूरी चौड़ाई पर लौटने के लिए विस्तार बटन पर टैप करें।</li>
+  <li><strong>iPad:</strong> <strong>कुंजियाँ → iPad कुंजियाँ</strong> के अंतर्गत <strong>पूरी चौड़ाई</strong>, <strong>कॉम्पैक्ट</strong> (बीच में संकरा ब्लॉक जिसे स्वाइप करना आसान है), या <strong>स्प्लिट</strong> (दो-अंगूठा स्वाइपिंग के लिए दोनों किनारों पर आधा-आधा) चुनें, और कीबोर्ड के शीर्ष-बार मेन्यू में त्वरित <strong>स्प्लिट</strong> शॉर्टकट पाएँ।</li>
+</ul>
+<h3>लेआउट, थीम और मोटर सुविधा</h3>
+<p><strong>कुंजियाँ → लेआउट</strong> के अंतर्गत <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong>, और <strong>ClearFlow</strong> के बीच स्विच करें (और <strong>स्वाइप अभ्यास</strong> में अपनी सक्रिय सेटिंग बदले बिना नया लेआउट सीखें)। <strong>थीम</strong> के अंतर्गत लाइट और डार्क पैलेट तथा Liquid Glass कस्टमाइज़ करें, या <strong>कुंजियाँ</strong> और <strong>स्वाइपिंग</strong> के अंतर्गत <strong>स्टिकी Shift</strong>, <strong>स्टिकी 123</strong>, <strong>हमेशा बड़े अक्षर वाली कुंजियाँ दिखाएँ</strong>, और अधिक चौड़ी <strong>स्वाइप शुरुआत दूरी</strong> चालू करें।</p>
+</div>
+</details>
+
+<details class="section" id="features">
+<summary><h2>विशेषताएँ</h2></summary>
+<div class="section-body">
+<ul>
+  <li><strong>आपके शब्द, आपके नियंत्रण में:</strong> बोलचाल के शब्द और गालियाँ बिना किसी छिपी ब्लॉकलिस्ट के अपनी वास्तविक आवृत्ति पर रहते हैं; आकस्मिक चूक रोकने के लिए अपशब्द डिफ़ॉल्ट रूप से करीबी बराबरी में पीछे रहते हैं, और आप बिना फ़िल्टर मोड पर जा सकते हैं, अश्लील शब्द भी कम कर सकते हैं, या किसी भी शब्द को कम सुझाने या बंद करने का विकल्प चुन सकते हैं।</li>
+  <li><strong>लाइव प्रीव्यू के साथ स्वाइप या टैप:</strong> Core ML स्वाइप डिकोडिंग (FUTO के सार्वजनिक स्वाइप डेटासेट पर निर्मित), किसी शब्द को कैपिटलाइज़ करने या एक बड़ा अक्षर डालने के लिए शीर्ष पंक्ति के ऊपर स्वाइप करें (ऐप में इंटरैक्टिव गाइड सहित), सुझाव बार विकल्प, और वैकल्पिक अगले-शब्द की भविष्यवाणियाँ।</li>
+  <li><strong>व्यक्तिगत डिक्शनरी और डिक्शनरी पैक:</strong> एक टैप में शब्द जोड़ें, अपनी व्यक्तिगत डिक्शनरी सँभालें, या बिना 10,000-शब्द सीमा के Files से बड़ी शब्द सूचियाँ कम्पाइल करें।</li>
+  <li><strong>RAM में संपर्क और टेक्स्ट रिप्लेसमेंट:</strong> पूर्ण एक्सेस या डिस्क राइट के बिना संपर्क नाम पहचानता है और आपके iOS टेक्स्ट रिप्लेसमेंट शॉर्टकट विस्तारित करता है।</li>
+  <li><strong>वैकल्पिक लर्निंग और निजी मोड:</strong> टाइपो सुरक्षा के साथ डिवाइस पर शब्द (और वैकल्पिक शब्द-जोड़ियाँ) सीखता है, निजी मोड में रुक जाता है, और संवेदनशील फ़ील्ड में कभी नहीं सीखता।</li>
+  <li><strong>25 भाषाएँ और 21 लेआउट, स्थानीयकृत UI सहित:</strong> अंग्रेज़ी (US) ऑफ़लाइन शामिल है तथा 24 वैकल्पिक ऑन-डिमांड Apple-होस्टेड पैक उपलब्ध हैं (अंग्रेज़ी UK/CA/AU, स्पेनिश, फ़्रेंच FR/CA, जर्मन, पुर्तगाली, इटैलियन, डच, तुर्की, पोलिश, स्वीडिश, नॉर्वेजियन, डेनिश, फ़िनिश, चेक, स्लोवाक, हंगेरियन, रोमानियाई, कैटलन, इंडोनेशियाई, वियतनामी, और मलय); QWERTY, QWERTY (Ñ), Türkçe Q, Türkçe F, QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ), QWERTZ, QWERTZ (ÄÖÜ), AZERTY, BÉPO, Neo 2, Dvorak, Dvorak (DE), Dvorak (Ñ), Nativo, Colemak, Colemak-DH, Workman, और नए कीबोर्ड लेआउट सीखने के गेम के साथ KASROZ व ClearFlow सहित 21 क्षेत्रीय और एर्गोनॉमिक लेआउट; Apple-टेम्पलेट विराम चिह्न और सक्रिय भाषा का अनुसरण करने वाले 7-भाषा UI मेन्यू।</li>
+  <li><strong>iPhone और iPad के लिए निर्मित:</strong> iPhone पर एक-हाथ मोड; iPad पर पूरी चौड़ाई, कॉम्पैक्ट और स्प्लिट कीबोर्ड जहाँ दोनों अंगूठे एक ही शब्द स्वाइप कर सकते हैं; पूरी तरह कस्टमाइज़ करने योग्य रंग पैलेट, लाइट/डार्क थीम और Liquid Glass।</li>
+  <li><strong>सुगम्यता और मोटर विकल्प:</strong> VoiceOver, वॉइस कंट्रोल, Dynamic Type और बोल्ड टेक्स्ट, हमेशा बड़े अक्षरों वाली कुंजियाँ, हाई-कॉन्ट्रास्ट अनुकूलन, Reduce Motion, स्टिकी Shift और स्टिकी 123, और समायोज्य स्वाइप-शुरुआत दूरी।</li>
+</ul>
+</div>
+</details>
+
+<details class="section" id="screenshots">
+<summary><h2>स्क्रीनशॉट</h2></summary>
+<div class="section-body">
+<div class="shots">
+  <button type="button" popovertarget="shot-swiping"><picture><source srcset="/cursive/media/swiping-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/swiping-light.webp" alt="आज़माएँ फ़ील्ड में एक शब्द स्वाइप किया जा रहा है, कुंजियों पर स्वाइप का निशान और ऊपर विकल्प दिख रहे हैं" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-practice"><picture><source srcset="/cursive/media/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/practice-light.webp" alt="समयबद्ध शब्द गेम में पाँच-पंक्ति वाले KASROZ स्वाइप लेआउट का अभ्यास किया जा रहा है, शब्द की कुंजियाँ हाइलाइट हैं" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-themes"><picture><source srcset="/cursive/media/themes-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/themes-light.webp" alt="Liquid Glass चालू करके कीबोर्ड थीम चुनी जा रही है" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-dictionary"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="अंतर्निहित डिक्शनरी में खोज की जा रही है" width="600" height="1304" loading="lazy"></picture></button>
+  <button type="button" popovertarget="shot-privacy"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="के बारे में स्क्रीन का गोपनीयता सारांश" width="600" height="1304" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="shot-swiping" popover><button type="button" popovertarget="shot-swiping" popovertargetaction="hide" aria-label="बंद करें"><picture><source srcset="/cursive/media/swiping-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/swiping-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-practice" popover><button type="button" popovertarget="shot-practice" popovertargetaction="hide" aria-label="बंद करें"><picture><source srcset="/cursive/media/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/practice-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-themes" popover><button type="button" popovertarget="shot-themes" popovertargetaction="hide" aria-label="बंद करें"><picture><source srcset="/cursive/media/themes-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/themes-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-dictionary" popover><button type="button" popovertarget="shot-dictionary" popovertargetaction="hide" aria-label="बंद करें"><picture><source srcset="/cursive/media/dictionary-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/dictionary-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+<div class="viewer" id="shot-privacy" popover><button type="button" popovertarget="shot-privacy" popovertargetaction="hide" aria-label="बंद करें"><picture><source srcset="/cursive/media/privacy-dark.webp" media="(prefers-color-scheme: dark)"><img src="/cursive/media/privacy-light.webp" alt="" width="600" height="1304" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="faq">
+<summary><h2>अक्सर पूछे जाने वाले प्रश्न</h2></summary>
+<div class="section-body">
+<h3>क्या iPhone या iPad पर Cursive को पूर्ण एक्सेस (Full Access) की ज़रूरत होती है?</h3>
+<p>नहीं। Cursive <code>RequestsOpenAccess = NO</code> सेट करता है, इसलिए iOS स्वयं कीबोर्ड एक्सटेंशन को नेटवर्क का उपयोग करने से रोकता है और सेटिंग्स में “Allow Full Access” स्विच दिखाता तक नहीं है।</p>
+<h3>क्या Cursive स्वाइप करते समय गालियों को सेंसर करता है या वाक्यांशों को ब्लॉक करता है?</h3>
+<p>नहीं। इसकी ~173,000 शब्दों की अंतर्निहित डिक्शनरी का हर शब्द — बोलचाल और गालियों सहित — बिना किसी छिपी स्वाइप या वाक्यांश ब्लॉकलिस्ट के अपनी वास्तविक आवृत्ति पर स्वाइप करने योग्य रहता है। बगल की कुंजी पर आकस्मिक फिसलन रोकने के लिए अपशब्द डिफ़ॉल्ट रूप से करीबी बराबरी में पीछे रहते हैं, और आप कभी भी बिना फ़िल्टर मोड पर स्विच कर सकते हैं, अश्लील शब्द भी कम कर सकते हैं, या किसी भी शब्द को कम सुझाने या बंद करने की सेटिंग चुन सकते हैं।</p>
+<h3>Cursive का ऑटोकरेक्ट मेरा आशय बदलने से कैसे बचता है?</h3>
+<p>ऑटोमैटिक सुधार डिफ़ॉल्ट रूप से संतुलित पर चालू है और पूरी तरह उपयोगकर्ता के नियंत्रण में है (सावधानीपूर्वक, संतुलित, उत्सुक, या बंद)। इसका नॉइज़ी-चैनल मॉडल 2D टैप स्थितियों और इन-मेमोरी सेशन टच कैलिब्रेशन को वाक्य के पिछले 16 शब्दों तक के संदर्भ से तौलता है, ज़रूरत पड़ने पर दो-टर्न पीछे देखकर पहले वाले शब्द को संशोधित करता है, और जिस सुधार को आप एक बार बैकस्पेस से पूर्ववत करते हैं उससे स्थायी रूप से पीछे हट जाता है।</p>
+<h3>क्या Cursive सब्सक्रिप्शन है या एकमुश्त ख़रीद?</h3>
+<p>Cursive Apple App Store पर $2.99 USD की एकमुश्त ख़रीद है, जिसमें कोई सब्सक्रिप्शन, कोई विज्ञापन, कोई खाता और कोई इन-ऐप ख़रीद नहीं है, और इसका सोर्स कोड GitHub पर Apache License 2.0 के अंतर्गत ओपन सोर्स है।</p>
+</div>
+</details>
+
+<p><a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">सोर्स कोड (GitHub)</a> · <a href="/hi/cursive/details/">तकनीकी विवरण</a> · <a href="/hi/cursive/privacy/">गोपनीयता नीति</a> · <a href="/hi/support/">सहायता</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>

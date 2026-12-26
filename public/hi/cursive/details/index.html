@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursive तकनीकी विवरण — Accent Research</title>
+<meta name="description" content="Cursive Swipe Keyboard डिवाइस पर कैसे काम करता है: Core ML स्वाइप और संदर्भ मॉडल, नॉइज़ी-चैनल ऑटोकरेक्ट, प्रोसेसिंग आरेख और ऐप फ़ाइल-आकार का विवरण।">
+<meta name="apple-itunes-app" content="app-id=6834829912">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Research">
+<meta property="og:title" content="Cursive तकनीकी विवरण — Accent Research">
+<meta property="og:description" content="Cursive आपके iPhone या iPad पर स्थानीय रूप से स्वाइप और टैप को टेक्स्ट में कैसे बदलता है, और ऐप बंडल में क्या-क्या शामिल है।">
+<meta property="og:url" content="https://accentresearch.dev/hi/cursive/details/">
+<link rel="canonical" href="https://accentresearch.dev/hi/cursive/details/">
+<link rel="alternate" hreflang="x-default" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="en" href="https://accentresearch.dev/cursive/details/">
+<link rel="alternate" hreflang="ar" href="https://accentresearch.dev/ar/cursive/details/">
+<link rel="alternate" hreflang="de" href="https://accentresearch.dev/de/cursive/details/">
+<link rel="alternate" hreflang="es" href="https://accentresearch.dev/es/cursive/details/">
+<link rel="alternate" hreflang="fr" href="https://accentresearch.dev/fr/cursive/details/">
+<link rel="alternate" hreflang="hi" href="https://accentresearch.dev/hi/cursive/details/">
+<link rel="alternate" hreflang="it" href="https://accentresearch.dev/it/cursive/details/">
+<link rel="alternate" hreflang="ja" href="https://accentresearch.dev/ja/cursive/details/">
+<link rel="alternate" hreflang="ko" href="https://accentresearch.dev/ko/cursive/details/">
+<link rel="alternate" hreflang="nl" href="https://accentresearch.dev/nl/cursive/details/">
+<link rel="alternate" hreflang="pl" href="https://accentresearch.dev/pl/cursive/details/">
+<link rel="alternate" hreflang="pt" href="https://accentresearch.dev/pt/cursive/details/">
+<link rel="alternate" hreflang="ru" href="https://accentresearch.dev/ru/cursive/details/">
+<link rel="alternate" hreflang="tr" href="https://accentresearch.dev/tr/cursive/details/">
+<link rel="alternate" hreflang="uk" href="https://accentresearch.dev/uk/cursive/details/">
+<link rel="alternate" hreflang="zh-Hans" href="https://accentresearch.dev/zh-hans/cursive/details/">
+<link rel="alternate" hreflang="zh-Hant" href="https://accentresearch.dev/zh-hant/cursive/details/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="/hi/"><picture><source srcset="/logo-monogram-dark.svg" media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" height="512"></picture>Accent Research</a>
+  <nav><a href="/hi/hydroponics/">हाइड्रोपोनिक्स</a><a href="/hi/cursive/">Cursive</a><a href="/hi/support/">सहायता</a><a href="/hi/privacy/">गोपनीयता</a></nav>
+  <details class="lang-picker"><summary><svg class="lang-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>हिन्दी</summary><div class="lang-menu"><a href="/cursive/details/" hreflang="en" lang="en" dir="ltr">English</a><a href="/ar/cursive/details/" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="/de/cursive/details/" hreflang="de" lang="de" dir="ltr">Deutsch</a><a href="/es/cursive/details/" hreflang="es" lang="es" dir="ltr">Español</a><a href="/fr/cursive/details/" hreflang="fr" lang="fr" dir="ltr">Français</a><a href="/hi/cursive/details/" hreflang="hi" lang="hi" dir="ltr" aria-current="page">हिन्दी</a><a href="/it/cursive/details/" hreflang="it" lang="it" dir="ltr">Italiano</a><a href="/ja/cursive/details/" hreflang="ja" lang="ja" dir="ltr">日本語</a><a href="/ko/cursive/details/" hreflang="ko" lang="ko" dir="ltr">한국어</a><a href="/nl/cursive/details/" hreflang="nl" lang="nl" dir="ltr">Nederlands</a><a href="/pl/cursive/details/" hreflang="pl" lang="pl" dir="ltr">Polski</a><a href="/pt/cursive/details/" hreflang="pt" lang="pt" dir="ltr">Português</a><a href="/ru/cursive/details/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a href="/tr/cursive/details/" hreflang="tr" lang="tr" dir="ltr">Türkçe</a><a href="/uk/cursive/details/" hreflang="uk" lang="uk" dir="ltr">Українська</a><a href="/zh-hans/cursive/details/" hreflang="zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a><a href="/zh-hant/cursive/details/" hreflang="zh-Hant" lang="zh-Hant" dir="ltr">繁體中文</a></div></details>
+</header>
+<main>
+<h1>Cursive तकनीकी विवरण</h1>
+<p class="lead">Cursive आपके iPhone या iPad पर स्थानीय रूप से स्वाइप और टैप को टेक्स्ट में कैसे बदलता है, और ऐप बंडल में क्या-क्या शामिल है।</p>
+
+<details class="section" id="how-it-works">
+<summary><h2>Cursive कैसे काम करता है</h2></summary>
+<div class="section-body">
+<p>सब कुछ आपके iPhone या iPad पर स्थानीय रूप से मिलीसेकंड में चलता है, और कीबोर्ड मुख्य थ्रेड से अलग चलता है ताकि कुंजियाँ हमेशा तेज़ी से प्रतिक्रिया दें:</p>
+<ul>
+  <li><strong>ऑन-डिवाइस Core ML मॉडल:</strong> 0.64M-पैरामीटर वाला स्वाइप एन्कोडर आपकी उंगली के पथ को अक्षर की संभावनाओं में बदलता है, और 11.6M-पैरामीटर वाला वाक्य संदर्भ ट्रांसफ़ॉर्मर (एक n-gram तालिका के साथ मिश्रित) पिछले 16 शब्दों तक के संदर्भ में विकल्पों को स्कोर करता है।</li>
+  <li><strong>उपयोगकर्ता के नियंत्रण वाला नॉइज़ी-चैनल ऑटोकरेक्ट:</strong> डिफ़ॉल्ट रूप से संतुलित पर चालू (सावधानीपूर्वक, उत्सुक या बंद किया जा सकता है), यह 2D टैप स्थितियों को वाक्य संदर्भ के मुकाबले तौलता है, अगला शब्द स्पष्ट करने पर पहले वाले शब्द को सुधार सकता है, और यदि आप एक बैकस्पेस से सुधार रद्द करते हैं तो स्थायी रूप से पीछे हट जाता है।</li>
+  <li><strong>डिक्शनरी और इन-मेमोरी संदर्भ:</strong> बिना फ़िल्टर वाली ~173,000 शब्दों की अंतर्निहित डिक्शनरी, आपकी व्यक्तिगत डिक्शनरी, कम्पाइल किए गए Files डिक्शनरी पैक, और केवल मेमोरी में रखे जाने वाले आपके संपर्क नाम व iOS टेक्स्ट रिप्लेसमेंट।</li>
+  <li><strong>संरचना से गोपनीयता:</strong> Cursive <code>RequestsOpenAccess = NO</code> सेट करता है, इसलिए iOS कीबोर्ड एक्सटेंशन को नेटवर्क से ब्लॉक करता है और सेटिंग्स में “Allow Full Access” टॉगल दिखाता ही नहीं है, तथा CI बिल्ड जाँच नेटवर्किंग API पर रोक लगाती है।</li>
+</ul>
+<div class="diagram">
+  <button type="button" popovertarget="diagram-processing-chain"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img src="/cursive/media/processing-chain.svg" alt="ब्लॉक आरेख जो दर्शाता है कि Cursive स्वाइप या टाइप किए गए शब्द को टेक्स्ट में कैसे बदलता है" width="1400" height="802" loading="lazy"></picture></button>
+</div>
+</div>
+</details>
+<div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="बंद करें"><picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)"><img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"></picture><span aria-hidden="true">×</span></button></div>
+
+<details class="section" id="app-size">
+<summary><h2>ऐप के आकार का विवरण</h2></summary>
+<div class="section-body">
+<p>Cursive मुख्य मॉडल और अंग्रेज़ी (<code>en-US</code>) डिक्शनरी को बेस ऐप के साथ शामिल करता है ताकि अंग्रेज़ी तुरंत ऑफ़लाइन काम करे; वैकल्पिक अतिरिक्त भाषा पैक Apple द्वारा होस्ट किए जाते हैं (Managed Background Assets) और केवल मांगने पर <strong>सेटिंग्स → भाषाएँ</strong> से डाउनलोड होते हैं (बैकअप से बाहर)। प्रति-डिवाइस App Store Thinning से पहले, इंस्टॉल किया गया <code>arm64</code> बेस बंडल <strong>59.8 MB</strong> का है (<strong>~45.4 MB</strong> संपीड़ित डाउनलोड) — लगभग <strong>84%</strong> ऑफ़लाइन भाषा और जेस्चर डेटा तथा <strong>3.1 MB</strong> कम्पाइल किया गया Swift कोड, बिना किसी थर्ड-पार्टी फ़्रेमवर्क के।</p>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">घटक</th>
+      <th class="num" scope="col">इंस्टॉल किया गया</th>
+      <th class="num" scope="col">डाउनलोड</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>न्यूरल संदर्भ मॉडल</strong><br><span class="muted">fp16 में 11.6M-पैरामीटर वाला 256×4 Core ML ट्रांसफ़ॉर्मर और 32,768-शब्द की बाइनरी शब्दावली</span></td>
+      <td class="num">24.2 MB (40.4%)</td>
+      <td class="num">21.8 MB</td>
+    </tr>
+    <tr>
+      <td><strong>3-gram संदर्भ तालिका</strong><br><span class="muted">न्यूरल मॉडल के साथ मिश्रित स्थानीय बैकऑफ़ n-gram तालिका</span></td>
+      <td class="num">17.2 MB (28.7%)</td>
+      <td class="num">11.5 MB</td>
+    </tr>
+    <tr>
+      <td><strong>अंतर्निहित अंग्रेज़ी डिक्शनरी</strong><br><span class="muted">वास्तविक आवृत्तियों वाला मेमोरी-मैप्ड ~173,000-शब्द ट्राई लेक्सिकॉन</span></td>
+      <td class="num">7.4 MB (12.3%)</td>
+      <td class="num">3.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>कम्पाइल किए गए ऐप आइकन</strong><br><span class="muted">पहले से रेंडर की गई लाइट, डार्क, टिंटेड और Liquid Glass आइकन परतें, App Store द्वारा प्रति डिवाइस थिन की जाती हैं</span></td>
+      <td class="num">6.4 MB (10.6%)</td>
+      <td class="num">6.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>सभी कम्पाइल किया गया Swift कोड</strong><br><span class="muted">कंटेनर ऐप, कीबोर्ड एक्सटेंशन और साझा इंजन; शून्य थर्ड-पार्टी SDK</span></td>
+      <td class="num">3.1 MB (5.1%)</td>
+      <td class="num">1.3 MB</td>
+    </tr>
+    <tr>
+      <td><strong>स्वाइप जेस्चर एन्कोडर</strong><br><span class="muted">0.64M-पैरामीटर ConvNeXt CTC Core ML स्वाइप मॉडल</span></td>
+      <td class="num">1.4 MB (2.3%)</td>
+      <td class="num">1.2 MB</td>
+    </tr>
+    <tr>
+      <td><strong>इमोजी, फ़िल्टर और सूचनाएँ</strong><br><span class="muted">ऑफ़लाइन इमोजी खोज कैटलॉग, वैकल्पिक टाई-ब्रेक शब्द सूची, लाइसेंस और कोड सिग्नेचर</span></td>
+      <td class="num">0.3 MB (0.5%)</td>
+      <td class="num">0.1 MB</td>
+    </tr>
+    <tr class="total">
+      <td>कुल (थिनिंग से पहले)</td>
+      <td class="num">59.8 MB (100%)</td>
+      <td class="num">45.4 MB</td>
+    </tr>
+  </tbody>
+</table>
+<p>iOS कम्पाइल किए गए Core ML वेट्स, बाइनरी शब्दावली, ट्राई डिक्शनरी और n-gram तालिका को सीधे डिस्क से क्लीन रीड-ओनली पेजों के रूप में मेमोरी-मैप करता है, जिससे ~50 MB ऑफ़लाइन भाषा डेटा साथ होने के बावजूद कीबोर्ड एक्सटेंशन की सक्रिय RAM खपत कम रहती है।</p>
+</div>
+</details>
+
+<p><a href="/hi/cursive/">Cursive के बारे में</a> · <a href="https://apps.apple.com/app/cursive-swipe/id6834829912">App Store</a> · <a href="https://github.com/accent-research/cursive">सोर्स कोड (GitHub)</a> · <a href="/hi/cursive/privacy/">गोपनीयता नीति</a> · <a href="/hi/support/">सहायता</a></p>
+</main>
+<footer>
+  <p>© 2026 Accent Research LLC</p>
+</footer>
+</body>
+</html>
