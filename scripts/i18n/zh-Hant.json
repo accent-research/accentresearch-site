@@ -140,13 +140,48 @@
     "th_installed": "安裝大小",
     "th_download": "下載大小",
     "rows": [
-      ["神經網路語境模型", "fp16 格式的 11.6M 參數 256×4 Core ML Transformer 與 32,768 字二進位詞彙表", "24.2 MB (40.4%)", "21.8 MB"],
-      ["3-gram 語境表", "與神經網路模型融合使用的本機退避（backoff）n-gram 表格", "17.2 MB (28.7%)", "11.5 MB"],
-      ["內建英文辭典", "具真實世界頻率、採記憶體映射的約 173,000 字前綴樹（trie）辭典", "7.4 MB (12.3%)", "3.3 MB"],
-      ["編譯後 App 圖示", "預先算繪的淺色、深色、色調與 Liquid Glass 圖示圖層，由 App Store 依裝置精簡", "6.4 MB (10.6%)", "6.3 MB"],
-      ["全部編譯後 Swift 程式碼", "主容器 App、鍵盤擴充功能與共用引擎；零第三方 SDK", "3.1 MB (5.1%)", "1.3 MB"],
-      ["滑動手勢編碼器", "0.64M 參數 ConvNeXt CTC Core ML 滑動模型", "1.4 MB (2.3%)", "1.2 MB"],
-      ["表情符號、過濾與聲明", "離線表情符號搜尋目錄、選用的平手決勝（tie-break）字詞表、授權條款與程式碼簽章", "0.3 MB (0.5%)", "0.1 MB"]
+      [
+        "神經網路語境模型",
+        "fp16 格式的 11.6M 參數 256×4 Core ML Transformer 與 32,768 字二進位詞彙表",
+        "24.2 MB (40.4%)",
+        "21.8 MB"
+      ],
+      [
+        "3-gram 語境表",
+        "與神經網路模型融合使用的本機退避（backoff）n-gram 表格",
+        "17.2 MB (28.7%)",
+        "11.5 MB"
+      ],
+      [
+        "內建英文辭典",
+        "具真實世界頻率、採記憶體映射的約 173,000 字前綴樹（trie）辭典",
+        "7.4 MB (12.3%)",
+        "3.3 MB"
+      ],
+      [
+        "編譯後 App 圖示",
+        "預先算繪的淺色、深色、色調與 Liquid Glass 圖示圖層，由 App Store 依裝置精簡",
+        "6.4 MB (10.6%)",
+        "6.3 MB"
+      ],
+      [
+        "全部編譯後 Swift 程式碼",
+        "主容器 App、鍵盤擴充功能與共用引擎；零第三方 SDK",
+        "3.1 MB (5.1%)",
+        "1.3 MB"
+      ],
+      [
+        "滑動手勢編碼器",
+        "0.64M 參數 ConvNeXt CTC Core ML 滑動模型",
+        "1.4 MB (2.3%)",
+        "1.2 MB"
+      ],
+      [
+        "表情符號、過濾與聲明",
+        "離線表情符號搜尋目錄、選用的平手決勝（tie-break）字詞表、授權條款與程式碼簽章",
+        "0.3 MB (0.5%)",
+        "0.1 MB"
+      ]
     ],
     "total_label": "總計（精簡前）",
     "total_installed": "59.8 MB (100%)",
@@ -160,14 +195,14 @@
     "updated": "最後更新日期：2026 年 12 月 23 日。Cursive 由 Accent Research LLC（「我們」）發行。",
     "lead": "<strong>Cursive 不收集任何資料。</strong>你輸入的任何內容，以及你如何使用此 App 的任何資訊，都不會傳送給我們或任何其他人。",
     "net_h2": "無網路存取",
-    "net_p1": "Cursive 鍵盤絕不會要求<strong>完整取用權</strong>，因此 iOS 會阻止它使用網路。Cursive App 不含任何自訂網路程式碼：沒有分析、沒有當機回報、沒有廣告、沒有追蹤、沒有第三方 SDK，也沒有自訂伺服器。英文（<code>en-US</code>）與核心模型已內建於 App 中；App 唯一的網路活動，是你在<strong>設定 → 語言</strong>中明確點一下<strong>下載</strong>時，依需求選用下載由 Apple 託管的語言套件。Cursive 的原始碼——包含禁止一般網路連線 API 的建置檢查——已以 Apache License 2.0 授權開源於 <a href=\"https://github.com/accent-research/cursive\">GitHub</a>。",
+    "net_p1": "Cursive 鍵盤絕不會要求<strong>完整取用權</strong>，因此 iOS 會阻止它使用網路。Cursive App 不含任何自訂網路程式碼：沒有分析、沒有當機回報、沒有廣告、沒有追蹤、沒有第三方 SDK，也沒有自訂伺服器。英文（<code>en-US</code>）與核心模型已內建於 App 中；App 唯一的網路活動，是在首次啟動時下載一次符合你裝置語言、由 Apple 託管的語言套件（若有提供且尚未選取），在已安裝選用語言套件時向 Apple 檢查更新，以及當你在<strong>設定 → 語言</strong>中點一下<strong>下載</strong>、<strong>更新</strong>或<strong>全部更新</strong>時下載額外套件或更新。Cursive 的原始碼——包含禁止一般網路連線 API 的建置檢查——已以 Apache License 2.0 授權開源於 <a href=\"https://github.com/accent-research/cursive\">GitHub</a>。",
     "net_p2": "在密碼欄位中，iOS 會使用自己的系統鍵盤，因此 Cursive 永遠不會看到密碼內容。",
     "stays_h2": "留在你裝置上的資料",
     "stays_items": [
       "你在 App 中選擇的<strong>設定與主題</strong>。",
       "<strong>個人辭典</strong>：你自己新增或匯入的字詞。",
       "<strong>辭典套件</strong>：你從「檔案」匯入並在 App 內編譯供鍵盤讀取的字詞清單。",
-      "<strong>語言套件</strong>：你選擇在<strong>設定 → 語言</strong>中依需求向 Apple 下載的靜態辭典與語境檔案（排除於備份之外；不含任何輸入內容或個人資訊）。",
+      "<strong>語言套件</strong>：由 Apple 託管的靜態辭典與語境檔案（如果你的裝置語言符合選用套件，會在首次啟動時下載一次；或當你在<strong>設定 → 語言</strong>中點一下<strong>下載</strong>、<strong>更新</strong>或<strong>全部更新</strong>時下載；排除於備份之外；不含任何輸入內容或個人資訊）。",
       "<strong>已學習字詞</strong>（預設開啟，可關閉）：你完成輸入的字詞及其使用頻率，絕不儲存句子。選用的<strong>詞組搭配</strong>（預設關閉）只會記錄哪個字詞緊接在哪個字詞之後，絕不超過兩個字詞。在隱私模式或 App 標記為敏感的欄位（如密碼、驗證碼、卡號、電子郵件地址與網址）中，不會學習任何內容。",
       "你在鍵盤中選擇過的<strong>最近使用的表情符號</strong>。"
     ],

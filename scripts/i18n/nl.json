@@ -140,13 +140,48 @@
     "th_installed": "Geïnstalleerd",
     "th_download": "Download",
     "rows": [
-      ["Neuraal contextmodel", "Core ML-transformer met 11.6M parameters (256×4) in fp16 en binaire woordenschat van 32,768 woorden", "24.2 MB (40.4%)", "21.8 MB"],
-      ["3-gram contexttabel", "Lokale backoff n-gramtabel gecombineerd met het neurale model", "17.2 MB (28.7%)", "11.5 MB"],
-      ["Ingebouwd Engels woordenboek", "Memory-mapped trie-lexicon van ~173,000 woorden met werkelijke frequenties", "7.4 MB (12.3%)", "3.3 MB"],
-      ["Gecompileerde app-iconen", "Vooraf gerenderde lichte, donkere, getinte en Liquid Glass-icoonlagen, per apparaat verkleind door de App Store", "6.4 MB (10.6%)", "6.3 MB"],
-      ["Alle gecompileerde Swift-code", "Container-app, toetsenbordextensie en gedeelde engine; nul SDK’s van derden", "3.1 MB (5.1%)", "1.3 MB"],
-      ["Veeggebaar-encoder", "ConvNeXt CTC Core ML-veegmodel met 0.64M parameters", "1.4 MB (2.3%)", "1.2 MB"],
-      ["Emoji, filters & verklaringen", "Offline emoji-zoekcatalogus, optionele tie-break-woordenlijst, licenties en codehandtekeningen", "0.3 MB (0.5%)", "0.1 MB"]
+      [
+        "Neuraal contextmodel",
+        "Core ML-transformer met 11.6M parameters (256×4) in fp16 en binaire woordenschat van 32,768 woorden",
+        "24.2 MB (40.4%)",
+        "21.8 MB"
+      ],
+      [
+        "3-gram contexttabel",
+        "Lokale backoff n-gramtabel gecombineerd met het neurale model",
+        "17.2 MB (28.7%)",
+        "11.5 MB"
+      ],
+      [
+        "Ingebouwd Engels woordenboek",
+        "Memory-mapped trie-lexicon van ~173,000 woorden met werkelijke frequenties",
+        "7.4 MB (12.3%)",
+        "3.3 MB"
+      ],
+      [
+        "Gecompileerde app-iconen",
+        "Vooraf gerenderde lichte, donkere, getinte en Liquid Glass-icoonlagen, per apparaat verkleind door de App Store",
+        "6.4 MB (10.6%)",
+        "6.3 MB"
+      ],
+      [
+        "Alle gecompileerde Swift-code",
+        "Container-app, toetsenbordextensie en gedeelde engine; nul SDK’s van derden",
+        "3.1 MB (5.1%)",
+        "1.3 MB"
+      ],
+      [
+        "Veeggebaar-encoder",
+        "ConvNeXt CTC Core ML-veegmodel met 0.64M parameters",
+        "1.4 MB (2.3%)",
+        "1.2 MB"
+      ],
+      [
+        "Emoji, filters & verklaringen",
+        "Offline emoji-zoekcatalogus, optionele tie-break-woordenlijst, licenties en codehandtekeningen",
+        "0.3 MB (0.5%)",
+        "0.1 MB"
+      ]
     ],
     "total_label": "Totaal (vóór thinning)",
     "total_installed": "59.8 MB (100%)",
@@ -160,14 +195,14 @@
     "updated": "Laatst bijgewerkt op 23 december 2026. Accent Research LLC (“wij”) publiceert Cursive.",
     "lead": "<strong>Cursive verzamelt geen gegevens.</strong> Niets van wat je typt en niets over hoe je de app gebruikt wordt naar ons of naar iemand anders verstuurd.",
     "net_h2": "Geen netwerktoegang",
-    "net_p1": "Het Cursive-toetsenbord vraagt nooit om <strong>Volledige toegang</strong>, zodat iOS voorkomt dat het het netwerk gebruikt. De Cursive-app bevat geen eigen netwerkcode: geen analyses, geen crashrapportages, geen advertenties, geen tracking, geen SDK’s van derden en geen eigen servers. Engels (<code>en-US</code>) en de kernmodellen zijn in de app ingebouwd; de enige netwerkactiviteit van de app bestaat uit optionele downloads strikt op aanvraag van door Apple gehoste taalpakketten wanneer je in <strong>Instellingen → Talen</strong> uitdrukkelijk op <strong>Download</strong> tikt. De broncode van Cursive — inclusief de buildcontrole die algemene netwerk-API’s verbiedt — is open source onder de Apache License 2.0 op <a href=\"https://github.com/accent-research/cursive\">GitHub</a>.",
+    "net_p1": "Het Cursive-toetsenbord vraagt nooit om <strong>Volledige toegang</strong>, zodat iOS voorkomt dat het het netwerk gebruikt. De Cursive-app bevat geen eigen netwerkcode: geen analyses, geen crashrapportages, geen advertenties, geen tracking, geen SDK’s van derden en geen eigen servers. Engels (<code>en-US</code>) en de kernmodellen zijn in de app ingebouwd; de enige netwerkactiviteit van de app is het eenmalig bij de eerste keer openen downloaden van het bij je apparaat passende, door Apple gehoste taalpakket (indien beschikbaar en nog niet gekozen), het controleren op updates bij Apple wanneer optionele taalpakketten zijn geïnstalleerd, en het downloaden van extra pakketten of updates wanneer je in <strong>Instellingen → Talen</strong> op <strong>Download</strong>, <strong>Werk bij</strong> of <strong>Werk alles bij</strong> tikt. De broncode van Cursive — inclusief de buildcontrole die algemene netwerk-API’s verbiedt — is open source onder de Apache License 2.0 op <a href=\"https://github.com/accent-research/cursive\">GitHub</a>.",
     "net_p2": "In wachtwoordvelden gebruikt iOS zijn eigen toetsenbord, zodat Cursive die nooit ziet.",
     "stays_h2": "Wat op je apparaat blijft",
     "stays_items": [
       "<strong>Instellingen en thema’s</strong> die je in de app kiest.",
       "<strong>Je persoonlijk woordenboek</strong>: woorden die je zelf toevoegt of importeert.",
       "<strong>Woordenboekpakketten</strong>: woordenlijsten die je uit Bestanden importeert en in de app compileert zodat het toetsenbord ze kan lezen.",
-      "<strong>Taalpakketten</strong>: statische woordenboek- en contextbestanden die je op aanvraag van Apple downloadt in <strong>Instellingen → Talen</strong> (uitgesloten van back-ups; niets getypts of persoonlijks).",
+      "<strong>Taalpakketten</strong>: statische, door Apple gehoste woordenboek- en contextbestanden (eenmalig gedownload bij de eerste keer openen als je apparaattaal overeenkomt met een optioneel pakket, of wanneer je in <strong>Instellingen → Talen</strong> op <strong>Download</strong>, <strong>Werk bij</strong> of <strong>Werk alles bij</strong> tikt; uitgesloten van back-ups; niets getypts of persoonlijks).",
       "<strong>Geleerde woorden</strong> (standaard aan, kan worden uitgezet): woorden die je volledig typt en hoe vaak je ze gebruikt, nooit hele zinnen. Optionele <strong>woordparen</strong> (standaard uit) onthouden welk woord je direct na welk ander woord gebruikte, nooit meer dan twee woorden samen. Er wordt niets geleerd in de privémodus of in velden die een app als gevoelig markeert, zoals wachtwoorden, codes, kaartnummers, e-mailadressen en webadressen.",
       "<strong>Recente emoji</strong> die je op het toetsenbord hebt gekozen."
     ],
