@@ -77,7 +77,7 @@
       "<strong>iPad：</strong><strong>キー → iPad キー</strong>で<strong>全幅</strong>、<strong>コンパクト</strong>（中央に寄せた狭幅レイアウトでスワイプ距離を短縮）、または<strong>分割</strong>（両手親指スワイプ向けに左右へ分割）を選択できます。キーボード上部メニューにも<strong>分割</strong>のクイック切り替えがあります。"
     ],
     "howto_layouts_h3": "レイアウト、テーマ、操作性の配慮",
-    "howto_layouts_p": "<strong>キー → レイアウト</strong>から <strong>QWERTY</strong>、<strong>Dvorak</strong>、<strong>Colemak</strong>、<strong>Colemak-DH</strong>、<strong>Workman</strong>、<strong>KASROZ</strong>、<strong>ClearFlow</strong> を切り替えられます（<strong>スワイプ練習</strong>では現在の設定を変更せずに新しいレイアウトを練習できます）。<strong>テーマ</strong>でライト／ダークの配色や Liquid Glass をカスタマイズしたり、<strong>キー</strong>および<strong>スワイプ</strong>で<strong>スティッキー Shift</strong>、<strong>スティッキー 123</strong>、<strong>常に大文字キーを表示</strong>、広めの<strong>スワイプ開始距離</strong>を設定したりできます。",
+    "howto_layouts_p": "<strong>キー → レイアウト</strong>から <strong>QWERTY</strong>、<strong>Dvorak</strong>、<strong>Colemak</strong>、<strong>Colemak-DH</strong>、<strong>Workman</strong>、<strong>KASROZ</strong>、<strong>ClearFlow</strong>（英語）を切り替えられます（<strong>スワイプ練習</strong>では現在の設定を変更せずに新しいレイアウトを練習できます）。<strong>テーマ</strong>でライト／ダークの配色や Liquid Glass をカスタマイズしたり、<strong>キー</strong>および<strong>スワイプ</strong>で<strong>スティッキー Shift</strong>、<strong>スティッキー 123</strong>、<strong>常に大文字キーを表示</strong>、広めの<strong>スワイプ開始距離</strong>を設定したりできます。",
     "features_summary": "主な機能",
     "features_items": [
       "<strong>あなたの言葉、あなたのコントロール：</strong>隠されたブロックリストはなく、スラングや卑語も実際の使用頻度のまま扱います。誤スワイプ防止のためデフォルトでは差別語のみ僅差の同点時に後ろへ下げますが、いつでもフィルターなしに切り替えたり、卑語も控えめにしたり、個別の単語の候補を減らす・無効化する設定ができます。",
@@ -85,7 +85,7 @@
       "<strong>ユーザー辞書と辞書パック：</strong>ワンタップで単語を追加し、ユーザー辞書を管理したり、ファイルから 10,000 語上限なしの大規模な単語リストをコンパイルしたりできます。",
       "<strong>メモリ内での連絡先とユーザ辞書変換：</strong>フルアクセスなし、ディスク書き込みなしで連絡先の名前を認識し、iOS のユーザ辞書ショートカットを展開します。",
       "<strong>任意の学習機能とプライベートモード：</strong>誤字ガード付きで単語（および任意の語対）をオンデバイス学習し、プライベートモード中は一時停止、機密フィールドでは一切学習しません。",
-      "<strong>25 言語・21 レイアウトとローカライズ UI：</strong>英語（米国）をオフラインで内蔵し、さらに Apple がホストする 24 の任意のオンデマンド言語パック（英語 UK/CA/AU、スペイン語、フランス語 FR/CA、ドイツ語、ポルトガル語、イタリア語、オランダ語、トルコ語、ポーランド語、スウェーデン語、ノルウェー語、デンマーク語、フィンランド語、チェコ語、スロバキア語、ハンガリー語、ルーマニア語、カタロニア語、インドネシア語、ベトナム語、マレー語）を提供。QWERTY、QWERTY (Ñ)、Türkçe Q、Türkçe F、QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)、QWERTZ、QWERTZ (ÄÖÜ)、AZERTY、BÉPO、Neo 2、Dvorak、Dvorak (DE)、Dvorak (Ñ)、Nativo、Colemak、Colemak-DH、Workman に加え、学習用ゲーム付きの KASROZ と ClearFlow を含む全 21 種の地域・エルゴノミクスレイアウトに対応。Apple テンプレート準拠の句読点と、使用中の言語に自動追従する 7 言語の UI メニューを備えています。",
+      "<strong>25 言語・21 レイアウトとローカライズ UI：</strong>英語（米国）をオフラインで内蔵し、さらに Apple がホストする 24 の任意のオンデマンド言語パック（英語 UK/CA/AU、スペイン語、フランス語 FR/CA、ドイツ語、ポルトガル語、イタリア語、オランダ語、トルコ語、ポーランド語、スウェーデン語、ノルウェー語、デンマーク語、フィンランド語、チェコ語、スロバキア語、ハンガリー語、ルーマニア語、カタロニア語、インドネシア語、ベトナム語、マレー語）を提供。QWERTY、QWERTY (Ñ)、Türkçe Q、Türkçe F、QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)、QWERTZ、QWERTZ (ÄÖÜ)、AZERTY、BÉPO、Neo 2、Dvorak、Dvorak (DE)、Dvorak (Ñ)、Nativo、Colemak、Colemak-DH、Workman に加え、学習用ゲーム付きの KASROZ と ClearFlow（英語）を含む全 21 種の地域・エルゴノミクスレイアウトに対応。Apple テンプレート準拠の句読点と、使用中の言語に自動追従する 7 言語の UI メニューを備えています。",
       "<strong>iPhone と iPad に最適化：</strong>iPhone では片手モード、iPad では両手親指で 1 単語をスワイプできる分割キーボードを含む全幅・コンパクト・分割の各レイアウトに対応。配色パレット、ライト／ダークテーマ、Liquid Glass も自由にカスタマイズできます。",
       "<strong>アクセシビリティと操作オプション：</strong>VoiceOver、音声コントロール、ダイナミックタイプ・太字テキスト、常に大文字キー、高コントラスト適応、視差効果を減らす、スティッキー Shift・スティッキー 123、調整可能なスワイプ開始距離に対応。"
     ],

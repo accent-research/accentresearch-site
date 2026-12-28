@@ -77,7 +77,7 @@
       "<strong>iPad:</strong> <strong>키 → iPad 키</strong>에서 <strong>전체 너비</strong>, <strong>컴팩트</strong>(스와이프 거리가 짧은 중앙 정렬 좁은 블록) 또는 <strong>분할</strong>(두 엄지 스와이프를 위해 양쪽 가장자리에 반씩 배치)을 선택할 수 있으며, 키보드 상단 바 메뉴에 빠른 <strong>분할</strong> 단축 버튼이 있습니다."
     ],
     "howto_layouts_h3": "레이아웃, 테마 및 입력 편의 기능",
-    "howto_layouts_p": "<strong>키 → 레이아웃</strong>에서 <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong>, <strong>ClearFlow</strong> 사이를 전환할 수 있습니다(<strong>스와이프 연습</strong>에서는 활성 설정을 바꾸지 않고 새 레이아웃을 익힐 수 있습니다). <strong>테마</strong>에서 라이트/다크 색상 팔레트와 Liquid Glass를 사용자화하고, <strong>키</strong>와 <strong>스와이프</strong>에서 <strong>고정 Shift</strong>, <strong>고정 123</strong>, <strong>항상 대문자 키 표시</strong>, 더 넓은 <strong>스와이프 시작 거리</strong>를 켤 수 있습니다.",
+    "howto_layouts_p": "<strong>키 → 레이아웃</strong>에서 <strong>QWERTY</strong>, <strong>Dvorak</strong>, <strong>Colemak</strong>, <strong>Colemak-DH</strong>, <strong>Workman</strong>, <strong>KASROZ</strong>, <strong>ClearFlow</strong>(영어) 사이를 전환할 수 있습니다(<strong>스와이프 연습</strong>에서는 활성 설정을 바꾸지 않고 새 레이아웃을 익힐 수 있습니다). <strong>테마</strong>에서 라이트/다크 색상 팔레트와 Liquid Glass를 사용자화하고, <strong>키</strong>와 <strong>스와이프</strong>에서 <strong>고정 Shift</strong>, <strong>고정 123</strong>, <strong>항상 대문자 키 표시</strong>, 더 넓은 <strong>스와이프 시작 거리</strong>를 켤 수 있습니다.",
     "features_summary": "주요 기능",
     "features_items": [
       "<strong>내 손안에서 제어하는 단어:</strong> 속어와 비속어도 숨겨진 차단 목록 없이 실제 빈도 그대로 유지됩니다. 비하 표현은 실수로 인한 오입력을 막기 위해 근소한 경합 상황에서만 기본으로 순위가 밀리며, 언제든 필터 없음으로 전환하거나 욕설 빈도도 낮추고 개별 단어를 덜 추천하거나 끌 수 있습니다.",
@@ -85,7 +85,7 @@
       "<strong>개인 사전 &amp; 사전 팩:</strong> 한 번의 탭으로 단어를 추가하고 개인 사전을 관리하며, 파일 앱의 대용량 단어 목록을 10,000개 제한 없이 컴파일할 수 있습니다.",
       "<strong>RAM에서만 처리되는 연락처 &amp; 텍스트 대치:</strong> 전체 접근이나 디스크 기록 없이 연락처 이름을 인식하고 iOS 텍스트 대치 단축어를 확장합니다.",
       "<strong>선택적 학습 &amp; 프라이빗 모드:</strong> 오타 방지 기능과 함께 기기 내에서 단어(및 선택적 단어 쌍)를 학습하며, 프라이빗 모드에서는 일시 중지되고 민감한 필드에서는 절대 학습하지 않습니다.",
-      "<strong>현지화된 UI를 갖춘 25개 언어 &amp; 21개 레이아웃:</strong> 영어(미국) 오프라인 기본 내장 및 Apple 호스팅 24개 선택 온디맨드 팩(영어 UK/CA/AU, 스페인어, 프랑스어 FR/CA, 독일어, 포르투갈어, 이탈리아어, 네덜란드어, 튀르키예어, 폴란드어, 스웨덴어, 노르웨이어, 덴마크어, 핀란드어, 체코어, 슬로바키아어, 헝가리어, 루마니아어, 카탈루냐어, 인도네시아어, 베트남어, 말레이어) 지원; QWERTY, QWERTY (Ñ), Türkçe Q, Türkçe F, QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ), QWERTZ, QWERTZ (ÄÖÜ), AZERTY, BÉPO, Neo 2, Dvorak, Dvorak (DE), Dvorak (Ñ), Nativo, Colemak, Colemak-DH, Workman, 그리고 새 키보드 레이아웃 학습 게임이 포함된 KASROZ와 ClearFlow 등 21개 지역·인체공학적 레이아웃 제공; Apple 표준 구두점 및 활성 언어를 따르는 7개 언어 UI 메뉴 지원.",
+      "<strong>현지화된 UI를 갖춘 25개 언어 &amp; 21개 레이아웃:</strong> 영어(미국) 오프라인 기본 내장 및 Apple 호스팅 24개 선택 온디맨드 팩(영어 UK/CA/AU, 스페인어, 프랑스어 FR/CA, 독일어, 포르투갈어, 이탈리아어, 네덜란드어, 튀르키예어, 폴란드어, 스웨덴어, 노르웨이어, 덴마크어, 핀란드어, 체코어, 슬로바키아어, 헝가리어, 루마니아어, 카탈루냐어, 인도네시아어, 베트남어, 말레이어) 지원; QWERTY, QWERTY (Ñ), Türkçe Q, Türkçe F, QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ), QWERTZ, QWERTZ (ÄÖÜ), AZERTY, BÉPO, Neo 2, Dvorak, Dvorak (DE), Dvorak (Ñ), Nativo, Colemak, Colemak-DH, Workman, 그리고 새 키보드 레이아웃 학습 게임이 포함된 KASROZ와 ClearFlow(영어) 등 21개 지역·인체공학적 레이아웃 제공; Apple 표준 구두점 및 활성 언어를 따르는 7개 언어 UI 메뉴 지원.",
       "<strong>iPhone &amp; iPad 최적화:</strong> iPhone용 한 손 모드, iPad용 전체 너비·컴팩트·분할 키보드(양쪽 엄지로 한 단어 스와이프 가능), 자유롭게 사용자화할 수 있는 색상 팔레트, 라이트/다크 테마, Liquid Glass를 지원합니다.",
       "<strong>손쉬운 사용 및 운동 보조 옵션:</strong> VoiceOver, Voice Control, Dynamic Type &amp; 볼드체 텍스트, 항상 대문자 키, 고대비 적응, 동작 줄이기, 고정 Shift 및 고정 123, 조절 가능한 스와이프 시작 거리를 제공합니다."
     ],

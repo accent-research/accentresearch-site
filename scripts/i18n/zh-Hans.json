@@ -77,7 +77,7 @@
       "<strong>iPad：</strong>在<strong>按键 → iPad 按键</strong>中选择<strong>全宽</strong>、<strong>紧凑</strong>（居中收窄，滑动距离更短）或<strong>拆分</strong>（分居两侧边缘，便于双拇指滑动）；键盘顶部菜单中也提供快捷的<strong>拆分</strong>按钮。"
     ],
     "howto_layouts_h3": "布局、主题与操作舒适度",
-    "howto_layouts_p": "在<strong>按键 → 布局</strong>中可在 <strong>QWERTY</strong>、<strong>Dvorak</strong>、<strong>Colemak</strong>、<strong>Colemak-DH</strong>、<strong>Workman</strong>、<strong>KASROZ</strong> 和 <strong>ClearFlow</strong> 之间切换（也可在<strong>练习滑动</strong>中体验新布局，而不改变当前设置）。在<strong>主题</strong>中自定义浅色与深色配色及 Liquid Glass 效果，或在<strong>按键</strong>和<strong>滑动</strong>中开启<strong>粘滞 Shift</strong>、<strong>粘滞 123</strong>、<strong>始终显示大写字母键</strong>以及更大的<strong>滑动起始距离</strong>。",
+    "howto_layouts_p": "在<strong>按键 → 布局</strong>中可在 <strong>QWERTY</strong>、<strong>Dvorak</strong>、<strong>Colemak</strong>、<strong>Colemak-DH</strong>、<strong>Workman</strong>、<strong>KASROZ</strong> 和 <strong>ClearFlow</strong>（英语）之间切换（也可在<strong>练习滑动</strong>中体验新布局，而不改变当前设置）。在<strong>主题</strong>中自定义浅色与深色配色及 Liquid Glass 效果，或在<strong>按键</strong>和<strong>滑动</strong>中开启<strong>粘滞 Shift</strong>、<strong>粘滞 123</strong>、<strong>始终显示大写字母键</strong>以及更大的<strong>滑动起始距离</strong>。",
     "features_summary": "功能特性",
     "features_items": [
       "<strong>你的词汇，由你掌控：</strong>俚语与粗口保持真实使用频率，没有隐藏屏蔽列表；为避免误触邻键，侮辱性词汇默认在接近的候选平局中靠后，你也可以随时切换为“不过滤”、同时调低粗口优先级，或减少推荐及关闭任意单个词汇。",
@@ -85,7 +85,7 @@
       "<strong>个人词典与词典包：</strong>一键添加词汇、管理个人词典，或从“文件”编译大型词表，无 10,000 词上限。",
       "<strong>内存中的通讯录与文本替换：</strong>无需“完全访问”或写入磁盘，即可识别联系人姓名并展开你的 iOS 文本替换快捷短语。",
       "<strong>可选学习与隐私模式：</strong>在端侧学习词汇（及可选的词对），内置拼写错误防护；在隐私模式下暂停学习，绝不在敏感输入框中学习。",
-      "<strong>25 种语言与 21 种布局，界面本地化：</strong>离线内置英语（美国），另提供 24 个由 Apple 托管的可选按需语言包（英语 UK/CA/AU、西班牙语、法语 FR/CA、德语、葡萄牙语、意大利语、荷兰语、土耳其语、波兰语、瑞典语、挪威语、丹麦语、芬兰语、捷克语、斯洛伐克语、匈牙利语、罗马尼亚语、加泰罗尼亚语、印度尼西亚语、越南语和马来语）；21 种区域与人体工学布局，包括 QWERTY、QWERTY (Ñ)、Türkçe Q、Türkçe F、QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)、QWERTZ、QWERTZ (ÄÖÜ)、AZERTY、BÉPO、Neo 2、Dvorak、Dvorak (DE)、Dvorak (Ñ)、Nativo、Colemak、Colemak-DH、Workman，以及自带新布局学习小游戏的 KASROZ 和 ClearFlow；配有 Apple 模板标点和跟随当前语言的 7 种语言 UI 菜单。",
+      "<strong>25 种语言与 21 种布局，界面本地化：</strong>离线内置英语（美国），另提供 24 个由 Apple 托管的可选按需语言包（英语 UK/CA/AU、西班牙语、法语 FR/CA、德语、葡萄牙语、意大利语、荷兰语、土耳其语、波兰语、瑞典语、挪威语、丹麦语、芬兰语、捷克语、斯洛伐克语、匈牙利语、罗马尼亚语、加泰罗尼亚语、印度尼西亚语、越南语和马来语）；21 种区域与人体工学布局，包括 QWERTY、QWERTY (Ñ)、Türkçe Q、Türkçe F、QWERTY (ÅÄÖ/ÅØÆ/ÅÆØ)、QWERTZ、QWERTZ (ÄÖÜ)、AZERTY、BÉPO、Neo 2、Dvorak、Dvorak (DE)、Dvorak (Ñ)、Nativo、Colemak、Colemak-DH、Workman，以及自带新布局学习小游戏的 KASROZ 和 ClearFlow（英语）；配有 Apple 模板标点和跟随当前语言的 7 种语言 UI 菜单。",
       "<strong>专为 iPhone 与 iPad 打造：</strong>iPhone 支持单手模式；iPad 提供全宽、紧凑和拆分键盘（双拇指可接力滑动同一单词）；支持高度自定义配色、浅色/深色主题与 Liquid Glass。",
       "<strong>辅助功能与运动舒适选项：</strong>支持旁白（VoiceOver）、语音控制（Voice Control）、动态字体（Dynamic Type）与粗体文本、始终大写按键、高对比度自适应、减弱动态效果、粘滞 Shift 与粘滞 123，以及可调节的滑动起始距离。"
     ],
