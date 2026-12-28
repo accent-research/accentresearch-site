@@ -250,7 +250,7 @@ def build_cursive(lang: str, data: dict) -> str:
             {
                 "@type": "MobileApplication",
                 "name": "Cursive Swipe Keyboard",
-                "alternateName": "Cursive",
+                "alternateName": ["Cursive Swipe", "Cursive"],
                 "url": url,
                 "inLanguage": lang,
                 "downloadUrl": "https://apps.apple.com/app/cursive-swipe/id6834829912",
@@ -337,7 +337,7 @@ def build_cursive(lang: str, data: dict) -> str:
         for item in page["faq"]
     )
     body = "\n".join([
-        '<h1 class="app"><img src="/cursive/media/icon.svg" alt="" width="76" height="76">Cursive</h1>',
+        '<h1 class="app"><img src="/cursive/media/icon.svg" alt="" width="76" height="76">Cursive Swipe</h1>',
         f'<p class="lead">{esc(page["lead"])}</p>',
         f'<p>{localize_html_links(page["intro_p1"], lang)}</p>',
         f'<p>{localize_html_links(page["intro_p2"], lang)}</p>',
