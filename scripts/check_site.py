@@ -123,6 +123,11 @@ class StrictSiteHTMLParser(HTMLParser):
             for url_attr in ("href", "src"):
                 if url_attr in attr_map:
                     self.links.append((lower, attr_map[url_attr], line))
+            if "srcset" in attr_map:
+                for candidate in attr_map["srcset"].split(","):
+                    parts = candidate.strip().split()
+                    if parts:
+                        self.links.append((lower, parts[0], line))
 
         if lower not in VOID_ELEMENTS:
             self.stack.append((lower, line))

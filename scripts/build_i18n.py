@@ -43,9 +43,9 @@ DIR_BY_CODE = {code: direction for code, _, direction in LOCALES}
 
 PAGES: list[tuple[str, str, str]] = [
     ("home", "", "2026-12-24"),
-    ("cursive", "cursive/", "2026-12-24"),
+    ("cursive", "cursive/", "2026-12-29"),
     ("details", "cursive/details/", "2026-12-24"),
-    ("cursive_privacy", "cursive/privacy/", "2026-12-24"),
+    ("cursive_privacy", "cursive/privacy/", "2026-12-29"),
     ("support", "support/", "2026-12-24"),
     ("hydroponics", "hydroponics/", "2026-12-24"),
     ("privacy", "privacy/", "2026-12-24"),
@@ -244,6 +244,7 @@ def build_cursive(lang: str, data: dict) -> str:
     page = data["cursive"]
     common = data["common"]
     url = page_url(lang, "cursive/")
+    media_dir = "/cursive/media" if lang == "en" else f"/cursive/media/{lang}"
     json_ld = {
         "@context": "https://schema.org",
         "@graph": [
@@ -260,7 +261,7 @@ def build_cursive(lang: str, data: dict) -> str:
                 "softwareVersion": "1.2",
                 "license": "https://www.apache.org/licenses/LICENSE-2.0",
                 "isAccessibleForFree": False,
-                "image": f"{SITE_ORIGIN}/cursive/media/swiping-dark.webp",
+                "image": f"{SITE_ORIGIN}{media_dir}/swiping-dark.webp",
                 "description": page["description"],
                 "author": {
                     "@type": "Organization",
@@ -296,7 +297,7 @@ def build_cursive(lang: str, data: dict) -> str:
         f'<meta property="og:title" content="{esc(page["title"])}">',
         f'<meta property="og:description" content="{esc(page["og_description"])}">',
         f'<meta property="og:url" content="{url}">',
-        f'<meta property="og:image" content="{SITE_ORIGIN}/cursive/media/swiping-dark.webp">',
+        f'<meta property="og:image" content="{SITE_ORIGIN}{media_dir}/swiping-dark.webp">',
         '<meta property="og:image:width" content="600">',
         '<meta property="og:image:height" content="1304">',
         f'<meta property="og:image:alt" content="{esc(page["og_image_alt"])}">',
@@ -311,15 +312,16 @@ def build_cursive(lang: str, data: dict) -> str:
 
     shots = [
         ("swiping", page["shot_swiping_alt"]),
-        ("practice", page["shot_practice_alt"]),
         ("themes", page["shot_themes_alt"]),
         ("dictionary", page["shot_dictionary_alt"]),
         ("privacy", page["shot_privacy_alt"]),
     ]
+    if lang == "en":
+        shots.insert(1, ("practice", page["shot_practice_alt"]))
     shot_buttons = "\n".join(
         f'  <button type="button" popovertarget="shot-{name}"><picture>'
-        f'<source srcset="/cursive/media/{name}-dark.webp" media="(prefers-color-scheme: dark)">'
-        f'<img src="/cursive/media/{name}-light.webp" alt="{esc(alt)}" width="600" height="1304" loading="lazy">'
+        f'<source srcset="{media_dir}/{name}-dark.webp" media="(prefers-color-scheme: dark)">'
+        f'<img src="{media_dir}/{name}-light.webp" alt="{esc(alt)}" width="600" height="1304" loading="lazy">'
         f"</picture></button>"
         for name, alt in shots
     )
@@ -327,8 +329,8 @@ def build_cursive(lang: str, data: dict) -> str:
     shot_viewers = "\n".join(
         f'<div class="viewer" id="shot-{name}" popover><button type="button" popovertarget="shot-{name}" '
         f'popovertargetaction="hide" aria-label="{close_label}"><picture>'
-        f'<source srcset="/cursive/media/{name}-dark.webp" media="(prefers-color-scheme: dark)">'
-        f'<img src="/cursive/media/{name}-light.webp" alt="" width="600" height="1304" loading="lazy">'
+        f'<source srcset="{media_dir}/{name}-dark.webp" media="(prefers-color-scheme: dark)">'
+        f'<img src="{media_dir}/{name}-light.webp" alt="" width="600" height="1304" loading="lazy">'
         f'</picture><span aria-hidden="true">×</span></button></div>'
         for name, _ in shots
     )
