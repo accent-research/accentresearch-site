@@ -34,7 +34,7 @@
     "title": "Cursive Swipe Keyboard — 私密、精準的 iOS 鍵盤",
     "description": "Cursive 是一款專為 iPhone 與 iPad 打造的私密、精準、離線滑動與點按鍵盤。無需完整取用權、零遙測且完全開源。",
     "og_description": "透過裝置端 Core ML 滑動辨識與使用者可控的雜訊通道自動修正，準確輸入你想表達的內容。無需完整取用權——零網路存取、零遙測、開源。",
-    "og_image_alt": "在深色模式的 iPhone 上使用 Cursive Swipe Keyboard 滑動輸入字詞",
+    "og_image_alt": "在深色模式的 iPhone 上使用 Cursive Swipe Keyboard 的注音鍵盤輸入繁體中文",
     "ld_os": "iOS 26.0 或以上版本、iPadOS 26.0 或以上版本",
     "lead": "專為 iPhone 與 iPad 打造的私密、精準滑動輸入鍵盤，讓你輸入的一切都只留在裝置上。",
     "intro_p1": "Cursive 在關閉「完整取用權」的狀態下運作，因此 iOS 本身會阻擋它存取網路，且 App 內不含任何分析、廣告、追蹤或自訂伺服器（選用的額外語言套件由 Apple 託管，並僅在<strong>設定 → 語言</strong>中依需求手動下載）。辭典中的每個字詞皆保留其真實世界的使用頻率，沒有<a href=\"https://swipeblocked.com\">隱藏的滑動或詞組封鎖清單</a>，也不會暗中替換你想輸入的字詞。學習功能為選用、透明可見，並可一鍵清除。關於裝置端模型的運作方式與 App 容量細目，請參閱<a href=\"/cursive/details/\">技術細節</a>。",
@@ -90,7 +90,7 @@
       "<strong>輔助使用 &amp; 操作選項：</strong>支援 VoiceOver、語音控制、動態字體 &amp; 粗體文字、永遠顯示大寫按鍵、高對比調整、減少動態效果、固定 Shift 與固定 123，以及可調式滑動起始距離。"
     ],
     "screenshots_summary": "螢幕截圖",
-    "shot_swiping_alt": "在試用欄位中滑動輸入字詞，按鍵上顯示滑動軌跡，上方列出替代候選詞",
+    "shot_swiping_alt": "在試用欄位中使用注音鍵盤輸入繁體中文，上方顯示選字候選詞",
     "shot_practice_alt": "在限時字詞遊戲中練習五排式 KASROZ 滑動鍵盤配置，該字詞的按鍵會高亮顯示",
     "shot_themes_alt": "在主題選擇器中預覽 Solarized Dark 鍵盤主題",
     "shot_dictionary_alt": "搜尋內建辭典",
