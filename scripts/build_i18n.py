@@ -119,6 +119,44 @@ def render_lang_picker(current_lang: str, rel_dir: str, link_to_home: bool = Fal
     )
 
 
+def render_themed_img(
+    light_src: str,
+    dark_src: str,
+    alt: str,
+    width: int,
+    height: int,
+    extra_class: str = "",
+    lazy: bool = False,
+) -> str:
+    cls_prefix = f"{extra_class} " if extra_class else ""
+    lazy_attr = ' loading="lazy"' if lazy else ""
+    esc_alt = esc(alt)
+    return (
+        f'<img class="{cls_prefix}theme-light" src="{light_src}" alt="{esc_alt}" '
+        f'width="{width}" height="{height}"{lazy_attr}>'
+        f'<img class="{cls_prefix}theme-dark" src="{dark_src}" alt="{esc_alt}" '
+        f'width="{width}" height="{height}"{lazy_attr}>'
+    )
+
+
+def render_theme_toggle(toggle_label: str) -> str:
+    label = esc(toggle_label)
+    return (
+        f'<input class="theme-toggle" id="theme-toggle" type="checkbox">'
+        f'<label class="theme-btn" for="theme-toggle" title="{label}">'
+        f'<span class="sr-only">{label}</span>'
+        f'<svg class="theme-icon icon-moon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">'
+        f'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>'
+        f'</svg>'
+        f'<svg class="theme-icon icon-sun" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">'
+        f'<circle cx="12" cy="12" r="4"></circle>'
+        f'<path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41'
+        f'M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>'
+        f'</svg>'
+        f'</label>'
+    )
+
+
 def render_header(lang: str, data: dict, rel_dir: str, link_to_home: bool = False) -> str:
     nav = data["nav"]
     home_href = page_path(lang, "")
@@ -127,16 +165,16 @@ def render_header(lang: str, data: dict, rel_dir: str, link_to_home: bool = Fals
     support_href = page_path(lang, "support/")
     privacy_href = page_path(lang, "privacy/")
     picker = render_lang_picker(lang, rel_dir, link_to_home=link_to_home)
+    toggle = render_theme_toggle(data["common"]["toggle_theme"])
+    monogram = render_themed_img("/logo-monogram.svg", "/logo-monogram-dark.svg", "", 350, 512)
     return (
         "<header>\n"
-        f'  <a class="name" href="{home_href}"><picture><source srcset="/logo-monogram-dark.svg" '
-        'media="(prefers-color-scheme: dark)"><img src="/logo-monogram.svg" alt="" width="350" '
-        'height="512"></picture>Accent Research</a>\n'
+        f'  <a class="name" href="{home_href}">{monogram}Accent Research</a>\n'
         f'  <nav><a href="{hydro_href}">{esc(nav["hydroponics"])}</a>'
         f'<a href="{cursive_href}">{esc(nav["cursive"])}</a>'
         f'<a href="{support_href}">{esc(nav["support"])}</a>'
         f'<a href="{privacy_href}">{esc(nav["privacy"])}</a></nav>\n'
-        f"  {picker}\n"
+        f'  <div class="header-tools">{picker}{toggle}</div>\n'
         "</header>"
     )
 
@@ -215,9 +253,9 @@ def build_home(lang: str, data: dict) -> str:
         }, ensure_ascii=False, indent=2),
         "</script>",
     ])
+    home_logo = render_themed_img("/logo.svg", "/logo-dark.svg", "Accent Research LLC", 1117, 512)
     body = "\n".join([
-        '<h1 class="logo"><picture><source srcset="/logo-dark.svg" media="(prefers-color-scheme: dark)">'
-        '<img src="/logo.svg" alt="Accent Research LLC" width="1117" height="512"></picture></h1>',
+        f'<h1 class="logo">{home_logo}</h1>',
         f'<p class="lead">{esc(page["lead"])}</p>',
         "",
         f'<h2>{esc(page["hydro_h2"])}</h2>',
@@ -319,19 +357,17 @@ def build_cursive(lang: str, data: dict) -> str:
     if lang == "en":
         shots.insert(1, ("practice", page["shot_practice_alt"]))
     shot_buttons = "\n".join(
-        f'  <button type="button" popovertarget="shot-{name}"><picture>'
-        f'<source srcset="{media_dir}/{name}-dark.webp" media="(prefers-color-scheme: dark)">'
-        f'<img src="{media_dir}/{name}-light.webp" alt="{esc(alt)}" width="600" height="1304" loading="lazy">'
-        f"</picture></button>"
+        f'  <button type="button" popovertarget="shot-{name}">'
+        f'{render_themed_img(f"{media_dir}/{name}-light.webp", f"{media_dir}/{name}-dark.webp", alt, 600, 1304, lazy=True)}'
+        f"</button>"
         for name, alt in shots
     )
     close_label = esc(common["close"])
     shot_viewers = "\n".join(
         f'<div class="viewer" id="shot-{name}" popover><button type="button" popovertarget="shot-{name}" '
-        f'popovertargetaction="hide" aria-label="{close_label}"><picture>'
-        f'<source srcset="{media_dir}/{name}-dark.webp" media="(prefers-color-scheme: dark)">'
-        f'<img src="{media_dir}/{name}-light.webp" alt="" width="600" height="1304" loading="lazy">'
-        f'</picture><span aria-hidden="true">×</span></button></div>'
+        f'popovertargetaction="hide" aria-label="{close_label}">'
+        f'{render_themed_img(f"{media_dir}/{name}-light.webp", f"{media_dir}/{name}-dark.webp", "", 600, 1304, lazy=True)}'
+        f'<span aria-hidden="true">×</span></button></div>'
         for name, _ in shots
     )
     faq_html = "\n".join(
@@ -437,18 +473,31 @@ def build_details(lang: str, data: dict) -> str:
         how_list,
         "</ul>",
         '<div class="diagram">',
-        '  <button type="button" popovertarget="diagram-processing-chain"><picture>'
-        '<source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)">'
-        f'<img src="/cursive/media/processing-chain.svg" alt="{esc(page["diagram_alt"])}" '
-        'width="1400" height="802" loading="lazy"></picture></button>',
+        '  <button type="button" popovertarget="diagram-processing-chain">'
+        + render_themed_img(
+            "/cursive/media/processing-chain.svg",
+            "/cursive/media/processing-chain-dark.svg",
+            page["diagram_alt"],
+            1400,
+            802,
+            lazy=True,
+        )
+        + "</button>",
         "</div>",
         "</div>",
         "</details>",
         f'<div class="viewer" id="diagram-processing-chain" popover><button type="button" '
         f'popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="{close_label}">'
-        '<picture><source srcset="/cursive/media/processing-chain-dark.svg" media="(prefers-color-scheme: dark)">'
-        '<img class="wide" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" '
-        'loading="lazy"></picture><span aria-hidden="true">×</span></button></div>',
+        + render_themed_img(
+            "/cursive/media/processing-chain.svg",
+            "/cursive/media/processing-chain-dark.svg",
+            "",
+            1400,
+            802,
+            extra_class="wide",
+            lazy=True,
+        )
+        + '<span aria-hidden="true">×</span></button></div>',
         "",
         '<details class="section" id="app-size">',
         f'<summary><h2>{esc(page["size_summary"])}</h2></summary>',

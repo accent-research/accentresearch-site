@@ -5,7 +5,7 @@
 */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --bg: #fbfaf7;
   --surface: #f3f1eb;
   --text: #1b1f2a;
@@ -17,8 +17,35 @@
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
 
+:root img.theme-dark,
+:root .theme-icon.icon-sun {
+  display: none;
+}
+
+:root:has(#theme-toggle:checked) {
+  color-scheme: dark;
+  --bg: #10141f;
+  --surface: #171c2a;
+  --text: #e8e9ee;
+  --muted: #a3a8b8;
+  --rule: #262c3d;
+  --accent: #a9bdf0;
+  --heading: #dce4f4;
+}
+
+:root:has(#theme-toggle:checked) img.theme-light,
+:root:has(#theme-toggle:checked) .theme-icon.icon-moon {
+  display: none;
+}
+
+:root:has(#theme-toggle:checked) img.theme-dark,
+:root:has(#theme-toggle:checked) .theme-icon.icon-sun {
+  display: block;
+}
+
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not(:has(#theme-toggle:checked)) {
+    color-scheme: dark;
     --bg: #10141f;
     --surface: #171c2a;
     --text: #e8e9ee;
@@ -26,6 +53,37 @@
     --rule: #262c3d;
     --accent: #a9bdf0;
     --heading: #dce4f4;
+  }
+
+  :root:not(:has(#theme-toggle:checked)) img.theme-light,
+  :root:not(:has(#theme-toggle:checked)) .theme-icon.icon-moon {
+    display: none;
+  }
+
+  :root:not(:has(#theme-toggle:checked)) img.theme-dark,
+  :root:not(:has(#theme-toggle:checked)) .theme-icon.icon-sun {
+    display: block;
+  }
+
+  :root:has(#theme-toggle:checked) {
+    color-scheme: light;
+    --bg: #fbfaf7;
+    --surface: #f3f1eb;
+    --text: #1b1f2a;
+    --muted: #5b6070;
+    --rule: #e4e1d8;
+    --accent: #0b2254;
+    --heading: #0b2254;
+  }
+
+  :root:has(#theme-toggle:checked) img.theme-dark,
+  :root:has(#theme-toggle:checked) .theme-icon.icon-sun {
+    display: none;
+  }
+
+  :root:has(#theme-toggle:checked) img.theme-light,
+  :root:has(#theme-toggle:checked) .theme-icon.icon-moon {
+    display: block;
   }
 }
 
@@ -95,6 +153,62 @@ nav a {
   font-size: 0.95rem;
   color: var(--muted);
   text-decoration: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.theme-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 1.8rem;
+  padding: 0.25rem 0.55rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  line-height: 1;
+}
+
+.theme-toggle:focus-visible + .theme-btn {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.theme-icon {
+  display: block;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .lang-picker {
@@ -492,7 +606,7 @@ footer {
 
 @media (hover: hover) and (pointer: fine) {
   nav a:hover, header .name:hover { color: var(--accent); }
-  .lang-picker > summary:hover { border-color: var(--accent); }
+  .lang-picker > summary:hover, .theme-btn:hover { border-color: var(--accent); }
   .lang-menu a:hover { background: var(--surface); color: var(--accent); }
   a:hover { text-decoration-thickness: 2px; }
   details.section > summary:hover h2, details.section > summary:hover::after { color: var(--accent); border-color: var(--accent); }
