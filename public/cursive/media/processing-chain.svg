@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 802" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-rendering="geometricPrecision">
   <title>Cursive: how a swipe or a typed word becomes text</title>
   <style>
-    :root { color-scheme: light dark; }
+    :root { color-scheme: light; }
     text { text-rendering: geometricPrecision; }
     .bg { fill: #ffffff; }
     .lane { fill: #f4f5f7; }
@@ -32,28 +32,6 @@
     .tickText { fill: #d1460f; font-size: 12px; font-weight: 700; }
     .head { fill: #48484a; }
     .headBlue { fill: #1f6fd1; }
-    @media (prefers-color-scheme: dark) {
-      .bg { fill: #1c1c1e; }
-      .lane { fill: #2c2c2e; }
-      .laneTitle, .label, .legendText { fill: #f2f2f7; }
-      .laneSub, .small { fill: #aeaeb2; }
-      .box { fill: #1c1c1e; stroke: #aeaeb2; }
-      .coreml { fill: #5b3fa8; stroke: #c9b5ff; }
-      .stripeA { fill: #5b3fa8; } .stripeB { fill: #0f2a44; } .mixEdge { stroke: #c9b5ff; } .plate { fill: #1c1c1e; }
-      .edgeA { stroke: #c9b5ff; } .edgeB { stroke: #64a8ff; }
-      .mlTag { fill: #c9b5ff; } .mlText { fill: #1c1c1e; }
-      .nnTag { fill: #1c1c1e; stroke: #c9b5ff; } .nnText { fill: #c9b5ff; }
-      .shared { fill: #0f2a44; stroke: #64a8ff; }
-      .arrow { stroke: #aeaeb2; }
-      .head { fill: #aeaeb2; }
-      .feed { stroke: #64a8ff; }
-      .headBlue { fill: #64a8ff; }
-      .badgeText { fill: #1d1d1f; }
-      .priv { fill: #636366; }
-      .tick { stroke: #ff8a50; }
-      .offMain { stroke: #aeaeb2; } .offTag { fill: #aeaeb2; } .offText { fill: #1c1c1e; }
-      .tickText { fill: #ff8a50; }
-    }
   </style>
   <defs>
     <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker>

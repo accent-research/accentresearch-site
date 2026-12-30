@@ -16,7 +16,8 @@
     "privacy_policy": "Privacy policy",
     "cursive_privacy_policy": "Cursive privacy policy",
     "how_to": "How-to",
-    "support": "Support"
+    "support": "Support",
+    "toggle_theme": "Switch light and dark theme"
   },
   "home": {
     "title": "Accent Research — Privacy-First Software & On-Device Systems",
