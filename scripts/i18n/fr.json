@@ -122,72 +122,84 @@
   },
   "details": {
     "title": "Détails techniques de Cursive — Accent Research",
-    "description": "Fonctionnement local de Cursive Swipe Keyboard : modèles Core ML de glissement et de contexte, autocorrection par canal bruité, schéma de traitement et répartition de la taille de l’app.",
+    "description": "Fonctionnement local de Cursive Swipe Keyboard : trois modèles Core ML de glissement et de contexte, autocorrection par canal bruité, schéma de traitement et répartition de la taille de 69.9 MB de l’app.",
     "og_description": "Comment Cursive transforme localement les glissements et les frappes en texte sur votre iPhone ou iPad, et ce qui compose le paquet de l’app.",
     "h1": "Détails techniques de Cursive",
     "lead": "Comment Cursive transforme localement les glissements et les frappes en texte sur votre iPhone ou iPad, et ce qui compose le paquet de l’app.",
     "how_summary": "Comment fonctionne Cursive",
     "how_p": "Tout s’exécute localement sur votre iPhone ou iPad en quelques millisecondes, le clavier tournant hors du thread principal afin que les touches restent réactives :",
     "how_items": [
-      "<strong>Modèles Core ML sur l’appareil :</strong> un encodeur de glissement de 0.64M paramètres convertit la trajectoire de votre doigt en vraisemblances de lettres, et un transformeur de contexte phrastique de 11.6M paramètres (combiné à une table de n-grammes) classe les candidats selon un maximum de 16 mots précédents.",
-      "<strong>Autocorrection par canal bruité contrôlable par l’utilisateur :</strong> activée par défaut sur Équilibré (réglable sur Prudent, Réactif ou désactivée), elle pèse les positions 2D des frappes face au contexte de la phrase, peut réviser un mot précédent lorsque le suivant le clarifie, et se retire définitivement si vous annulez une correction d’un toucher sur Effacer.",
-      "<strong>Dictionnaires et contexte en mémoire :</strong> un dictionnaire intégré non filtré d’environ ~173,000 mots, votre Dictionnaire personnel, des packs de dictionnaire compilés depuis Fichiers ainsi que les noms de vos Contacts et vos remplacements de texte iOS conservés strictement en mémoire.",
-      "<strong>Confidentialité par construction :</strong> Cursive définit <code>RequestsOpenAccess = NO</code>, de sorte qu’iOS bloque l’accès réseau à l’extension clavier et n’affiche pas d’interrupteur « Autoriser l’accès complet » dans Réglages, et les vérifications d’intégration continue interdisent les API réseau."
+      "<strong>Trois modèles Core ML sur l’appareil :</strong> un encodeur de glissement de 0.64M paramètres convertit la trajectoire de votre doigt en scores de touches pour la recherche par faisceau dans le dictionnaire (avec fusion en cours de recherche des mots personnels et appris), un transformeur de contexte phrastique conversationnel WiSE-FT 256×4 de 11.6M paramètres (combiné à une table de n-grammes à repli) évalue les candidats de glissement et de frappe selon un maximum de 16 mots précédents, et un réordonnanceur de glissement relatif aux candidats de 0.21M paramètres affine les 16 meilleurs candidats de glissement par adéquation de séquence de touches en CTC forcé.",
+      "<strong>Autocorrection par canal bruité contrôlable par l’utilisateur :</strong> activée par défaut sur Équilibré (réglable sur Prudent, Réactif ou désactivée), elle s’adapte en mémoire à la dérive de votre pouce grâce à un calibrage tactile affine 2D de la session, pèse les positions des frappes face au contexte phrastique de 16 mots sur des séquences de 2–4 mots et des alternances de frappe et de glissement, rappelle les mots récemment tapés pour révision, et se retire définitivement si vous annulez une correction d’un toucher sur Effacer.",
+      "<strong>Dictionnaires, 64 langues &amp; contexte en mémoire :</strong> un dictionnaire anglais intégré non filtré de ~173,000 mots, 63 packs de langue supplémentaires optionnels à la demande hébergés par Apple (avec tables de 4-grammes, modèles neuronaux de contexte 256×4 en 8 bits dédiés par langue et moteurs de segmentation pour le Pinyin, le Kana-Kanji japonais, le Hinglish romanisé et le thaï), votre Dictionnaire personnel, des packs de dictionnaire compilés depuis Fichiers ainsi que les noms de vos Contacts et vos remplacements de texte iOS conservés strictement en mémoire.",
+      "<strong>Confidentialité par construction :</strong> Cursive définit <code>RequestsOpenAccess = NO</code>, de sorte qu’iOS bloque l’accès réseau à l’extension clavier et n’affiche pas d’interrupteur « Autoriser l’accès complet » dans Réglages ; les vérifications d’intégration continue interdisent les API réseau, et l’affichage ou l’exportation de vos listes de mots peut exiger en option Face ID, Touch ID ou le code de votre appareil."
     ],
     "diagram_alt": "Schéma fonctionnel montrant comment Cursive transforme un glissement ou un mot tapé en texte",
     "size_summary": "Répartition de la taille de l’app",
-    "size_p1": "Cursive embarque les modèles principaux et le dictionnaire anglais (<code>en-US</code>) dans l’app de base afin que l’anglais fonctionne hors ligne dès l’installation ; les packs de langue supplémentaires optionnels sont hébergés par Apple (Managed Background Assets) et téléchargés strictement à la demande dans <strong>Réglages → Langues</strong> (exclus des sauvegardes). Avant l’allègement par appareil de l’App Store, le paquet de base <code>arm64</code> installé pèse <strong>59.8 MB</strong> (téléchargement compressé d’environ <strong>45.4 MB</strong>) — soit environ <strong>84 %</strong> de données linguistiques et gestuelles hors ligne et <strong>3.1 MB</strong> de code Swift compilé sans aucun framework tiers.",
+    "size_p1": "Cursive embarque les modèles principaux et le dictionnaire anglais (<code>en-US</code>) dans l’app de base afin que l’anglais fonctionne hors ligne dès l’installation ; 63 packs de langue supplémentaires optionnels sont hébergés par Apple (Managed Background Assets) et téléchargés strictement à la demande dans <strong>Réglages → Langues</strong> (exclus des sauvegardes). Avant l’allègement par appareil de l’App Store, le paquet de base <code>arm64</code> installé pèse <strong>69.9 MB</strong> (<strong>~50.3 MB</strong> en téléchargement compressé) — soit environ <strong>75 %</strong> de données linguistiques et gestuelles hors ligne, <strong>18 %</strong> d’icônes d’app et de traductions d’interface en 60 langues régionales allégées par appareil par l’App Store, et <strong>4.6 MB</strong> de code Swift compilé sans aucun framework tiers.",
     "th_component": "Composant",
     "th_installed": "Installé",
     "th_download": "Téléchargement",
     "rows": [
       [
         "Modèle neuronal de contexte",
-        "Transformeur Core ML 256×4 de 11.6M paramètres en fp16 et vocabulaire binaire de 32,768 mots",
-        "24.2 MB (40.4%)",
+        "Transformeur Core ML conversationnel WiSE-FT 256×4 de 11.6M paramètres en fp16 et vocabulaire binaire de 32,759 mots",
+        "24.2 MB (34.5%)",
         "21.8 MB"
       ],
       [
         "Table de contexte 3-grammes",
-        "Table locale de n-grammes à repli combinée avec le modèle neuronal",
-        "17.2 MB (28.7%)",
+        "Table de n-grammes à repli mappée en mémoire et combinée avec le modèle neuronal (les packs optionnels utilisent des tables de 4-grammes)",
+        "17.3 MB (24.7%)",
         "11.5 MB"
       ],
       [
         "Dictionnaire anglais intégré",
-        "Lexique en arbre préfixe mappé en mémoire d’environ ~173,000 mots avec fréquences réelles",
-        "7.4 MB (12.3%)",
+        "Lexique en arbre préfixe mappé en mémoire de ~173,000 mots avec fréquences réelles",
+        "7.4 MB (10.6%)",
         "3.3 MB"
       ],
       [
         "Icônes d’app compilées",
         "Calques d’icônes prérendus clair, sombre, teinté et Liquid Glass, allégés par appareil par l’App Store",
-        "6.4 MB (10.6%)",
+        "6.4 MB (9.2%)",
         "6.3 MB"
       ],
       [
+        "Traductions d’interface (60 langues régionales)",
+        "Catalogues de chaînes compilés dans 60 paramètres régionaux d’interface pour l’app et le clavier, allégés par appareil par l’App Store",
+        "6.3 MB (9.0%)",
+        "2.2 MB"
+      ],
+      [
         "Ensemble du code Swift compilé",
-        "App conteneur, extension clavier et moteur partagé ; zéro SDK tiers",
-        "3.1 MB (5.1%)",
-        "1.3 MB"
+        "App conteneur, extension clavier, téléchargeur de ressources et moteur partagé ; zéro SDK tiers",
+        "4.6 MB (6.5%)",
+        "1.9 MB"
       ],
       [
         "Encodeur de geste de glissement",
-        "Modèle de glissement Core ML ConvNeXt CTC de 0.64M paramètres",
-        "1.4 MB (2.3%)",
-        "1.2 MB"
+        "Modèle de glissement Core ML ConvNeXt CTC de 0.64M paramètres en fp32",
+        "2.6 MB (3.8%)",
+        "2.4 MB"
       ],
       [
-        "Emoji, filtres et mentions",
-        "Catalogue de recherche d’emoji hors ligne, liste optionnelle de mots départageurs, licences et signatures de code",
-        "0.3 MB (0.5%)",
+        "Réordonnanceur neuronal de glissement",
+        "Réordonnanceur Core ML de séquence de touches relatif aux candidats de 0.21M paramètres en fp32",
+        "0.9 MB (1.2%)",
+        "0.8 MB"
+      ],
+      [
+        "Emoji, filtres & mentions",
+        "Catalogue de recherche d’emoji hors ligne, listes optionnelles de mots départageurs dans 23 langues, licences et métadonnées",
+        "0.4 MB (0.5%)",
         "0.1 MB"
       ]
     ],
     "total_label": "Total (avant allègement)",
-    "total_installed": "59.8 MB (100%)",
-    "total_download": "45.4 MB",
-    "size_p2": "iOS mappe directement en mémoire depuis le disque les poids Core ML compilés, le vocabulaire binaire, le dictionnaire en arbre préfixe et la table de n-grammes sous forme de pages propres en lecture seule, gardant une empreinte RAM active légère pour l’extension clavier malgré l’intégration d’environ 50 MB de données linguistiques hors ligne."
+    "total_installed": "69.9 MB (100%)",
+    "total_download": "50.3 MB",
+    "size_p2": "iOS mappe directement en mémoire depuis le disque les poids Core ML compilés, le vocabulaire binaire, le dictionnaire en arbre préfixe et la table de n-grammes sous forme de pages propres en lecture seule, gardant une empreinte RAM active légère pour l’extension clavier malgré l’intégration de ~53 MB de données linguistiques et gestuelles hors ligne."
   },
   "cursive_privacy": {
     "title": "Politique de confidentialité de Cursive — Accent Research",

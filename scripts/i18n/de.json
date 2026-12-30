@@ -122,72 +122,84 @@
   },
   "details": {
     "title": "Cursive Technische Details — Accent Research",
-    "description": "Wie Cursive Swipe Keyboard lokal auf dem Gerät arbeitet: Core ML-Wisch- und Kontextmodelle, Noisy-Channel-Autokorrektur, Verarbeitungsdiagramm und Aufschlüsselung der App-Dateigröße.",
+    "description": "Wie Cursive Swipe Keyboard lokal auf dem Gerät arbeitet: drei Core ML-Wisch- und Kontextmodelle, Noisy-Channel-Autokorrektur, Verarbeitungsdiagramm und Aufschlüsselung der 69.9 MB App-Größe.",
     "og_description": "Wie Cursive Wischgesten und Tippvorgänge lokal auf deinem iPhone oder iPad in Text umwandelt und woraus das App-Paket besteht.",
     "h1": "Cursive – Technische Details",
     "lead": "Wie Cursive Wischgesten und Tippvorgänge lokal auf deinem iPhone oder iPad in Text umwandelt und woraus das App-Paket besteht.",
     "how_summary": "So funktioniert Cursive",
     "how_p": "Alles läuft in Millisekunden lokal auf deinem iPhone oder iPad ab, wobei die Tastatur außerhalb des Hauptthreads arbeitet, damit die Tasten reaktionsschnell bleiben:",
     "how_items": [
-      "<strong>Lokale Core ML-Modelle:</strong> ein Wisch-Encoder mit 0.64M Parametern wandelt deinen Fingerpfad in Buchstaben-Wahrscheinlichkeiten um, und ein Satzkontext-Transformer mit 11.6M Parametern (kombiniert mit einer n-Gramm-Tabelle) bewertet Kandidaten anhand von bis zu 16 vorhergehenden Wörtern.",
-      "<strong>Benutzergesteuerte Noisy-Channel-Autokorrektur:</strong> standardmäßig auf Ausgewogen aktiviert (einstellbar auf Vorsichtig, Aktiv oder aus), wägt sie 2D-Tipppositionen gegen den Satzkontext ab, kann ein früheres Wort überarbeiten, sobald das nächste Wort es klärt, und zieht sich dauerhaft zurück, wenn du eine Korrektur mit einmaligem Drücken der Rücktaste rückgängig machst.",
-      "<strong>Wörterbücher &amp; Kontext im Arbeitsspeicher:</strong> ein ungefiltertes integriertes Wörterbuch mit ~173,000 Wörtern, dein Persönliches Wörterbuch, kompilierte Wörterbuchpakete aus Dateien sowie deine Kontaktnamen und iOS-Textersetzungen, die ausschließlich im Arbeitsspeicher gehalten werden.",
-      "<strong>Datenschutz durch Konstruktion:</strong> Cursive setzt <code>RequestsOpenAccess = NO</code>, sodass iOS der Tastaturerweiterung den Netzwerkzugriff sperrt und in den Einstellungen keinen Schalter „Vollzugriff erlauben“ anzeigt, und CI-Buildprüfungen verbieten Netzwerk-APIs."
+      "<strong>Drei lokale Core ML-Modelle:</strong> ein Wisch-Encoder mit 0.64M Parametern wandelt deinen Fingerpfad in Tastenbewertungen für die Wörterbuch-Strahlsuche um (mit direkter Einbindung persönlicher und gelernter Wörter), ein konversationeller 256×4 WiSE-FT-Satzkontext-Transformer mit 11.6M Parametern (kombiniert mit einer Backoff-n-Gramm-Tabelle) bewertet Wisch- und Tippkandidaten anhand von bis zu 16 vorhergehenden Wörtern, und ein kandidatenrelativer Wisch-Reranker mit 0.21M Parametern verfeinert die besten 16 Wischkandidaten mittels erzwungener CTC-Tastenfolge-Anpassung.",
+      "<strong>Benutzergesteuerte Noisy-Channel-Autokorrektur:</strong> standardmäßig auf Ausgewogen aktiviert (einstellbar auf Vorsichtig, Aktiv oder aus), passt sie sich im Arbeitsspeicher mittels 2D-affiner Sitzungs-Touch-Kalibrierung an deinen Daumendrift an, wägt Tipppositionen gegen den 16-Wort-Satzkontext über Spannen von 2–4 Wörtern und gemischte Tipp-und-Wisch-Passagen ab, ruft kürzlich getippte Wörter zur Überarbeitung ab und zieht sich dauerhaft zurück, wenn du eine Korrektur mit einmaligem Drücken der Rücktaste rückgängig machst.",
+      "<strong>Wörterbücher, 64 Sprachen &amp; Kontext im Arbeitsspeicher:</strong> ein ungefiltertes integriertes englisches Wörterbuch mit ~173,000 Wörtern, 63 optionale, von Apple gehostete Sprachpakete auf Abruf (mit 4-Gramm-Tabellen, eigenen neuronalen 256×4-Kontextmodellen in 8-Bit pro Sprache sowie Segmentierungs-Engines für Pinyin, japanisches Kana-Kanji, romanisiertes Hinglish und Thai), dein Persönliches Wörterbuch, kompilierte Wörterbuchpakete aus Dateien sowie deine Kontaktnamen und iOS-Textersetzungen, die ausschließlich im Arbeitsspeicher gehalten werden.",
+      "<strong>Datenschutz durch Konstruktion:</strong> Cursive setzt <code>RequestsOpenAccess = NO</code>, sodass iOS der Tastaturerweiterung den Netzwerkzugriff sperrt und in den Einstellungen keinen Schalter „Vollzugriff erlauben“ anzeigt; CI-Buildprüfungen verbieten Netzwerk-APIs, und zum Anzeigen oder Exportieren deiner Wortlisten können optional Face ID, Touch ID oder dein Gerätecode angefordert werden."
     ],
     "diagram_alt": "Blockdiagramm zur Darstellung, wie Cursive eine Wischgeste oder ein getipptes Wort in Text umwandelt",
     "size_summary": "Aufschlüsselung der App-Größe",
-    "size_p1": "Cursive bündelt die Kernmodelle und das englische Wörterbuch (<code>en-US</code>) direkt in der Basis-App, sodass Englisch sofort offline funktioniert; optionale zusätzliche Sprachpakete werden von Apple gehostet (Managed Background Assets) und ausschließlich auf Abruf unter <strong>Einstellungen → Sprachen</strong> geladen (von Backups ausgeschlossen). Vor dem gerätespezifischen App Store Thinning beträgt die installierte <code>arm64</code>-Basisgröße <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> komprimierter Download) – rund <strong>84%</strong> Offline-Sprach- und Gestendaten sowie <strong>3.1 MB</strong> kompilierter Swift-Code ohne Drittanbieter-Frameworks.",
+    "size_p1": "Cursive bündelt die Kernmodelle und das englische Wörterbuch (<code>en-US</code>) direkt in der Basis-App, sodass Englisch sofort offline funktioniert; 63 optionale zusätzliche Sprachpakete werden von Apple gehostet (Managed Background Assets) und ausschließlich auf Abruf unter <strong>Einstellungen → Sprachen</strong> geladen (von Backups ausgeschlossen). Vor dem gerätespezifischen App Store Thinning beträgt die installierte <code>arm64</code>-Basisgröße <strong>69.9 MB</strong> (<strong>~50.3 MB</strong> komprimierter Download) – rund <strong>75%</strong> Offline-Sprach- und Gestendaten, <strong>18%</strong> App-Symbole und UI-Übersetzungen in 60 Gebietsschemata (pro Gerät durch den App Store verschlankt) sowie <strong>4.6 MB</strong> kompilierter Swift-Code ohne Drittanbieter-Frameworks.",
     "th_component": "Komponente",
     "th_installed": "Installiert",
     "th_download": "Download",
     "rows": [
       [
         "Neuronales Kontextmodell",
-        "Core ML-Transformer mit 11.6M Parametern (256×4) in fp16 und binärem Vokabular mit 32,768 Wörtern",
-        "24.2 MB (40.4%)",
+        "Konversationeller WiSE-FT Core ML-Transformer mit 11.6M Parametern (256×4) in fp16 und binärem Vokabular mit 32,759 Wörtern",
+        "24.2 MB (34.5%)",
         "21.8 MB"
       ],
       [
         "3-Gramm-Kontexttabelle",
-        "Lokale Backoff-n-Gramm-Tabelle, kombiniert mit dem neuronalen Modell",
-        "17.2 MB (28.7%)",
+        "Memory-mapped Backoff-n-Gramm-Tabelle, kombiniert mit dem neuronalen Modell (optionale Sprachpakete nutzen 4-Gramm-Tabellen)",
+        "17.3 MB (24.7%)",
         "11.5 MB"
       ],
       [
         "Integriertes englisches Wörterbuch",
         "Memory-mapped Trie-Lexikon mit ~173,000 Wörtern und realen Häufigkeiten",
-        "7.4 MB (12.3%)",
+        "7.4 MB (10.6%)",
         "3.3 MB"
       ],
       [
         "Kompilierte App-Symbole",
         "Vorgerenderte helle, dunkle, getönte und Liquid Glass-Symbolebenen, pro Gerät durch den App Store verschlankt",
-        "6.4 MB (10.6%)",
+        "6.4 MB (9.2%)",
         "6.3 MB"
       ],
       [
+        "UI-Übersetzungen (60 Gebietsschemata)",
+        "Kompilierte String-Kataloge in 60 UI-Gebietsschemata für App und Tastatur, pro Gerät durch den App Store verschlankt",
+        "6.3 MB (9.0%)",
+        "2.2 MB"
+      ],
+      [
         "Gesamter kompilierter Swift-Code",
-        "Container-App, Tastaturerweiterung und gemeinsame Engine; null Drittanbieter-SDKs",
-        "3.1 MB (5.1%)",
-        "1.3 MB"
+        "Container-App, Tastaturerweiterung, Asset-Downloader und gemeinsame Engine; null Drittanbieter-SDKs",
+        "4.6 MB (6.5%)",
+        "1.9 MB"
       ],
       [
         "Wischgesten-Encoder",
-        "ConvNeXt-CTC-Core ML-Wischmodell mit 0.64M Parametern",
-        "1.4 MB (2.3%)",
-        "1.2 MB"
+        "Core ML-Wischmodell (ConvNeXt CTC) mit 0.64M Parametern in fp32",
+        "2.6 MB (3.8%)",
+        "2.4 MB"
+      ],
+      [
+        "Neuronaler Wisch-Reranker",
+        "Kandidatenrelativer Core ML-Tastenfolge-Reranker mit 0.21M Parametern in fp32",
+        "0.9 MB (1.2%)",
+        "0.8 MB"
       ],
       [
         "Emoji, Filter & Hinweise",
-        "Offline-Emoji-Suchkatalog, optionale Tie-Break-Wortliste, Lizenzen und Code-Signaturen",
-        "0.3 MB (0.5%)",
+        "Offline-Emoji-Suchkatalog, optionale Tie-Break-Wortlisten in 23 Sprachen, Lizenzen und Metadaten",
+        "0.4 MB (0.5%)",
         "0.1 MB"
       ]
     ],
     "total_label": "Gesamt (vor Thinning)",
-    "total_installed": "59.8 MB (100%)",
-    "total_download": "45.4 MB",
-    "size_p2": "iOS bildet die kompilierten Core ML-Gewichte, das binäre Vokabular, das Trie-Wörterbuch und die n-Gramm-Tabelle über Memory-Mapping direkt als unveränderliche Read-Only-Speicherseiten vom Datenträger ab. So bleibt der aktive RAM-Bedarf der Tastaturerweiterung gering, obwohl rund ~50 MB an Offline-Sprachdaten gebündelt sind."
+    "total_installed": "69.9 MB (100%)",
+    "total_download": "50.3 MB",
+    "size_p2": "iOS bildet die kompilierten Core ML-Gewichte, das binäre Vokabular, das Trie-Wörterbuch und die n-Gramm-Tabelle über Memory-Mapping direkt als unveränderliche Read-Only-Speicherseiten vom Datenträger ab. So bleibt der aktive RAM-Bedarf der Tastaturerweiterung gering, obwohl ~53 MB an Offline-Sprach- und Gestendaten gebündelt sind."
   },
   "cursive_privacy": {
     "title": "Cursive Datenschutzerklärung — Accent Research",

@@ -122,72 +122,84 @@
   },
   "details": {
     "title": "Cursive 技術細節 — Accent Research",
-    "description": "Cursive Swipe Keyboard 的裝置端運作原理：Core ML 滑動與語境模型、雜訊通道自動修正、處理流程圖與 App 檔案大小細目。",
+    "description": "Cursive Swipe Keyboard 的裝置端運作原理：三個 Core ML 滑動與語境模型、雜訊通道自動修正、處理流程圖與 69.9 MB App 容量細目。",
     "og_description": "Cursive 如何在你的 iPhone 或 iPad 本機將滑動與點按轉換為文字，以及 App 套件的組成內容。",
     "h1": "Cursive 技術細節",
     "lead": "Cursive 如何在你的 iPhone 或 iPad 本機將滑動與點按轉換為文字，以及 App 套件的組成內容。",
     "how_summary": "Cursive 的運作方式",
     "how_p": "所有處理都在你的 iPhone 或 iPad 本機於毫秒間完成，且鍵盤運算移離主執行緒執行，確保按鍵反應始終靈敏：",
     "how_items": [
-      "<strong>裝置端 Core ML 模型：</strong>0.64M 參數的滑動編碼器會將手指路徑轉換為字母機率，再由 11.6M 參數的句子語境 Transformer（搭配 n-gram 表格融合）根據最多前 16 個字詞為候選詞評分。",
-      "<strong>使用者可控的雜訊通道自動修正：</strong>預設開啟於「平衡」（可調整為「謹慎」、「積極」或關閉），會權衡 2D 點按位置與句子語境，能在後續字詞釐清語意時修正前一個字詞，且只要按一次 Backspace 復原修正，即會永久退讓不再重複。",
-      "<strong>辭典 &amp; 記憶體語境：</strong>包含約 173,000 個字詞的無過濾內建辭典、你的個人辭典、透過「檔案」編譯的辭典套件，以及嚴格僅保留在記憶體中的聯絡人姓名與 iOS 替代文字。",
-      "<strong>從架構落實隱私：</strong>Cursive 設定 <code>RequestsOpenAccess = NO</code>，因此 iOS 會阻擋鍵盤擴充功能存取網路，也不會在「設定」中顯示「允許完整取用」開關；同時 CI 建置檢查會全面禁止網路連線 API。"
+      "<strong>三個裝置端 Core ML 模型：</strong>0.64M 參數的滑動編碼器會將手指路徑轉換為按鍵分數，供辭典束搜尋使用（搜尋過程會融合個人字詞與已學習字詞）；11.6M 參數的 256×4 對話式 WiSE-FT 句子語境 Transformer（搭配退避 n-gram 表格融合）會根據最多前 16 個字詞為滑動與點按候選詞評分；另有 0.21M 參數的候選相對滑動重新排序模型，依強制 CTC（forced-CTC）按鍵和弦契合度精煉前 16 個滑動候選詞。",
+      "<strong>使用者可控的雜訊通道自動修正：</strong>預設開啟於「平衡」（可調整為「謹慎」、「積極」或關閉），會透過二維仿射工作階段觸控校準在記憶體中適應拇指偏移；在 2–4 個字詞的跨度及點按與滑動混用回合中權衡點按位置與 16 字語境；可回溯近期點按的字詞加以修訂；且只要按一次 Backspace 復原修正，即會永久退讓不再重複。",
+      "<strong>辭典、64 種語言 &amp; 記憶體語境：</strong>包含 ~173,000 個字詞的無過濾內建英文辭典、63 個由 Apple 託管的選用按需下載語言套件（含 4-gram 表格、各語言專屬的 256×4 8 位元神經網路語境模型，以及拼音、日文假名漢字轉換、羅馬化 Hinglish 與泰文斷詞引擎）、你的個人辭典、透過「檔案」編譯的辭典套件，以及嚴格僅保留在記憶體中的聯絡人姓名與 iOS 替代文字。",
+      "<strong>從架構落實隱私：</strong>Cursive 設定 <code>RequestsOpenAccess = NO</code>，因此 iOS 會阻擋鍵盤擴充功能存取網路，也不會在「設定」中顯示「允許完整取用」開關；CI 建置檢查會全面禁止網路連線 API，且檢視或匯出字詞清單時可選擇要求使用 Face ID、Touch ID 或裝置密碼。"
     ],
     "diagram_alt": "顯示 Cursive 如何將滑動或輸入的字詞轉換為文字的方塊圖",
     "size_summary": "App 容量細目",
-    "size_p1": "Cursive 將核心模型與英文（<code>en-US</code>）辭典封裝在基礎 App 中，讓英文開箱即支援離線使用；選用的額外語言套件由 Apple 託管（Managed Background Assets），並僅在<strong>設定 → 語言</strong>中依需求手動下載（排除於備份之外）。在進行各裝置專屬的 App Store 精簡化（Thinning）之前，已安裝的 <code>arm64</code> 基礎套件大小為 <strong>59.8 MB</strong>（壓縮下載 <strong>~45.4 MB</strong>）——其中約 <strong>84%</strong> 為離線語言與手勢資料，編譯後的 Swift 程式碼僅 <strong>3.1 MB</strong>，且零第三方框架。",
+    "size_p1": "Cursive 將核心模型與英文（<code>en-US</code>）辭典封裝在基礎 App 中，讓英文開箱即支援離線使用；63 個選用的額外語言套件由 Apple 託管（Managed Background Assets），並僅在<strong>設定 → 語言</strong>中依需求手動下載（排除於備份之外）。在進行各裝置專屬的 App Store 精簡化（Thinning）之前，已安裝的 <code>arm64</code> 基礎套件大小為 <strong>69.9 MB</strong>（壓縮下載 <strong>~50.3 MB</strong>）——其中約 <strong>75%</strong> 為離線語言與手勢資料、<strong>18%</strong> 為由 App Store 依裝置精簡的 App 圖示與 60 種地區設定 UI 翻譯，編譯後的 Swift 程式碼僅 <strong>4.6 MB</strong>，且零第三方框架。",
     "th_component": "元件",
     "th_installed": "安裝大小",
     "th_download": "下載大小",
     "rows": [
       [
         "神經網路語境模型",
-        "fp16 格式的 11.6M 參數 256×4 Core ML Transformer 與 32,768 字二進位詞彙表",
-        "24.2 MB (40.4%)",
+        "fp16 格式的 11.6M 參數 256×4 對話式 WiSE-FT Core ML Transformer 與 32,759 字二進位詞彙表",
+        "24.2 MB (34.5%)",
         "21.8 MB"
       ],
       [
         "3-gram 語境表",
-        "與神經網路模型融合使用的本機退避（backoff）n-gram 表格",
-        "17.2 MB (28.7%)",
+        "與神經網路模型融合使用的記憶體映射退避（backoff）n-gram 表格（選用語言套件使用 4-gram 表格）",
+        "17.3 MB (24.7%)",
         "11.5 MB"
       ],
       [
         "內建英文辭典",
-        "具真實世界頻率、採記憶體映射的約 173,000 字前綴樹（trie）辭典",
-        "7.4 MB (12.3%)",
+        "具真實世界頻率、採記憶體映射的 ~173,000 字前綴樹（trie）辭典",
+        "7.4 MB (10.6%)",
         "3.3 MB"
       ],
       [
         "編譯後 App 圖示",
         "預先算繪的淺色、深色、色調與 Liquid Glass 圖示圖層，由 App Store 依裝置精簡",
-        "6.4 MB (10.6%)",
+        "6.4 MB (9.2%)",
         "6.3 MB"
       ],
       [
+        "60 種地區設定 UI 翻譯",
+        "App 與鍵盤在 60 種 UI 地區設定的已編譯字串目錄，由 App Store 依裝置精簡",
+        "6.3 MB (9.0%)",
+        "2.2 MB"
+      ],
+      [
         "全部編譯後 Swift 程式碼",
-        "主容器 App、鍵盤擴充功能與共用引擎；零第三方 SDK",
-        "3.1 MB (5.1%)",
-        "1.3 MB"
+        "主容器 App、鍵盤擴充功能、資源下載器與共用引擎；零第三方 SDK",
+        "4.6 MB (6.5%)",
+        "1.9 MB"
       ],
       [
         "滑動手勢編碼器",
-        "0.64M 參數 ConvNeXt CTC Core ML 滑動模型",
-        "1.4 MB (2.3%)",
-        "1.2 MB"
+        "fp32 格式的 0.64M 參數 ConvNeXt CTC Core ML 滑動模型",
+        "2.6 MB (3.8%)",
+        "2.4 MB"
       ],
       [
-        "表情符號、過濾與聲明",
-        "離線表情符號搜尋目錄、選用的平手決勝（tie-break）字詞表、授權條款與程式碼簽章",
-        "0.3 MB (0.5%)",
+        "神經網路滑動重排模型",
+        "fp32 格式的 0.21M 參數候選相對 Core ML 按鍵和弦重新排序模型",
+        "0.9 MB (1.2%)",
+        "0.8 MB"
+      ],
+      [
+        "表情符號、過濾 & 聲明",
+        "離線表情符號搜尋目錄、涵蓋 23 種語言的選用平手決勝（tie-break）字詞表、授權條款與中繼資料",
+        "0.4 MB (0.5%)",
         "0.1 MB"
       ]
     ],
     "total_label": "總計（精簡前）",
-    "total_installed": "59.8 MB (100%)",
-    "total_download": "45.4 MB",
-    "size_p2": "iOS 會將編譯後的 Core ML 權重、二進位詞彙表、前綴樹辭典與 n-gram 表格直接從磁碟記憶體映射為乾淨的唯讀分頁，因此儘管內建了約 50 MB 的離線語言資料，鍵盤擴充功能的即時記憶體占用仍相當輕量。"
+    "total_installed": "69.9 MB (100%)",
+    "total_download": "50.3 MB",
+    "size_p2": "iOS 會將編譯後的 Core ML 權重、二進位詞彙表、前綴樹辭典與 n-gram 表格直接從磁碟記憶體映射為乾淨的唯讀分頁，因此儘管內建了 ~53 MB 的離線語言與手勢資料，鍵盤擴充功能的即時記憶體占用仍相當輕量。"
   },
   "cursive_privacy": {
     "title": "Cursive 隱私權政策 — Accent Research",

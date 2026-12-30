@@ -122,72 +122,84 @@
   },
   "details": {
     "title": "Cursive Teknik Ayrıntılar — Accent Research",
-    "description": "Cursive Swipe Keyboard'un aygıt içinde nasıl çalıştığı: Core ML kaydırma ve bağlam modelleri, gürültülü kanal otomatik düzeltmesi, işleme diyagramı ve uygulama dosya boyutu dökümü.",
+    "description": "Cursive Swipe Keyboard'un aygıt içinde nasıl çalıştığı: üç Core ML kaydırma ve bağlam modeli, gürültülü kanal otomatik düzeltmesi, işleme diyagramı ve 69.9 MB uygulama boyutu dökümü.",
     "og_description": "Cursive'in iPhone veya iPad'inizde kaydırmaları ve dokunuşları yerel olarak nasıl metne dönüştürdüğü ve uygulama paketinin nelerden oluştuğu.",
     "h1": "Cursive teknik ayrıntıları",
     "lead": "Cursive'in iPhone veya iPad'inizde kaydırmaları ve dokunuşları yerel olarak nasıl metne dönüştürdüğü ve uygulama paketinin nelerden oluştuğu.",
     "how_summary": "Cursive nasıl çalışır",
     "how_p": "Her şey iPhone veya iPad'inizde milisaniyeler içinde yerel olarak çalışır; tuşların tepkisel kalması için klavye ana iş parçacığının dışında çalışır:",
     "how_items": [
-      "<strong>Aygıt içi Core ML modelleri:</strong> 0.64M parametreli bir kaydırma kodlayıcısı parmak izinizi harf olasılıklarına dönüştürür ve 11.6M parametreli bir cümle bağlam dönüştürücüsü (bir n-gram tablosuyla harmanlanarak) adayları en fazla 16 önceki kelimeye göre puanlar.",
-      "<strong>Kullanıcı denetimli gürültülü kanal otomatik düzeltmesi:</strong> varsayılan olarak Dengeli düzeyde açıktır (Temkinli, İstekli veya kapalı olarak ayarlanabilir); 2B dokunma konumlarını cümle bağlamına göre tartar, bir sonraki kelime netleştirdiğinde önceki bir kelimeyi düzeltebilir ve bir düzeltmeyi tek bir silme tuşuyla geri alırsanız kalıcı olarak geri çekilir.",
-      "<strong>Sözlükler ve bellek içi bağlam:</strong> ~173,000 kelimelik filtresiz yerleşik sözlük, Kişisel sözlüğünüz, derlenmiş Dosyalar sözlük paketleri ve yalnızca bellekte tutulan Kişiler adlarınız ile iOS Metin Değiştirme kısayollarınız.",
-      "<strong>Tasarım gereği gizlilik:</strong> Cursive, <code>RequestsOpenAccess = NO</code> değerini ayarlar; bu yüzden iOS klavye uzantısını ağdan engeller ve Ayarlar'da “Tam Erişime İzin Ver” anahtarını göstermez ve CI derleme denetimleri ağ API'lerini yasaklar."
+      "<strong>Üç aygıt içi Core ML modeli:</strong> 0.64M parametreli bir kaydırma kodlayıcısı parmak izinizi sözlük beam search araması için tuş puanlarına dönüştürür (arama içi kişisel ve öğrenilen kelime birleştirmesiyle); 11.6M parametreli, 256×4 boyutlu, konuşmaya dayalı WiSE-FT cümle bağlam dönüştürücüsü (geri çekilmeli bir n-gram tablosuyla harmanlanarak) kaydırma ve dokunma adaylarını en fazla 16 önceki kelimeye göre puanlar; 0.21M parametreli, adaylar arası göreli kaydırma yeniden sıralayıcısı ise en iyi 16 kaydırma adayını zorlamalı CTC (forced-CTC) tuş dizisi uyumuna göre iyileştirir.",
+      "<strong>Kullanıcı denetimli gürültülü kanal otomatik düzeltmesi:</strong> varsayılan olarak Dengeli düzeyde açıktır (Temkinli, İstekli veya kapalı olarak ayarlanabilir); 2B afin oturum dokunma kalibrasyonuyla başparmak kaymanıza bellekte uyum sağlar, 2–4 kelimelik aralıklarda ve karışık dokunma-kaydırma geçişlerinde dokunma konumlarını 16 kelimelik cümle bağlamına göre tartar, düzeltme için son dokunulan kelimeleri geri çağırır ve bir düzeltmeyi tek bir silme tuşuyla geri alırsanız kalıcı olarak geri çekilir.",
+      "<strong>Sözlükler, 64 dil &amp; bellek içi bağlam:</strong> ~173,000 kelimelik filtresiz yerleşik İngilizce sözlük, Apple tarafından barındırılan ve talep üzerine indirilen 63 isteğe bağlı dil paketi (4-gram tabloları, dile özel 256×4 boyutlu 8 bit sinirsel bağlam modelleri ve Pinyin, Japonca Kana-Kanji, Latin harfli Hinglish ve Tayca sözcük bölme motorlarıyla), Kişisel sözlüğünüz, derlenmiş Dosyalar sözlük paketleri ve yalnızca bellekte tutulan Kişiler adlarınız ile iOS Metin Değiştirme kısayollarınız.",
+      "<strong>Tasarım gereği gizlilik:</strong> Cursive, <code>RequestsOpenAccess = NO</code> değerini ayarlar; bu yüzden iOS klavye uzantısını ağdan engeller ve Ayarlar'da “Tam Erişime İzin Ver” anahtarını göstermez; CI derleme denetimleri ağ API'lerini yasaklar ve kelime listelerinizi görüntülemek veya dışa aktarmak için isteğe bağlı olarak Face ID, Touch ID ya da aygıt parolanız istenebilir."
     ],
     "diagram_alt": "Cursive'in bir kaydırmayı veya yazılan kelimeyi nasıl metne dönüştürdüğünü gösteren blok diyagram",
     "size_summary": "Uygulama boyutu dökümü",
-    "size_p1": "İngilizcenin kutudan çıktığı gibi çevrimdışı çalışması için Cursive çekirdek modelleri ve İngilizce (<code>en-US</code>) sözlüğünü temel uygulamanın içine yerleştirir; isteğe bağlı ek dil paketleri Apple (Yönetilen Arka Plan Varlıkları) tarafından barındırılır ve yalnızca <strong>Ayarlar → Diller</strong> bölümünden talep üzerine indirilir (yedeklemelerin dışında tutulur). Aygıta özel App Store inceltmesinden (Thinning) önce, yüklü <code>arm64</code> temel paketi <strong>59.8 MB</strong> (<strong>~45.4 MB</strong> sıkıştırılmış indirme) boyutundadır — bunun yaklaşık <strong>84%</strong>'ü çevrimdışı dil ve hareket verisi, <strong>3.1 MB</strong>'ı ise sıfır üçüncü taraf çerçeveyle derlenmiş Swift kodudur.",
+    "size_p1": "İngilizcenin kutudan çıktığı gibi çevrimdışı çalışması için Cursive çekirdek modelleri ve İngilizce (<code>en-US</code>) sözlüğünü temel uygulamanın içine yerleştirir; 63 isteğe bağlı ek dil paketi Apple tarafından barındırılır (Managed Background Assets) ve yalnızca <strong>Ayarlar → Diller</strong> bölümünden talep üzerine indirilir (yedeklemelerin dışında tutulur). Aygıta özel App Store inceltmesinden (Thinning) önce, yüklü <code>arm64</code> temel paketi <strong>69.9 MB</strong> (<strong>~50.3 MB</strong> sıkıştırılmış indirme) boyutundadır — bunun yaklaşık <strong>75%</strong>'i çevrimdışı dil ve hareket verisi, <strong>18%</strong>'i App Store tarafından aygıta göre inceltilen uygulama simgeleri ve 60 yerel ayara ait UI çevirileri, <strong>4.6 MB</strong>'ı ise sıfır üçüncü taraf çerçeveyle derlenmiş Swift kodudur.",
     "th_component": "Bileşen",
     "th_installed": "Yüklü",
     "th_download": "İndirme",
     "rows": [
       [
         "Sinirsel bağlam modeli",
-        "fp16 hassasiyetinde 11.6M parametreli 256×4 Core ML dönüştürücü ve 32,768 kelimelik ikili sözcük dağarcığı",
-        "24.2 MB (40.4%)",
+        "fp16 hassasiyetinde 11.6M parametreli 256×4 konuşmaya dayalı WiSE-FT Core ML dönüştürücü ve 32,759 kelimelik ikili sözcük dağarcığı",
+        "24.2 MB (34.5%)",
         "21.8 MB"
       ],
       [
         "3-gram bağlam tablosu",
-        "Sinirsel modelle harmanlanan yerel geri çekilmeli n-gram tablosu",
-        "17.2 MB (28.7%)",
+        "Sinirsel modelle harmanlanan bellek eşlemeli geri çekilmeli n-gram tablosu (isteğe bağlı dil paketleri 4-gram tabloları kullanır)",
+        "17.3 MB (24.7%)",
         "11.5 MB"
       ],
       [
         "Yerleşik İngilizce sözlük",
         "Gerçek dünya sıklıklarına sahip bellek eşlemeli ~173,000 kelimelik trie sözlüğü",
-        "7.4 MB (12.3%)",
+        "7.4 MB (10.6%)",
         "3.3 MB"
       ],
       [
         "Derlenmiş uygulama simgeleri",
         "App Store tarafından aygıta göre inceltilen, önceden işlenmiş açık, koyu, tonlu ve Liquid Glass simge katmanları",
-        "6.4 MB (10.6%)",
+        "6.4 MB (9.2%)",
         "6.3 MB"
       ],
       [
+        "60 yerel ayar için UI çevirileri",
+        "App Store tarafından aygıta göre inceltilen, uygulama ve klavye için 60 arayüz yerel ayarında derlenmiş dize katalogları",
+        "6.3 MB (9.0%)",
+        "2.2 MB"
+      ],
+      [
         "Tüm derlenmiş Swift kodu",
-        "Kapsayıcı uygulama, klavye uzantısı ve paylaşılan motor; sıfır üçüncü taraf SDK",
-        "3.1 MB (5.1%)",
-        "1.3 MB"
+        "Kapsayıcı uygulama, klavye uzantısı, varlık indirici ve paylaşılan motor; sıfır üçüncü taraf SDK",
+        "4.6 MB (6.5%)",
+        "1.9 MB"
       ],
       [
         "Kaydırma hareketi kodlayıcısı",
-        "0.64M parametreli ConvNeXt CTC Core ML kaydırma modeli",
-        "1.4 MB (2.3%)",
-        "1.2 MB"
+        "fp32 hassasiyetinde 0.64M parametreli ConvNeXt CTC Core ML kaydırma modeli",
+        "2.6 MB (3.8%)",
+        "2.4 MB"
       ],
       [
-        "Emoji, filtreler ve bildirimler",
-        "Çevrimdışı emoji arama kataloğu, isteğe bağlı eşitlik bozma kelime listesi, lisanslar ve kod imzaları",
-        "0.3 MB (0.5%)",
+        "Sinirsel kaydırma yeniden sıralayıcısı",
+        "fp32 hassasiyetinde 0.21M parametreli, adaylar arası göreli Core ML tuş dizisi yeniden sıralayıcısı",
+        "0.9 MB (1.2%)",
+        "0.8 MB"
+      ],
+      [
+        "Emoji, filtreler & bildirimler",
+        "Çevrimdışı emoji arama kataloğu, 23 dilde isteğe bağlı eşitlik bozma kelime listeleri, lisanslar ve üst veriler",
+        "0.4 MB (0.5%)",
         "0.1 MB"
       ]
     ],
     "total_label": "Toplam (inceltme öncesi)",
-    "total_installed": "59.8 MB (100%)",
-    "total_download": "45.4 MB",
-    "size_p2": "iOS, derlenmiş Core ML ağırlıklarını, ikili sözcük dağarcığını, trie sözlüğünü ve n-gram tablosunu doğrudan diskten temiz salt okunur sayfalar olarak belleğe eşler; böylece ~50 MB çevrimdışı dil verisi içermesine rağmen klavye uzantısının etkin RAM kullanımı hafif kalır."
+    "total_installed": "69.9 MB (100%)",
+    "total_download": "50.3 MB",
+    "size_p2": "iOS, derlenmiş Core ML ağırlıklarını, ikili sözcük dağarcığını, trie sözlüğünü ve n-gram tablosunu doğrudan diskten temiz salt okunur sayfalar olarak belleğe eşler; böylece ~53 MB çevrimdışı dil ve hareket verisi içermesine rağmen klavye uzantısının etkin RAM kullanımı hafif kalır."
   },
   "cursive_privacy": {
     "title": "Cursive Gizlilik Politikası — Accent Research",

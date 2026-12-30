@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cursive 技术细节 — Accent Research</title>
-<meta name="description" content="Cursive Swipe Keyboard 的端侧工作原理：Core ML 滑动与上下文模型、噪声信道自动更正、处理流程图与应用体积构成。">
+<meta name="description" content="Cursive Swipe Keyboard 的端侧工作原理：三个 Core ML 滑动与上下文模型、噪声信道自动更正、处理流程图与 69.9 MB 应用体积构成。">
 <meta name="apple-itunes-app" content="app-id=6834829912">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Accent Research">
@@ -51,10 +51,10 @@
 <div class="section-body">
 <p>所有计算均在你的 iPhone 或 iPad 本地以毫秒级完成，键盘逻辑运行在主线程之外，确保按键始终灵敏跟手：</p>
 <ul>
-  <li><strong>端侧 Core ML 模型：</strong>一个 0.64M 参数的滑动编码器将你的手指轨迹转化为字母概率；一个 11.6M 参数的句子上下文 Transformer 模型（与 n-gram 表混合）结合最多前 16 个词对候选词打分。</li>
-  <li><strong>用户可控的噪声信道自动更正：</strong>默认以“平衡”挡位开启（可调整为谨慎、积极或关闭），综合权衡二维点按位置与句子上下文；当下一个词澄清语义时可修订前一个词；若你用一次退格键撤销某个更正，它会永久退让。</li>
-  <li><strong>词典与内存上下文：</strong>包括约 173,000 词的无过滤内置词典、你的个人词典、由“文件”编译的词典包，以及严格仅保留在内存中的通讯录姓名和 iOS 文本替换。</li>
-  <li><strong>从架构上保障隐私：</strong>Cursive 设置了 <code>RequestsOpenAccess = NO</code>，由 iOS 阻止键盘扩展访问网络且不在“设置”中显示“允许完全访问”开关；CI 构建检查也会禁止使用网络 API。</li>
+  <li><strong>三个端侧 Core ML 模型：</strong>一个 0.64M 参数的滑动编码器将你的手指轨迹转化为按键分数，供词典束搜索使用（搜索时融合个人词与已学习词）；一个 11.6M 参数的 256×4 对话式 WiSE-FT 句子上下文 Transformer 模型（与回退 n-gram 表混合）结合最多前 16 个词对滑动与点按候选词打分；以及一个 0.21M 参数的候选相对滑动重排模型，通过强制 CTC（forced-CTC）按键和弦匹配度对前 16 个滑动候选词进行精细重排。</li>
+  <li><strong>用户可控的噪声信道自动更正：</strong>默认以“平衡”挡位开启（可调整为“谨慎”、“积极”或关闭），在内存中通过二维仿射会话触控校准适应你的拇指偏移；在 2–4 个词的跨度及点按与滑动混合输入中权衡点按位置与 16 词句子上下文；可回溯最近点按的词以便修订；若你用一次退格键撤销某个更正，它会永久退让。</li>
+  <li><strong>词典、64 种语言 &amp; 内存上下文：</strong>包括 ~173,000 词的无过滤内置英语词典、63 个由 Apple 托管的可选按需下载语言包（含 4-gram 表、各语言专属的 256×4 8 位神经上下文模型，以及拼音、日语假名汉字转换、罗马化 Hinglish 和泰语分词引擎）、你的个人词典、由“文件”编译的词典包，以及严格仅保留在内存中的通讯录姓名和 iOS 文本替换。</li>
+  <li><strong>从架构上保障隐私：</strong>Cursive 设置了 <code>RequestsOpenAccess = NO</code>，由 iOS 阻止键盘扩展访问网络且不在“设置”中显示“允许完全访问”开关；CI 构建检查会禁止使用网络 API，且查看或导出你的词表时可选择要求使用 Face ID、Touch ID 或设备密码。</li>
 </ul>
 <div class="diagram">
   <button type="button" popovertarget="diagram-processing-chain"><img class="theme-light" src="/cursive/media/processing-chain.svg" alt="展示 Cursive 如何将滑动或输入的单词转化为文字的框图" width="1400" height="802" loading="lazy"><img class="theme-dark" src="/cursive/media/processing-chain-dark.svg" alt="展示 Cursive 如何将滑动或输入的单词转化为文字的框图" width="1400" height="802" loading="lazy"></button>
@@ -66,7 +66,7 @@
 <details class="section" id="app-size">
 <summary><h2>应用体积构成</h2></summary>
 <div class="section-body">
-<p>Cursive 将核心模型和英语（<code>en-US</code>）词典打包在基础应用内，因此英语开箱即用且完全离线；可选的额外语言包由 Apple 托管（Managed Background Assets），仅在你于<strong>设置 → 语言</strong>中操作时按需下载（不纳入备份）。在 App Store 按设备瘦身（Thinning）之前，已安装的 <code>arm64</code> 基础应用包为 <strong>59.8 MB</strong>（压缩下载体积约 <strong>~45.4 MB</strong>）——其中约 <strong>84%</strong> 是离线语言与手势数据，<strong>3.1 MB</strong> 是不含任何第三方框架的已编译 Swift 代码。</p>
+<p>Cursive 将核心模型和英语（<code>en-US</code>）词典打包在基础应用内，因此英语开箱即用且完全离线；63 个可选的额外语言包由 Apple 托管（Managed Background Assets），仅在你于<strong>设置 → 语言</strong>中操作时按需下载（不纳入备份）。在 App Store 按设备瘦身（Thinning）之前，已安装的 <code>arm64</code> 基础应用包为 <strong>69.9 MB</strong>（压缩下载体积 <strong>~50.3 MB</strong>）——其中约 <strong>75%</strong> 是离线语言与手势数据，<strong>18%</strong> 是由 App Store 按设备瘦身的应用图标与 60 种区域设置 UI 翻译，<strong>4.6 MB</strong> 是不含任何第三方框架的已编译 Swift 代码。</p>
 <table>
   <thead>
     <tr>
@@ -77,48 +77,58 @@
   </thead>
   <tbody>
     <tr>
-      <td><strong>神经上下文模型</strong><br><span class="muted">fp16 精度的 11.6M 参数 256×4 Core ML Transformer 及 32,768 词二进制词表</span></td>
-      <td class="num">24.2 MB (40.4%)</td>
+      <td><strong>神经上下文模型</strong><br><span class="muted">fp16 精度的 11.6M 参数 256×4 对话式 WiSE-FT Core ML Transformer 及 32,759 词二进制词表</span></td>
+      <td class="num">24.2 MB (34.5%)</td>
       <td class="num">21.8 MB</td>
     </tr>
     <tr>
-      <td><strong>3-gram 上下文表</strong><br><span class="muted">与神经模型混合使用的本地回退 n-gram 表</span></td>
-      <td class="num">17.2 MB (28.7%)</td>
+      <td><strong>3-gram 上下文表</strong><br><span class="muted">与神经模型混合使用的内存映射回退 n-gram 表（可选语言包使用 4-gram 表）</span></td>
+      <td class="num">17.3 MB (24.7%)</td>
       <td class="num">11.5 MB</td>
     </tr>
     <tr>
-      <td><strong>内置英语词典</strong><br><span class="muted">内存映射的约 173,000 词前缀树（trie）词库，含真实词频</span></td>
-      <td class="num">7.4 MB (12.3%)</td>
+      <td><strong>内置英语词典</strong><br><span class="muted">内存映射的 ~173,000 词前缀树（trie）词库，含真实词频</span></td>
+      <td class="num">7.4 MB (10.6%)</td>
       <td class="num">3.3 MB</td>
     </tr>
     <tr>
       <td><strong>已编译应用图标</strong><br><span class="muted">预渲染的浅色、深色、色调和 Liquid Glass 图标图层，由 App Store 按设备瘦身</span></td>
-      <td class="num">6.4 MB (10.6%)</td>
+      <td class="num">6.4 MB (9.2%)</td>
       <td class="num">6.3 MB</td>
     </tr>
     <tr>
-      <td><strong>全部已编译 Swift 代码</strong><br><span class="muted">宿主应用、键盘扩展与共享引擎；零第三方 SDK</span></td>
-      <td class="num">3.1 MB (5.1%)</td>
-      <td class="num">1.3 MB</td>
+      <td><strong>60 种区域设置 UI 翻译</strong><br><span class="muted">应用与键盘在 60 种 UI 区域设置下的已编译字符串目录，由 App Store 按设备瘦身</span></td>
+      <td class="num">6.3 MB (9.0%)</td>
+      <td class="num">2.2 MB</td>
     </tr>
     <tr>
-      <td><strong>滑动手势编码器</strong><br><span class="muted">0.64M 参数 ConvNeXt CTC Core ML 滑动模型</span></td>
-      <td class="num">1.4 MB (2.3%)</td>
-      <td class="num">1.2 MB</td>
+      <td><strong>全部已编译 Swift 代码</strong><br><span class="muted">宿主应用、键盘扩展、资源下载器与共享引擎；零第三方 SDK</span></td>
+      <td class="num">4.6 MB (6.5%)</td>
+      <td class="num">1.9 MB</td>
     </tr>
     <tr>
-      <td><strong>表情符号、过滤与声明</strong><br><span class="muted">离线表情符号搜索目录、可选平局判定词表、开源许可与代码签名</span></td>
-      <td class="num">0.3 MB (0.5%)</td>
+      <td><strong>滑动手势编码器</strong><br><span class="muted">fp32 精度的 0.64M 参数 ConvNeXt CTC Core ML 滑动模型</span></td>
+      <td class="num">2.6 MB (3.8%)</td>
+      <td class="num">2.4 MB</td>
+    </tr>
+    <tr>
+      <td><strong>神经滑动重排模型</strong><br><span class="muted">fp32 精度的 0.21M 参数候选相对 Core ML 按键和弦重排模型</span></td>
+      <td class="num">0.9 MB (1.2%)</td>
+      <td class="num">0.8 MB</td>
+    </tr>
+    <tr>
+      <td><strong>表情符号、过滤 &amp; 声明</strong><br><span class="muted">离线表情符号搜索目录、覆盖 23 种语言的可选平局判定词表、开源许可与元数据</span></td>
+      <td class="num">0.4 MB (0.5%)</td>
       <td class="num">0.1 MB</td>
     </tr>
     <tr class="total">
       <td>合计（瘦身前）</td>
-      <td class="num">59.8 MB (100%)</td>
-      <td class="num">45.4 MB</td>
+      <td class="num">69.9 MB (100%)</td>
+      <td class="num">50.3 MB</td>
     </tr>
   </tbody>
 </table>
-<p>iOS 会将已编译的 Core ML 权重、二进制词表、前缀树词典和 n-gram 表作为干净的只读页面直接从磁盘内存映射，因此尽管内置了约 ~50 MB 的离线语言数据，键盘扩展的活跃内存占用依然非常轻量。</p>
+<p>iOS 会将已编译的 Core ML 权重、二进制词表、前缀树词典和 n-gram 表作为干净的只读页面直接从磁盘内存映射，因此尽管内置了 ~53 MB 的离线语言与手势数据，键盘扩展的活跃内存占用依然非常轻量。</p>
 </div>
 </details>
 
