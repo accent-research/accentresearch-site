@@ -135,6 +135,15 @@
       "<strong>從架構落實隱私：</strong>Cursive 設定 <code>RequestsOpenAccess = NO</code>，因此 iOS 會阻擋鍵盤擴充功能存取網路，也不會在「設定」中顯示「允許完整取用」開關；CI 建置檢查會全面禁止網路連線 API，且檢視或匯出字詞清單時可選擇要求使用 Face ID、Touch ID 或裝置密碼。"
     ],
     "diagram_alt": "顯示 Cursive 如何將滑動或輸入的字詞轉換為文字的方塊圖",
+    "bench_summary": "基準測試與 SOTA 綜述",
+    "bench_p1": "所有模型與解碼器皆嚴格於開發集上調校，並在保留的公開基準測試集上以單次評估（single-shot）方式對比 36 篇學術與產業界文獻——全程於 <code>RequestsOpenAccess = NO</code> 下嚴格離線執行：",
+    "bench_items": [
+      "<strong>神經網路滑動解碼：</strong>英文 QWERTY 達 <strong>96.37%</strong> top-1 準確率（<code>swipe-1</code> 保留測試集，49,208 次滑動——相較已發布的 93.34% 開放權重基準）、未見過的五排式 ClearFlow 達 <strong>98.72%</strong>（11,514 次滑動），以及未見過的五排式 KASROZ 達 <strong>98.57%</strong>（1,047 次滑動）。",
+      "<strong>雜訊觸控螢幕點按 &amp; 跨詞自動修正：</strong>將真實手機輸入的詞錯誤率（WER）從原始 44.99%（19.58% 離散基準）降至單詞層級 <strong>9.75%</strong>（43,345 個字詞，保留 99.87% 的正確點按），並從原始 50.97%（25.55% 離散基準）降至涵蓋 2–4 個字詞的跨度及點按與滑動混用回合的整句 <strong>13.91%</strong> WER（3,083 個句子，Vertanen &amp; Kristensson IUI 2023）；在乾淨的 Enron Mobile 文字上，誤改率僅為「平衡」<strong>0.01%</strong>／「謹慎」<strong>0.00%</strong>。",
+      "<strong>對話語境 &amp; 零網路個人化：</strong>於 Tatoeba、Taskmaster-1 與 Enron Mobile 上的神經網路困惑度為 <strong>110.5–128.7</strong>（相較 504M 字詞行動版 3-gram 基準的 150–200），句末準確率達 <strong>88.62%</strong>，並於 44 位保留的 Enron 作者上達成 <strong>55.33%</strong> 的個人化按鍵節省率（嚴格本機學習帶來 +10.3 個百分點提升）。",
+      "<strong>63 種語言 16 位元神經網路語言模型 &amp; 複雜書寫系統輸入法：</strong>全部 <strong>63 / 63</strong> 個選用 FineWeb / FineWeb-2 256×4 <code>fp16</code> 語境模型於保留測試集上皆優於 4-gram 基準（困惑度中位數 <strong>−68.1%</strong>、top-1 <strong>+3.92 個百分點</strong>、top-3 <strong>+6.50 個百分點</strong>），同時達成日文假名漢字整句精確匹配 <strong>+6.86 個百分點</strong>、中文拼音單次誤觸還原 <strong>68.50%</strong>（top-3 為 97.60%），以及口語化羅馬化 Hinglish top-1 <strong>+18.25 個百分點</strong>。"
+    ],
+    "bench_p2": "請於 <a href=\"https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md\">GitHub 上的 SOTA 評估 &amp; 研發報告</a>閱讀完整的文獻綜述、方法論、36 篇參考文獻目錄與各語言表格（英文）。",
     "size_summary": "App 容量細目",
     "size_p1": "Cursive 將核心模型與英文（<code>en-US</code>）辭典封裝在基礎 App 中，讓英文開箱即支援離線使用；63 個選用的額外語言套件由 Apple 託管（Managed Background Assets），並僅在<strong>設定 → 語言</strong>中依需求手動下載（排除於備份之外）。在進行各裝置專屬的 App Store 精簡化（Thinning）之前，已安裝的 <code>arm64</code> 基礎套件大小為 <strong>69.9 MB</strong>（壓縮下載 <strong>~50.3 MB</strong>）——其中約 <strong>75%</strong> 為離線語言與手勢資料、<strong>18%</strong> 為由 App Store 依裝置精簡的 App 圖示與 60 種地區設定 UI 翻譯，編譯後的 Swift 程式碼僅 <strong>4.6 MB</strong>，且零第三方框架。",
     "th_component": "元件",

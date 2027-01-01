@@ -455,6 +455,7 @@ def build_details(lang: str, data: dict) -> str:
         f'<meta property="og:url" content="{url}">',
     ])
     how_list = "\n".join(f"  <li>{localize_html_links(item, lang)}</li>" for item in page["how_items"])
+    bench_list = "\n".join(f"  <li>{localize_html_links(item, lang)}</li>" for item in page["bench_items"])
     table_rows = "\n".join(
         f'    <tr>\n      <td><strong>{esc(r[0])}</strong><br><span class="muted">{esc(r[1])}</span></td>\n'
         f'      <td class="num">{esc(r[2])}</td>\n      <td class="num">{esc(r[3])}</td>\n    </tr>'
@@ -498,6 +499,17 @@ def build_details(lang: str, data: dict) -> str:
             lazy=True,
         )
         + '<span aria-hidden="true">×</span></button></div>',
+        "",
+        '<details class="section" id="benchmarks">',
+        f'<summary><h2>{esc(page["bench_summary"])}</h2></summary>',
+        '<div class="section-body">',
+        f'<p>{localize_html_links(page["bench_p1"], lang)}</p>',
+        "<ul>",
+        bench_list,
+        "</ul>",
+        f'<p>{localize_html_links(page["bench_p2"], lang)}</p>',
+        "</div>",
+        "</details>",
         "",
         '<details class="section" id="app-size">',
         f'<summary><h2>{esc(page["size_summary"])}</h2></summary>',

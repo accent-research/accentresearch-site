@@ -63,6 +63,20 @@
 </details>
 <div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Закрити"><img class="wide theme-light" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"><img class="wide theme-dark" src="/cursive/media/processing-chain-dark.svg" alt="" width="1400" height="802" loading="lazy"><span aria-hidden="true">×</span></button></div>
 
+<details class="section" id="benchmarks">
+<summary><h2>Бенчмарки та огляд SOTA</h2></summary>
+<div class="section-body">
+<p>Усі моделі та декодери налаштовано суворо на вибірках розробки та одноразово оцінено на відкладених відкритих бенчмарках відносно 36 академічних і галузевих джерел — повністю офлайн за <code>RequestsOpenAccess = NO</code>:</p>
+<ul>
+  <li><strong>Нейронне декодування свайпів:</strong> точність top-1 становить <strong>96.37%</strong> на англійській QWERTY (відкладений тест <code>swipe-1</code>, 49,208 свайпів — проти 93.34% для опублікованого базового рівня з відкритими вагами), <strong>98.72%</strong> на раніше не баченій 5-рядній ClearFlow (11,514 свайпів) і <strong>98.57%</strong> на раніше не баченій 5-рядній KASROZ (1,047 свайпів).</li>
+  <li><strong>Автокорекція шумних дотиків та відрізків на сенсорному екрані:</strong> знижує рівень похибок у словах (WER) під час реального набору на телефоні з 44.99% без обробки (19.58% дискретний базовий рівень) до <strong>9.75%</strong> в ізольованому режимі (43,345 слів, збережено 99.87% чистих дотиків) і з 50.97% без обробки (25.55% дискретний базовий рівень) до <strong>13.91%</strong> WER на рівні повних речень для відрізків у 2–4 слова та змішаних послідовностей дотиків і свайпів (3,083 речення, Vertanen &amp; Kristensson IUI 2023), із часткою хибних виправлень на чистому тексті Enron Mobile <strong>0.01%</strong> («Збалансовано») / <strong>0.00%</strong> («Обережно»).</li>
+  <li><strong>Розмовний контекст &amp; персоналізація без мережі:</strong> нейронна перплексія <strong>110.5–128.7</strong> на Tatoeba, Taskmaster-1 і Enron Mobile (проти 150–200 для мобільної 3-грам базової моделі на 504M слів), точність визначення кінця речення <strong>88.62%</strong> і <strong>55.33%</strong> економії натискань клавіш завдяки персоналізації серед 44 відкладених авторів Enron (+10.3 відсоткового пункта завдяки суворо локальному навчанню).</li>
+  <li><strong>16-бітні нейронні мовні моделі для 63 мов &amp; IME для складних систем письма:</strong> усі <strong>63 / 63</strong> додаткові моделі контексту FineWeb / FineWeb-2 256×4 <code>fp16</code> перевершують базові моделі 4-грам на відкладених тестових наборах (<strong>−68.1%</strong> медіанної перплексії, <strong>+3.92 в. п.</strong> top-1, <strong>+6.50 в. п.</strong> top-3), а також забезпечують <strong>+6.86 в. п.</strong> точного збігу речень японської кана–кандзі, <strong>68.50%</strong> відновлення китайського піньїню з 1 похибкою (97.60% top-3) і <strong>+18.25 в. п.</strong> top-1 для розмовного романізованого Hinglish.</li>
+</ul>
+<p>Ознайомтеся з повним оглядом літератури, методологією, бібліографією з 36 джерел і таблицями для кожної мови у <a href="https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md">звіті з оцінювання SOTA та R&amp;D на GitHub</a> (англійською).</p>
+</div>
+</details>
+
 <details class="section" id="app-size">
 <summary><h2>Розбивка розміру програми</h2></summary>
 <div class="section-body">

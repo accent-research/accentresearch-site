@@ -63,6 +63,20 @@
 </details>
 <div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Close"><img class="wide theme-light" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"><img class="wide theme-dark" src="/cursive/media/processing-chain-dark.svg" alt="" width="1400" height="802" loading="lazy"><span aria-hidden="true">×</span></button></div>
 
+<details class="section" id="benchmarks">
+<summary><h2>Benchmarks &amp; SOTA survey</h2></summary>
+<div class="section-body">
+<p>All models and decoders are tuned strictly on development splits and evaluated single-shot on held-out public benchmarks against 36 academic and industry references — strictly offline under <code>RequestsOpenAccess = NO</code>:</p>
+<ul>
+  <li><strong>Neural swipe decoding:</strong> <strong>96.37%</strong> top-1 accuracy on English QWERTY (<code>swipe-1</code> held-out test, 49,208 swipes — vs. 93.34% published open-weight baseline), <strong>98.72%</strong> on unseen 5-row ClearFlow (11,514 swipes), and <strong>98.57%</strong> on unseen 5-row KASROZ (1,047 swipes).</li>
+  <li><strong>Noisy touchscreen tap &amp; span autocorrect:</strong> cuts real phone typing word error rate from 44.99% raw (19.58% discrete baseline) to <strong>9.75%</strong> isolated (43,345 words, 99.87% clean taps preserved) and from 50.97% raw (25.55% discrete baseline) to <strong>13.91%</strong> full-sentence WER across 2–4-word spans and mixed tap-and-swipe turns (3,083 sentences, Vertanen &amp; Kristensson IUI 2023), with <strong>0.01%</strong> Balanced / <strong>0.00%</strong> Cautious false edits on clean Enron Mobile text.</li>
+  <li><strong>Conversational context &amp; zero-network personalization:</strong> <strong>110.5–128.7</strong> neural perplexity across Tatoeba, Taskmaster-1, and Enron Mobile (vs. 150–200 for a 504M-word mobile 3-gram baseline), <strong>88.62%</strong> sentence-end accuracy, and <strong>55.33%</strong> personalized keystroke savings across 44 held-out Enron authors (+10.3 percentage points from strictly local learning).</li>
+  <li><strong>63-language 16-bit neural LMs &amp; complex-script IMEs:</strong> all <strong>63 / 63</strong> optional FineWeb / FineWeb-2 256×4 <code>fp16</code> context models beat 4-gram baselines on held-out test sets (<strong>−68.1%</strong> median perplexity, <strong>+3.92 pp</strong> top-1, <strong>+6.50 pp</strong> top-3), alongside <strong>+6.86 pp</strong> exact Japanese Kana-Kanji sentence match, <strong>68.50%</strong> 1-slip Chinese Pinyin recovery (97.60% top-3), and <strong>+18.25 pp</strong> colloquial romanized Hinglish top-1.</li>
+</ul>
+<p>Read the full literature survey, methodology, 36-reference bibliography, and per-language tables in the <a href="https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md">SOTA assessment &amp; R&amp;D report on GitHub</a>.</p>
+</div>
+</details>
+
 <details class="section" id="app-size">
 <summary><h2>App size breakdown</h2></summary>
 <div class="section-body">

@@ -63,6 +63,20 @@
 </details>
 <div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Kapat"><img class="wide theme-light" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"><img class="wide theme-dark" src="/cursive/media/processing-chain-dark.svg" alt="" width="1400" height="802" loading="lazy"><span aria-hidden="true">×</span></button></div>
 
+<details class="section" id="benchmarks">
+<summary><h2>Karşılaştırmalı testler ve SOTA incelemesi</h2></summary>
+<div class="section-body">
+<p>Tüm modeller ve çözücüler yalnızca geliştirme bölümlerinde ayarlanır ve 36 akademik ve endüstriyel referansa karşı ayrılmış herkese açık kıyaslama kümelerinde tek seferde değerlendirilir — <code>RequestsOpenAccess = NO</code> altında tamamen çevrimdışı olarak:</p>
+<ul>
+  <li><strong>Sinirsel kaydırma çözme:</strong> İngilizce QWERTY düzeninde <strong>96.37%</strong> top-1 doğruluk (ayrılmış <code>swipe-1</code> test kümesi, 49,208 kaydırma — yayımlanmış açık ağırlıklı 93.34% temel değere karşı), daha önce görülmemiş 5 sıralı ClearFlow üzerinde <strong>98.72%</strong> (11,514 kaydırma) ve daha önce görülmemiş 5 sıralı KASROZ üzerinde <strong>98.57%</strong> (1,047 kaydırma).</li>
+  <li><strong>Gürültülü dokunmatik ekran dokunma &amp; aralık otomatik düzeltmesi:</strong> gerçek telefon yazımındaki kelime hata oranını (WER) ham 44.99% düzeyinden (19.58% ayrık temel değer) yalıtılmış olarak <strong>9.75%</strong> düzeyine (43,345 kelime, doğru dokunuşların 99.87%'si korunur) ve ham 50.97% düzeyinden (25.55% ayrık temel değer) 2–4 kelimelik aralıklarda ve karışık dokunma-kaydırma geçişlerinde tam cümle olarak <strong>13.91%</strong> WER düzeyine (3,083 cümle, Vertanen &amp; Kristensson IUI 2023) düşürür; temiz Enron Mobile metninde <strong>0.01%</strong> Dengeli / <strong>0.00%</strong> Temkinli hatalı düzeltme oranıyla.</li>
+  <li><strong>Konuşma bağlamı &amp; ağsız kişiselleştirme:</strong> Tatoeba, Taskmaster-1 ve Enron Mobile üzerinde <strong>110.5–128.7</strong> sinirsel şaşkınlık (perplexity) değeri (504M kelimelik mobil 3-gram temel değer için 150–200'e karşı), <strong>88.62%</strong> cümle sonu doğruluğu ve 44 ayrılmış Enron yazarı genelinde <strong>55.33%</strong> kişiselleştirilmiş tuş vuruşu tasarrufu (yalnızca yerel öğrenmeyle +10.3 yüzde puanı).</li>
+  <li><strong>63 dilli 16 bit sinirsel dil modelleri &amp; karmaşık yazı sistemli IME'ler:</strong> isteğe bağlı tüm <strong>63 / 63</strong> FineWeb / FineWeb-2 256×4 <code>fp16</code> bağlam modeli ayrılmış test kümelerinde 4-gram temel değerlerini geride bırakır (<strong>−68.1%</strong> ortanca şaşkınlık, <strong>+3.92 yp</strong> top-1, <strong>+6.50 yp</strong> top-3); ayrıca Japonca Kana-Kanji tam cümle eşleşmesinde <strong>+6.86 yp</strong>, 1 hatalı Çince Pinyin kurtarmada <strong>68.50%</strong> (97.60% top-3) ve günlük konuşma dilindeki Latin harfli Hinglish top-1 doğruluğunda <strong>+18.25 yp</strong> sağlar.</li>
+</ul>
+<p>Tam literatür taramasını, yöntem bilimini, 36 referanslık kaynakçayı ve dile göre tabloları <a href="https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md">GitHub'daki SOTA değerlendirmesi &amp; Ar-Ge raporunda</a> okuyun (İngilizce).</p>
+</div>
+</details>
+
 <details class="section" id="app-size">
 <summary><h2>Uygulama boyutu dökümü</h2></summary>
 <div class="section-body">

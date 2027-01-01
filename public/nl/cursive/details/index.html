@@ -63,6 +63,20 @@
 </details>
 <div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Sluiten"><img class="wide theme-light" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"><img class="wide theme-dark" src="/cursive/media/processing-chain-dark.svg" alt="" width="1400" height="802" loading="lazy"><span aria-hidden="true">×</span></button></div>
 
+<details class="section" id="benchmarks">
+<summary><h2>Benchmarks &amp; SOTA-overzicht</h2></summary>
+<div class="section-body">
+<p>Alle modellen en decoders zijn strikt afgesteld op ontwikkelingssplits en in één keer (single-shot) geëvalueerd op apart gehouden openbare benchmarks ten opzichte van 36 academische en industriële referenties — strikt offline onder <code>RequestsOpenAccess = NO</code>:</p>
+<ul>
+  <li><strong>Neurale veegdecodering:</strong> <strong>96.37%</strong> top-1-nauwkeurigheid op Engels QWERTY (<code>swipe-1</code>-testsplit, 49,208 vegen — vs. 93.34% gepubliceerde open-weight basislijn), <strong>98.72%</strong> op ongezien 5-rijig ClearFlow (11,514 vegen) en <strong>98.57%</strong> op ongezien 5-rijig KASROZ (1,047 vegen).</li>
+  <li><strong>Ruisrijke touchscreen-tik- &amp; reeksautocorrectie:</strong> verlaagt het woordfoutpercentage (WER) bij echt typen op een telefoon van 44.99% ruw (19.58% discrete basislijn) naar <strong>9.75%</strong> geïsoleerd (43,345 woorden, 99.87% correcte tikken behouden) en van 50.97% ruw (25.55% discrete basislijn) naar <strong>13.91%</strong> WER over hele zinnen met reeksen van 2–4 woorden en gemengd tikken en vegen (3,083 zinnen, Vertanen &amp; Kristensson IUI 2023), met <strong>0.01%</strong> (Gebalanceerd) / <strong>0.00%</strong> (Voorzichtig) foutieve aanpassingen op schone Enron Mobile-tekst.</li>
+  <li><strong>Conversationele context &amp; personalisatie zonder netwerk:</strong> <strong>110.5–128.7</strong> neurale perplexiteit op Tatoeba, Taskmaster-1 en Enron Mobile (vs. 150–200 voor een mobiele 3-gram-basislijn op 504M woorden), <strong>88.62%</strong> nauwkeurigheid voor zinseinde en <strong>55.33%</strong> gepersonaliseerde toetsaanslagbesparing bij 44 apart gehouden Enron-auteurs (+10.3 procentpunt door strikt lokaal leren).</li>
+  <li><strong>16-bit neurale taalmodellen voor 63 talen &amp; IME’s voor complexe schriften:</strong> alle <strong>63 / 63</strong> optionele FineWeb / FineWeb-2 256×4 <code>fp16</code>-contextmodellen verslaan 4-gram-basislijnen op apart gehouden testsets (<strong>−68.1%</strong> mediane perplexiteit, <strong>+3.92 pp</strong> top-1, <strong>+6.50 pp</strong> top-3), naast <strong>+6.86 pp</strong> exacte zinsovereenkomst voor Japans Kana-Kanji, <strong>68.50%</strong> herstel bij 1 tikfout voor Chinees Pinyin (97.60% top-3) en <strong>+18.25 pp</strong> top-1 voor alledaags geromaniseerd Hinglish.</li>
+</ul>
+<p>Lees het volledige literatuuroverzicht, de methodologie, de bibliografie met 36 referenties en de tabellen per taal in het <a href="https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md">SOTA-overzicht &amp; R&amp;D-rapport op GitHub</a> (in het Engels).</p>
+</div>
+</details>
+
 <details class="section" id="app-size">
 <summary><h2>Uitsplitsing van de app-grootte</h2></summary>
 <div class="section-body">

@@ -63,6 +63,20 @@
 </details>
 <div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="Schließen"><img class="wide theme-light" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"><img class="wide theme-dark" src="/cursive/media/processing-chain-dark.svg" alt="" width="1400" height="802" loading="lazy"><span aria-hidden="true">×</span></button></div>
 
+<details class="section" id="benchmarks">
+<summary><h2>Benchmarks &amp; SOTA-Übersicht</h2></summary>
+<div class="section-body">
+<p>Alle Modelle und Decoder werden strikt auf Entwicklungs-Splits abgestimmt und in einem einzigen Durchlauf auf zurückgehaltenen öffentlichen Benchmarks gegen 36 akademische und industrielle Referenzen evaluiert – strikt offline unter <code>RequestsOpenAccess = NO</code>:</p>
+<ul>
+  <li><strong>Neuronale Wisch-Dekodierung:</strong> <strong>96.37%</strong> Top-1-Genauigkeit auf englischem QWERTY (zurückgehaltener <code>swipe-1</code>-Test, 49,208 Wischgesten – ggü. 93.34% veröffentlichter Open-Weight-Baseline), <strong>98.72%</strong> auf ungesehenem 5-reihigem ClearFlow (11,514 Wischgesten) und <strong>98.57%</strong> auf ungesehenem 5-reihigem KASROZ (1,047 Wischgesten).</li>
+  <li><strong>Tipp- &amp; Spannen-Autokorrektur auf verrauschten Touchscreens:</strong> senkt die Wortfehlerrate beim realen Tippen auf dem Smartphone von 44.99% roh (19.58% diskrete Baseline) auf <strong>9.75%</strong> isoliert (43,345 Wörter, 99.87% korrekte Tipps erhalten) sowie von 50.97% roh (25.55% diskrete Baseline) auf <strong>13.91%</strong> Ganzsatz-WER über Spannen von 2–4 Wörtern und gemischte Tipp-und-Wisch-Passagen (3,083 Sätze, Vertanen &amp; Kristensson IUI 2023), mit <strong>0.01%</strong> (Ausgewogen) / <strong>0.00%</strong> (Vorsichtig) Fehlkorrekturen auf fehlerfreiem Enron-Mobile-Text.</li>
+  <li><strong>Konversationeller Kontext &amp; Personalisierung ohne Netzwerk:</strong> <strong>110.5–128.7</strong> neuronale Perplexität über Tatoeba, Taskmaster-1 und Enron Mobile (ggü. 150–200 für eine mobile 3-Gramm-Baseline mit 504M Wörtern), <strong>88.62%</strong> Genauigkeit bei der Satzend-Erkennung und <strong>55.33%</strong> personalisierte Tastenanschlag-Ersparnis über 44 zurückgehaltene Enron-Autoren (+10.3 Prozentpunkte durch strikt lokales Lernen).</li>
+  <li><strong>Neuronale 16-Bit-Sprachmodelle für 63 Sprachen &amp; komplexe Schrift-IMEs:</strong> alle <strong>63 / 63</strong> optionalen FineWeb- / FineWeb-2-Kontextmodelle (256×4, <code>fp16</code>) übertreffen 4-Gramm-Baselines auf zurückgehaltenen Testsätzen (<strong>−68.1%</strong> Median-Perplexität, <strong>+3.92 Pp.</strong> Top-1, <strong>+6.50 Pp.</strong> Top-3), ergänzt durch <strong>+6.86 Pp.</strong> exakte Satzübereinstimmung bei japanischem Kana-Kanji, <strong>68.50%</strong> Erkennung chinesischen Pinyins mit 1 Vertipper (97.60% Top-3) und <strong>+18.25 Pp.</strong> Top-1 bei umgangssprachlichem romanisiertem Hinglish.</li>
+</ul>
+<p>Die vollständige Literaturübersicht, Methodik, das 36-Quellen-Literaturverzeichnis und die Tabellen pro Sprache findest du im <a href="https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md">SOTA-Bewertungs- &amp; F&amp;E-Bericht auf GitHub</a> (auf Englisch).</p>
+</div>
+</details>
+
 <details class="section" id="app-size">
 <summary><h2>Aufschlüsselung der App-Größe</h2></summary>
 <div class="section-body">

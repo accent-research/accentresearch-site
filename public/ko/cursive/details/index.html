@@ -63,6 +63,20 @@
 </details>
 <div class="viewer" id="diagram-processing-chain" popover><button type="button" popovertarget="diagram-processing-chain" popovertargetaction="hide" aria-label="닫기"><img class="wide theme-light" src="/cursive/media/processing-chain.svg" alt="" width="1400" height="802" loading="lazy"><img class="wide theme-dark" src="/cursive/media/processing-chain-dark.svg" alt="" width="1400" height="802" loading="lazy"><span aria-hidden="true">×</span></button></div>
 
+<details class="section" id="benchmarks">
+<summary><h2>벤치마크 &amp; SOTA 조사</h2></summary>
+<div class="section-body">
+<p>모든 모델과 디코더는 개발(dev) 분할 데이터에서만 엄격하게 튜닝하고, 36개의 학술 및 업계 참고 문헌과 비교해 별도의 공개 테스트 벤치마크에서 단 한 번(single-shot) 평가했습니다. 모든 평가는 <code>RequestsOpenAccess = NO</code> 환경에서 완전히 오프라인으로 수행되었습니다:</p>
+<ul>
+  <li><strong>신경망 스와이프 디코딩:</strong> 영어 QWERTY(<code>swipe-1</code> 홀드아웃 테스트, 49,208회 스와이프)에서 top-1 정확도 <strong>96.37%</strong>(공개 오픈 웨이트 기준선 93.34% 대비), 학습 시 보지 못한 5행 ClearFlow(11,514회 스와이프)에서 <strong>98.72%</strong>, 학습 시 보지 못한 5행 KASROZ(1,047회 스와이프)에서 <strong>98.57%</strong>를 기록했습니다.</li>
+  <li><strong>노이즈가 있는 터치스크린 탭 &amp; 구간 자동 교정:</strong> 실제 스마트폰 입력의 단어 오류율(WER)을 단독 단어 기준 원본 44.99%(이산 기준선 19.58%)에서 <strong>9.75%</strong>로(43,345개 단어, 정확한 탭 99.87% 보존), 2–4단어 구간과 탭·스와이프 혼합 입력이 포함된 전체 문장 기준 원본 50.97%(이산 기준선 25.55%)에서 <strong>13.91%</strong>로(3,083개 문장, Vertanen &amp; Kristensson IUI 2023) 낮췄으며, 정상 Enron Mobile 텍스트에서의 오교정률은 ‘균형’ <strong>0.01%</strong> / ‘신중’ <strong>0.00%</strong>입니다.</li>
+  <li><strong>대화 문맥 &amp; 네트워크 제로 개인화:</strong> Tatoeba, Taskmaster-1, Enron Mobile 전반에서 신경망 퍼플렉서티 <strong>110.5–128.7</strong>(504M 단어 규모의 모바일 3-gram 기준선 150–200 대비), 문장 끝 정확도 <strong>88.62%</strong>, 홀드아웃 Enron 작성자 44명 대상 개인화 키 입력 절감률 <strong>55.33%</strong>(완전 로컬 학습만으로 +10.3%p 향상)를 달성했습니다.</li>
+  <li><strong>63개 언어 16-bit 신경망 언어 모델 &amp; 복합 문자 입력기(IME):</strong> FineWeb / FineWeb-2 기반 선택형 256×4 <code>fp16</code> 문맥 모델 <strong>63 / 63</strong> 전부가 홀드아웃 테스트 세트에서 4-gram 기준선을 앞섰으며(퍼플렉서티 중앙값 <strong>−68.1%</strong>, top-1 <strong>+3.92%p</strong>, top-3 <strong>+6.50%p</strong>), 일본어 가나-한자 문장 완전 일치 <strong>+6.86%p</strong>, 중국어 병음(Pinyin) 1회 오타 복원율 <strong>68.50%</strong>(top-3 97.60%), 구어체 로마자 힌글리시(Hinglish) top-1 <strong>+18.25%p</strong>의 향상을 보였습니다.</li>
+</ul>
+<p>전체 문헌 조사, 방법론, 36개 참고 문헌 목록 및 언어별 표는 <a href="https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md">GitHub의 SOTA 평가 &amp; R&amp;D 보고서</a>(영문)에서 확인하실 수 있습니다.</p>
+</div>
+</details>
+
 <details class="section" id="app-size">
 <summary><h2>앱 용량 구성</h2></summary>
 <div class="section-body">
