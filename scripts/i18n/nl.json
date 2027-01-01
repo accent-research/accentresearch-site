@@ -122,7 +122,7 @@
   },
   "details": {
     "title": "Cursive Technische details — Accent Research",
-    "description": "Hoe Cursive Swipe Keyboard lokaal op het apparaat werkt: drie Core ML-veeg- en contextmodellen, noisy-channel-autocorrectie, verwerkingsschema en uitsplitsing van de app-grootte van 69.9 MB.",
+    "description": "Hoe Cursive Swipe Keyboard lokaal op het apparaat werkt: drie Core ML-veeg- en contextmodellen, noisy-channel-autocorrectie, verwerkingsschema en uitsplitsing van de app-grootte van 74.9 MB.",
     "og_description": "Hoe Cursive vegen en tikken lokaal op je iPhone of iPad omzet in tekst, en waaruit de app-bundel bestaat.",
     "h1": "Cursive technische details",
     "lead": "Hoe Cursive vegen en tikken lokaal op je iPhone of iPad omzet in tekst, en waaruit de app-bundel bestaat.",
@@ -132,6 +132,7 @@
       "<strong>Drie lokale Core ML-modellen:</strong> een veeg-encoder met 0.64M parameters zet je vingerpad om in toetsscores voor beam search in het woordenboek (met directe integratie van persoonlijke en geleerde woorden), een conversationele WiSE-FT-zinscontext-transformer met 11.6M parameters (256×4, gecombineerd met een backoff n-gramtabel) beoordeelt veeg- en tikkandidaten op basis van maximaal 16 voorafgaande woorden, en een kandidaat-relatieve veegherordenaar met 0.21M parameters verfijnt de top 16 veegkandidaten via forced-CTC toetsencombinatie-fit (key-chord).",
       "<strong>Door de gebruiker instelbare noisy-channel-autocorrectie:</strong> standaard ingeschakeld op Gebalanceerd (instelbaar naar Voorzichtig, Gretig of uit), past zich in het werkgeheugen aan de afwijking van je duim aan met 2D-affiene aanraakkalibratie per sessie, weegt tikposities af tegen een zinscontext van 16 woorden over reeksen van 2–4 woorden en gemengd tikken en vegen, haalt recente getikte woorden terug voor herziening en trekt zich blijvend terug als je een correctie met één keer Backspace ongedaan maakt.",
       "<strong>Woordenboeken, 64 talen &amp; context in het werkgeheugen:</strong> een ongefilterd ingebouwd Engels woordenboek van ~173,000 woorden, 63 optionele door Apple gehoste taalpakketten op aanvraag (met 4-gramtabellen, eigen neurale 256×4 16-bit contextmodellen per taal en Pinyin-, Japans Kana-Kanji-, geromaniseerd Hinglish- en Thaise segmentatie-engines), je Persoonlijk woordenboek, gecompileerde woordenboekpakketten uit Bestanden en je contactnamen en iOS-tekstvervangingen die strikt in het werkgeheugen blijven.",
+      "<strong>Nederlands (<code>lang-nl</code>):</strong> optioneel door Apple gehost taalpakket op aanvraag (26.9 MB) met veeg- en tikindelingen voor <code>QWERTY</code>, <code>AZERTY</code> (Vlaams/Belgisch), <code>Dvorak</code> en <code>Colemak</code>, trie-normalisatie (folding) voor de digraaf <code>ĳ → ij</code>, trema’s (<code>ë/ï/ö/ü</code>) en apostrofclitica (<code>’t</code>, <code>’s</code>, <code>’n</code>), een eigen Nederlands neuraal 256×4 <code>fp16</code>-contextmodel gecombineerd met een <code>CNG3</code> v5 4-gramtabel, <code>.nl</code>/<code>.be</code>-TLD’s en een optionele Nederlandse tie-break-woordenlijst.",
       "<strong>Privacy door ontwerp:</strong> Cursive stelt <code>RequestsOpenAccess = NO</code> in, zodat iOS het netwerk voor de toetsenbordextensie blokkeert en in Instellingen geen schakelaar ‘Sta volledige toegang toe’ toont; CI-buildcontroles verbieden netwerk-API’s en voor het bekijken of exporteren van je woordenlijsten kun je optioneel Face ID, Touch ID of de toegangscode van je apparaat vereisen."
     ],
     "diagram_alt": "Blokschema dat laat zien hoe Cursive een veegbeweging of getypt woord omzet in tekst",
@@ -141,11 +142,11 @@
       "<strong>Neurale veegdecodering:</strong> <strong>96.37%</strong> top-1-nauwkeurigheid op Engels QWERTY (<code>swipe-1</code>-testsplit, 49,208 vegen — vs. 93.34% gepubliceerde open-weight basislijn), <strong>98.72%</strong> op ongezien 5-rijig ClearFlow (11,514 vegen) en <strong>98.57%</strong> op ongezien 5-rijig KASROZ (1,047 vegen).",
       "<strong>Ruisrijke touchscreen-tik- &amp; reeksautocorrectie:</strong> verlaagt het woordfoutpercentage (WER) bij echt typen op een telefoon van 44.99% ruw (19.58% discrete basislijn) naar <strong>9.75%</strong> geïsoleerd (43,345 woorden, 99.87% correcte tikken behouden) en van 50.97% ruw (25.55% discrete basislijn) naar <strong>13.91%</strong> WER over hele zinnen met reeksen van 2–4 woorden en gemengd tikken en vegen (3,083 zinnen, Vertanen &amp; Kristensson IUI 2023), met <strong>0.01%</strong> (Gebalanceerd) / <strong>0.00%</strong> (Voorzichtig) foutieve aanpassingen op schone Enron Mobile-tekst.",
       "<strong>Conversationele context &amp; personalisatie zonder netwerk:</strong> <strong>110.5–128.7</strong> neurale perplexiteit op Tatoeba, Taskmaster-1 en Enron Mobile (vs. 150–200 voor een mobiele 3-gram-basislijn op 504M woorden), <strong>88.62%</strong> nauwkeurigheid voor zinseinde en <strong>55.33%</strong> gepersonaliseerde toetsaanslagbesparing bij 44 apart gehouden Enron-auteurs (+10.3 procentpunt door strikt lokaal leren).",
-      "<strong>16-bit neurale taalmodellen voor 63 talen &amp; IME’s voor complexe schriften:</strong> alle <strong>63 / 63</strong> optionele FineWeb / FineWeb-2 256×4 <code>fp16</code>-contextmodellen verslaan 4-gram-basislijnen op apart gehouden testsets (<strong>−68.1%</strong> mediane perplexiteit, <strong>+3.92 pp</strong> top-1, <strong>+6.50 pp</strong> top-3), naast <strong>+6.86 pp</strong> exacte zinsovereenkomst voor Japans Kana-Kanji, <strong>68.50%</strong> herstel bij 1 tikfout voor Chinees Pinyin (97.60% top-3) en <strong>+18.25 pp</strong> top-1 voor alledaags geromaniseerd Hinglish."
+      "<strong>16-bit neurale taalmodellen voor 63 talen &amp; IME’s voor complexe schriften:</strong> alle <strong>63 / 63</strong> optionele FineWeb / FineWeb-2 256×4 <code>fp16</code>-contextmodellen verslaan 4-gram-basislijnen op apart gehouden testsets (<strong>−68.1%</strong> mediane perplexiteit, <strong>+3.92 pp</strong> top-1, <strong>+6.50 pp</strong> top-3), naast <strong>+6.86 pp</strong> exacte zinsovereenkomst voor Japans Kana-Kanji, <strong>68.50%</strong> herstel bij 1 tikfout voor Chinees Pinyin (97.60% top-3) en <strong>+18.25 pp</strong> top-1 voor alledaags geromaniseerd Hinglish; voor het Nederlands (<code>lang-nl</code>) op de apart gehouden FineWeb-2-testset daalt de perplexiteit ten opzichte van <code>CNG3</code> v5 4-grammen van <strong>288.1 → 111.4</strong> (<strong>−61.3%</strong>, 116.6 gecombineerd), met volgend-woord top-1 <strong>18.38% → 23.02%</strong> (<strong>+4.64 pp</strong>) en top-3 <strong>29.21% → 36.56%</strong> (<strong>+7.35 pp</strong>)."
     ],
     "bench_p2": "Lees het volledige literatuuroverzicht, de methodologie, de bibliografie met 36 referenties en de tabellen per taal in het <a href=\"https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md\">SOTA-overzicht &amp; R&amp;D-rapport op GitHub</a> (in het Engels).",
     "size_summary": "Uitsplitsing van de app-grootte",
-    "size_p1": "Cursive bundelt de kernmodellen en het Engelse woordenboek (<code>en-US</code>) in de basis-app zodat Engels direct offline werkt; 63 optionele extra taalpakketten worden door Apple gehost (Managed Background Assets) en strikt op aanvraag gedownload in <strong>Instellingen → Talen</strong> (uitgesloten van back-ups). Vóór apparaatspecifieke App Store Thinning is de geïnstalleerde <code>arm64</code>-basisbundel <strong>69.9 MB</strong> (<strong>~50.3 MB</strong> gecomprimeerde download) — ongeveer <strong>75%</strong> offline taal- en gebarengegevens, <strong>18%</strong> app-iconen en UI-vertalingen voor 60 locales die per apparaat door de App Store worden verkleind, en <strong>4.6 MB</strong> gecompileerde Swift-code zonder frameworks van derden.",
+    "size_p1": "Cursive bundelt de kernmodellen en het Engelse woordenboek (<code>en-US</code>) in de basis-app zodat Engels direct offline werkt; 63 optionele extra taalpakketten worden door Apple gehost (Managed Background Assets) en strikt op aanvraag gedownload in <strong>Instellingen → Talen</strong> (uitgesloten van back-ups). Vóór apparaatspecifieke App Store Thinning is de geïnstalleerde <code>arm64</code>-basisbundel <strong>74.9 MB</strong> (<strong>~54.2 MB</strong> gecomprimeerde download) — ongeveer <strong>76%</strong> offline taal- en gebarengegevens, <strong>17%</strong> app-iconen en UI-vertalingen voor 60 locales die per apparaat door de App Store worden verkleind, en <strong>5.1 MB</strong> gecompileerde Swift-code zonder frameworks van derden.",
     "th_component": "Onderdeel",
     "th_installed": "Geïnstalleerd",
     "th_download": "Download",
@@ -153,62 +154,62 @@
       [
         "Neuraal contextmodel",
         "Conversationele WiSE-FT Core ML-transformer met 11.6M parameters (256×4) in fp16 en binaire woordenschat van 32,759 woorden",
-        "24.2 MB (34.5%)",
+        "24.1 MB (32.2%)",
         "21.8 MB"
       ],
       [
-        "3-gram contexttabel",
-        "Memory-mapped backoff n-gramtabel gecombineerd met het neurale model (optionele taalpakketten gebruiken 4-gramtabellen)",
-        "17.3 MB (24.7%)",
-        "11.5 MB"
+        "4-gram contexttabel",
+        "Memory-mapped 6-bit Modified Kneser-Ney 4-gram backoff-tabel gecombineerd met het neurale model",
+        "21.6 MB (28.8%)",
+        "15.2 MB"
       ],
       [
         "Ingebouwd Engels woordenboek",
         "Memory-mapped trie-lexicon van ~173,000 woorden met werkelijke frequenties",
-        "7.4 MB (10.6%)",
+        "7.4 MB (9.9%)",
         "3.3 MB"
       ],
       [
         "Gecompileerde app-iconen",
         "Vooraf gerenderde lichte, donkere, getinte en Liquid Glass-icoonlagen, per apparaat verkleind door de App Store",
-        "6.4 MB (9.2%)",
+        "6.4 MB (8.6%)",
         "6.3 MB"
       ],
       [
         "UI-vertalingen voor 60 locales",
         "Gecompileerde tekenreekscatalogi voor 60 UI-locales voor app en toetsenbord, per apparaat verkleind door de App Store",
-        "6.3 MB (9.0%)",
-        "2.2 MB"
+        "6.4 MB (8.5%)",
+        "2.3 MB"
       ],
       [
         "Alle gecompileerde Swift-code",
-        "Container-app, toetsenbordextensie, asset-downloader en gedeelde engine; nul SDK’s van derden",
-        "4.6 MB (6.5%)",
-        "1.9 MB"
+        "Container-app, toetsenbordextensie, asset-downloader, share-extensie Link opschonen en gedeelde engine; nul SDK’s van derden",
+        "5.1 MB (6.8%)",
+        "2.0 MB"
       ],
       [
         "Veeggebaar-encoder",
         "ConvNeXt CTC Core ML-veegmodel met 0.64M parameters in fp32",
-        "2.6 MB (3.8%)",
+        "2.6 MB (3.5%)",
         "2.4 MB"
       ],
       [
         "Neurale veegherordenaar",
         "Kandidaat-relatieve Core ML-herordenaar voor toetsencombinaties (key-chord) met 0.21M parameters in fp32",
-        "0.9 MB (1.2%)",
+        "0.9 MB (1.1%)",
         "0.8 MB"
       ],
       [
         "Emoji, filters & verklaringen",
-        "Offline emoji-zoekcatalogus, optionele tie-break-woordenlijsten voor 23 talen, licenties en metadata",
+        "Offline emoji-zoekcatalogus, optionele tie-break-woordenlijsten voor 25 talen, licenties en metadata",
         "0.4 MB (0.5%)",
         "0.1 MB"
       ]
     ],
     "total_label": "Totaal (vóór thinning)",
-    "total_installed": "69.9 MB (100%)",
-    "total_download": "50.3 MB",
-    "size_p2": "iOS laadt de gecompileerde Core ML-gewichten, binaire woordenschat, het trie-woordenboek en de n-gramtabel via memory-mapping rechtstreeks vanaf schijf als schone alleen-lezen geheugenpagina’s, waardoor het actieve RAM-gebruik van de toetsenbordextensie licht blijft ondanks ~53 MB aan meegeleverde offline taal- en gebarengegevens."
+    "total_installed": "74.9 MB (100%)",
+    "total_download": "54.2 MB",
+    "size_p2": "iOS laadt de gecompileerde Core ML-gewichten, binaire woordenschat, het trie-woordenboek en de n-gramtabel via memory-mapping rechtstreeks vanaf schijf als schone alleen-lezen geheugenpagina’s, waardoor het actieve RAM-gebruik van de toetsenbordextensie licht blijft ondanks ~57 MB aan meegeleverde offline taal- en gebarengegevens."
   },
   "cursive_privacy": {
     "title": "Cursive Privacybeleid — Accent Research",

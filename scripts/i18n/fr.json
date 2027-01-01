@@ -122,7 +122,7 @@
   },
   "details": {
     "title": "Détails techniques de Cursive — Accent Research",
-    "description": "Fonctionnement local de Cursive Swipe Keyboard : trois modèles Core ML de glissement et de contexte, autocorrection par canal bruité, schéma de traitement et répartition de la taille de 69.9 MB de l’app.",
+    "description": "Fonctionnement local de Cursive Swipe Keyboard : trois modèles Core ML de glissement et de contexte, autocorrection par canal bruité, schéma de traitement et répartition de la taille de 74.9 MB de l’app.",
     "og_description": "Comment Cursive transforme localement les glissements et les frappes en texte sur votre iPhone ou iPad, et ce qui compose le paquet de l’app.",
     "h1": "Détails techniques de Cursive",
     "lead": "Comment Cursive transforme localement les glissements et les frappes en texte sur votre iPhone ou iPad, et ce qui compose le paquet de l’app.",
@@ -132,6 +132,7 @@
       "<strong>Trois modèles Core ML sur l’appareil :</strong> un encodeur de glissement de 0.64M paramètres convertit la trajectoire de votre doigt en scores de touches pour la recherche par faisceau dans le dictionnaire (avec fusion en cours de recherche des mots personnels et appris), un transformeur de contexte phrastique conversationnel WiSE-FT 256×4 de 11.6M paramètres (combiné à une table de n-grammes à repli) évalue les candidats de glissement et de frappe selon un maximum de 16 mots précédents, et un réordonnanceur de glissement relatif aux candidats de 0.21M paramètres affine les 16 meilleurs candidats de glissement par adéquation de séquence de touches en CTC forcé.",
       "<strong>Autocorrection par canal bruité contrôlable par l’utilisateur :</strong> activée par défaut sur Équilibré (réglable sur Prudent, Réactif ou désactivée), elle s’adapte en mémoire à la dérive de votre pouce grâce à un calibrage tactile affine 2D de la session, pèse les positions des frappes face au contexte phrastique de 16 mots sur des séquences de 2–4 mots et des alternances de frappe et de glissement, rappelle les mots récemment tapés pour révision, et se retire définitivement si vous annulez une correction d’un toucher sur Effacer.",
       "<strong>Dictionnaires, 64 langues &amp; contexte en mémoire :</strong> un dictionnaire anglais intégré non filtré de ~173,000 mots, 63 packs de langue supplémentaires optionnels à la demande hébergés par Apple (avec tables de 4-grammes, modèles neuronaux de contexte 256×4 en 16 bits dédiés par langue et moteurs de segmentation pour le Pinyin, le Kana-Kanji japonais, le Hinglish romanisé et le thaï), votre Dictionnaire personnel, des packs de dictionnaire compilés depuis Fichiers ainsi que les noms de vos Contacts et vos remplacements de texte iOS conservés strictement en mémoire.",
+      "<strong>Prise en charge native du français :</strong> packs optionnels à la demande hébergés par Apple <code>lang-fr-fr</code> (<code>26.9 MB</code>) et <code>lang-fr-ca</code> (<code>26.2 MB</code>) : dispositions natives de glissement et de frappe <code>AZERTY</code>, <code>BÉPO</code> et <code>QWERTY</code> canadien, découpage et reconstruction automatiques des élisions apostrophées (<code>l’</code>, <code>d’</code>, <code>qu’</code>, <code>jusqu’</code>, <code>lorsqu’</code>, <code>puisqu’</code>, <code>quoiqu’</code>), pliage en arbre préfixe des accents et ligatures (<code>œ/æ/ç/é/è/ê</code>) avec notation d’accents saillants au glissement, modèles de langue neuronaux régionaux dédiés <code>256×4</code> en <code>fp16</code> combinés à des tables de 4-grammes <code>CNG3</code> v5, guillemets <code>« »</code>, domaines <code>.fr</code>/<code>.ca</code>/<code>.eu</code> et liste optionnelle de mots départageurs en français.",
       "<strong>Confidentialité par construction :</strong> Cursive définit <code>RequestsOpenAccess = NO</code>, de sorte qu’iOS bloque l’accès réseau à l’extension clavier et n’affiche pas d’interrupteur « Autoriser l’accès complet » dans Réglages ; les vérifications d’intégration continue interdisent les API réseau, et l’affichage ou l’exportation de vos listes de mots peut exiger en option Face ID, Touch ID ou le code de votre appareil."
     ],
     "diagram_alt": "Schéma fonctionnel montrant comment Cursive transforme un glissement ou un mot tapé en texte",
@@ -141,11 +142,11 @@
       "<strong>Décodage neuronal du glissement :</strong> <strong>96.37 %</strong> de précision top-1 en QWERTY anglais (test réservé <code>swipe-1</code>, 49,208 glissements — contre 93.34 % pour la référence ouverte publiée), <strong>98.72 %</strong> sur ClearFlow à 5 rangées inédit (11,514 glissements) et <strong>98.57 %</strong> sur KASROZ à 5 rangées inédit (1,047 glissements).",
       "<strong>Autocorrection des frappes et séquences sur écran tactile bruité :</strong> réduit le taux d’erreur sur les mots (WER) en saisie mobile réelle de 44.99 % brut (19.58 % pour la référence discrète) à <strong>9.75 %</strong> en isolé (43,345 mots, 99.87 % de frappes correctes préservées) et de 50.97 % brut (25.55 % pour la référence discrète) à <strong>13.91 %</strong> en WER sur phrase complète sur des séquences de 2–4 mots et des alternances de frappe et de glissement (3,083 phrases, Vertanen &amp; Kristensson IUI 2023), avec <strong>0.01 %</strong> (Équilibré) / <strong>0.00 %</strong> (Prudent) de fausses corrections sur du texte Enron Mobile propre.",
       "<strong>Contexte conversationnel &amp; personnalisation sans réseau :</strong> perplexité neuronale de <strong>110.5–128.7</strong> sur Tatoeba, Taskmaster-1 et Enron Mobile (contre 150–200 pour une référence mobile 3-grammes entraînée sur 504M mots), <strong>88.62 %</strong> de précision en fin de phrase et <strong>55.33 %</strong> d’économie personnalisée de frappes sur 44 auteurs Enron réservés (+10.3 points de pourcentage grâce à l’apprentissage strictement local).",
-      "<strong>Modèles de langue neuronaux 16 bits pour 63 langues &amp; IME à écritures complexes :</strong> l’ensemble des <strong>63 / 63</strong> modèles de contexte optionnels FineWeb / FineWeb-2 256×4 en <code>fp16</code> surpassent les références 4-grammes sur les jeux de test réservés (<strong>−68.1 %</strong> de perplexité médiane, <strong>+3.92 pts</strong> top-1, <strong>+6.50 pts</strong> top-3), aux côtés de <strong>+6.86 pts</strong> en correspondance exacte de phrases Kana-Kanji japonaises, <strong>68.50 %</strong> de récupération du Pinyin chinois à 1 erreur (97.60 % top-3) et <strong>+18.25 pts</strong> top-1 en Hinglish romanisé familier."
+      "<strong>Modèles de langue neuronaux 16 bits pour 63 langues &amp; IME à écritures complexes :</strong> l’ensemble des <strong>63 / 63</strong> modèles de contexte optionnels FineWeb / FineWeb-2 256×4 en <code>fp16</code> surpassent les références 4-grammes sur les jeux de test réservés (<strong>−68.1 %</strong> de perplexité médiane, <strong>+3.92 pts</strong> top-1, <strong>+6.50 pts</strong> top-3), aux côtés de <strong>+6.86 pts</strong> en correspondance exacte de phrases Kana-Kanji japonaises, <strong>68.50 %</strong> de récupération du Pinyin chinois à 1 erreur (97.60 % top-3) et <strong>+18.25 pts</strong> top-1 en Hinglish romanisé familier — en français sur FineWeb-2 réservé face aux 4-grammes <code>CNG3</code> v5 : <code>lang-fr-fr</code> atteint une perplexité de <strong>258.5 → 97.9</strong> (<strong>−62.1 %</strong>, top-3 <strong>28.35 % → 35.56 %</strong>, <strong>+7.21 pts</strong>) et <code>lang-fr-ca</code> de <strong>136.1 → 52.5</strong> (<strong>−61.4 %</strong>, top-3 <strong>35.86 % → 43.58 %</strong>, <strong>+7.72 pts</strong>)."
     ],
     "bench_p2": "Consultez la revue de littérature complète, la méthodologie, la bibliographie de 36 références et les tableaux par langue dans le <a href=\"https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md\">rapport d’évaluation SOTA &amp; R&amp;D sur GitHub</a> (en anglais).",
     "size_summary": "Répartition de la taille de l’app",
-    "size_p1": "Cursive embarque les modèles principaux et le dictionnaire anglais (<code>en-US</code>) dans l’app de base afin que l’anglais fonctionne hors ligne dès l’installation ; 63 packs de langue supplémentaires optionnels sont hébergés par Apple (Managed Background Assets) et téléchargés strictement à la demande dans <strong>Réglages → Langues</strong> (exclus des sauvegardes). Avant l’allègement par appareil de l’App Store, le paquet de base <code>arm64</code> installé pèse <strong>69.9 MB</strong> (<strong>~50.3 MB</strong> en téléchargement compressé) — soit environ <strong>75 %</strong> de données linguistiques et gestuelles hors ligne, <strong>18 %</strong> d’icônes d’app et de traductions d’interface en 60 langues régionales allégées par appareil par l’App Store, et <strong>4.6 MB</strong> de code Swift compilé sans aucun framework tiers.",
+    "size_p1": "Cursive embarque les modèles principaux et le dictionnaire anglais (<code>en-US</code>) dans l’app de base afin que l’anglais fonctionne hors ligne dès l’installation ; 63 packs de langue supplémentaires optionnels sont hébergés par Apple (Managed Background Assets) et téléchargés strictement à la demande dans <strong>Réglages → Langues</strong> (exclus des sauvegardes). Avant l’allègement par appareil de l’App Store, le paquet de base <code>arm64</code> installé pèse <strong>74.9 MB</strong> (<strong>~54.2 MB</strong> en téléchargement compressé) — soit environ <strong>76 %</strong> de données linguistiques et gestuelles hors ligne, <strong>17 %</strong> d’icônes d’app et de traductions d’interface en 60 langues régionales allégées par appareil par l’App Store, et <strong>5.1 MB</strong> de code Swift compilé sans aucun framework tiers.",
     "th_component": "Composant",
     "th_installed": "Installé",
     "th_download": "Téléchargement",
@@ -153,62 +154,62 @@
       [
         "Modèle neuronal de contexte",
         "Transformeur Core ML conversationnel WiSE-FT 256×4 de 11.6M paramètres en fp16 et vocabulaire binaire de 32,759 mots",
-        "24.2 MB (34.5%)",
+        "24.1 MB (32.2%)",
         "21.8 MB"
       ],
       [
-        "Table de contexte 3-grammes",
-        "Table de n-grammes à repli mappée en mémoire et combinée avec le modèle neuronal (les packs optionnels utilisent des tables de 4-grammes)",
-        "17.3 MB (24.7%)",
-        "11.5 MB"
+        "Table de contexte 4-grammes",
+        "Table de 4-grammes à repli Modified Kneser-Ney sur 6 bits mappée en mémoire et combinée avec le modèle neuronal",
+        "21.6 MB (28.8%)",
+        "15.2 MB"
       ],
       [
         "Dictionnaire anglais intégré",
         "Lexique en arbre préfixe mappé en mémoire de ~173,000 mots avec fréquences réelles",
-        "7.4 MB (10.6%)",
+        "7.4 MB (9.9%)",
         "3.3 MB"
       ],
       [
         "Icônes d’app compilées",
         "Calques d’icônes prérendus clair, sombre, teinté et Liquid Glass, allégés par appareil par l’App Store",
-        "6.4 MB (9.2%)",
+        "6.4 MB (8.6%)",
         "6.3 MB"
       ],
       [
         "Traductions d’interface (60 langues régionales)",
         "Catalogues de chaînes compilés dans 60 paramètres régionaux d’interface pour l’app et le clavier, allégés par appareil par l’App Store",
-        "6.3 MB (9.0%)",
-        "2.2 MB"
+        "6.4 MB (8.5%)",
+        "2.3 MB"
       ],
       [
         "Ensemble du code Swift compilé",
-        "App conteneur, extension clavier, téléchargeur de ressources et moteur partagé ; zéro SDK tiers",
-        "4.6 MB (6.5%)",
-        "1.9 MB"
+        "App conteneur, extension clavier, téléchargeur de ressources, extension de partage Nettoyer le lien et moteur partagé ; zéro SDK tiers",
+        "5.1 MB (6.8%)",
+        "2.0 MB"
       ],
       [
         "Encodeur de geste de glissement",
         "Modèle de glissement Core ML ConvNeXt CTC de 0.64M paramètres en fp32",
-        "2.6 MB (3.8%)",
+        "2.6 MB (3.5%)",
         "2.4 MB"
       ],
       [
         "Réordonnanceur neuronal de glissement",
         "Réordonnanceur Core ML de séquence de touches relatif aux candidats de 0.21M paramètres en fp32",
-        "0.9 MB (1.2%)",
+        "0.9 MB (1.1%)",
         "0.8 MB"
       ],
       [
         "Emoji, filtres & mentions",
-        "Catalogue de recherche d’emoji hors ligne, listes optionnelles de mots départageurs dans 23 langues, licences et métadonnées",
+        "Catalogue de recherche d’emoji hors ligne, listes optionnelles de mots départageurs dans 25 langues, licences et métadonnées",
         "0.4 MB (0.5%)",
         "0.1 MB"
       ]
     ],
     "total_label": "Total (avant allègement)",
-    "total_installed": "69.9 MB (100%)",
-    "total_download": "50.3 MB",
-    "size_p2": "iOS mappe directement en mémoire depuis le disque les poids Core ML compilés, le vocabulaire binaire, le dictionnaire en arbre préfixe et la table de n-grammes sous forme de pages propres en lecture seule, gardant une empreinte RAM active légère pour l’extension clavier malgré l’intégration de ~53 MB de données linguistiques et gestuelles hors ligne."
+    "total_installed": "74.9 MB (100%)",
+    "total_download": "54.2 MB",
+    "size_p2": "iOS mappe directement en mémoire depuis le disque les poids Core ML compilés, le vocabulaire binaire, le dictionnaire en arbre préfixe et la table de n-grammes sous forme de pages propres en lecture seule, gardant une empreinte RAM active légère pour l’extension clavier malgré l’intégration de ~57 MB de données linguistiques et gestuelles hors ligne."
   },
   "cursive_privacy": {
     "title": "Politique de confidentialité de Cursive — Accent Research",

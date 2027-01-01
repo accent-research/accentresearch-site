@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cursive Teknik Ayrıntılar — Accent Research</title>
-<meta name="description" content="Cursive Swipe Keyboard&#x27;un aygıt içinde nasıl çalıştığı: üç Core ML kaydırma ve bağlam modeli, gürültülü kanal otomatik düzeltmesi, işleme diyagramı ve 69.9 MB uygulama boyutu dökümü.">
+<meta name="description" content="Cursive Swipe Keyboard&#x27;un aygıt içinde nasıl çalıştığı: üç Core ML kaydırma ve bağlam modeli, gürültülü kanal otomatik düzeltmesi, işleme diyagramı ve 74.9 MB uygulama boyutu dökümü.">
 <meta name="apple-itunes-app" content="app-id=6834829912">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Accent Research">
@@ -54,6 +54,7 @@
   <li><strong>Üç aygıt içi Core ML modeli:</strong> 0.64M parametreli bir kaydırma kodlayıcısı parmak izinizi sözlük beam search araması için tuş puanlarına dönüştürür (arama içi kişisel ve öğrenilen kelime birleştirmesiyle); 11.6M parametreli, 256×4 boyutlu, konuşmaya dayalı WiSE-FT cümle bağlam dönüştürücüsü (geri çekilmeli bir n-gram tablosuyla harmanlanarak) kaydırma ve dokunma adaylarını en fazla 16 önceki kelimeye göre puanlar; 0.21M parametreli, adaylar arası göreli kaydırma yeniden sıralayıcısı ise en iyi 16 kaydırma adayını zorlamalı CTC (forced-CTC) tuş dizisi uyumuna göre iyileştirir.</li>
   <li><strong>Kullanıcı denetimli gürültülü kanal otomatik düzeltmesi:</strong> varsayılan olarak Dengeli düzeyde açıktır (Temkinli, İstekli veya kapalı olarak ayarlanabilir); 2B afin oturum dokunma kalibrasyonuyla başparmak kaymanıza bellekte uyum sağlar, 2–4 kelimelik aralıklarda ve karışık dokunma-kaydırma geçişlerinde dokunma konumlarını 16 kelimelik cümle bağlamına göre tartar, düzeltme için son dokunulan kelimeleri geri çağırır ve bir düzeltmeyi tek bir silme tuşuyla geri alırsanız kalıcı olarak geri çekilir.</li>
   <li><strong>Sözlükler, 64 dil &amp; bellek içi bağlam:</strong> ~173,000 kelimelik filtresiz yerleşik İngilizce sözlük, Apple tarafından barındırılan ve talep üzerine indirilen 63 isteğe bağlı dil paketi (4-gram tabloları, dile özel 256×4 boyutlu 16 bit sinirsel bağlam modelleri ve Pinyin, Japonca Kana-Kanji, Latin harfli Hinglish ve Tayca sözcük bölme motorlarıyla), Kişisel sözlüğünüz, derlenmiş Dosyalar sözlük paketleri ve yalnızca bellekte tutulan Kişiler adlarınız ile iOS Metin Değiştirme kısayollarınız.</li>
+  <li><strong>Türkçe (isteğe bağlı <code>lang-tr</code> paketi):</strong> Apple tarafından barındırılan <strong>25.9 MB</strong> boyutunda isteğe bağlı paket; <code>QWERTY</code>, özel <code>Türkçe QWERTY</code> (<code>Ğ/Ü/Ş/İ/Ö/Ç</code>) ve <code>Türkçe F</code> kaydırma ve dokunma düzenleri, sondan eklemeli yapıda yerel ayara tam uyumlu noktalı/noktasız <code>İ→i</code> ve <code>I→ı</code> büyük-küçük harf dönüşümü ile <code>ı→i</code> ve <code>ğ/ü/ş/ö/ç</code> trie katlaması, <code>CNG3</code> v5 4-gram tablosuyla harmanlanan dile özel <code>256×4</code> <code>fp16</code> Türkçe sinirsel bağlam dil modeli, <code>₺</code> &amp; <code>.tr</code>/<code>.com.tr</code> alan adları ve isteğe bağlı Türkçe eşitlik bozma kelime listesi sunar.</li>
   <li><strong>Tasarım gereği gizlilik:</strong> Cursive, <code>RequestsOpenAccess = NO</code> değerini ayarlar; bu yüzden iOS klavye uzantısını ağdan engeller ve Ayarlar'da “Tam Erişime İzin Ver” anahtarını göstermez; CI derleme denetimleri ağ API'lerini yasaklar ve kelime listelerinizi görüntülemek veya dışa aktarmak için isteğe bağlı olarak Face ID, Touch ID ya da aygıt parolanız istenebilir.</li>
 </ul>
 <div class="diagram">
@@ -71,7 +72,7 @@
   <li><strong>Sinirsel kaydırma çözme:</strong> İngilizce QWERTY düzeninde <strong>96.37%</strong> top-1 doğruluk (ayrılmış <code>swipe-1</code> test kümesi, 49,208 kaydırma — yayımlanmış açık ağırlıklı 93.34% temel değere karşı), daha önce görülmemiş 5 sıralı ClearFlow üzerinde <strong>98.72%</strong> (11,514 kaydırma) ve daha önce görülmemiş 5 sıralı KASROZ üzerinde <strong>98.57%</strong> (1,047 kaydırma).</li>
   <li><strong>Gürültülü dokunmatik ekran dokunma &amp; aralık otomatik düzeltmesi:</strong> gerçek telefon yazımındaki kelime hata oranını (WER) ham 44.99% düzeyinden (19.58% ayrık temel değer) yalıtılmış olarak <strong>9.75%</strong> düzeyine (43,345 kelime, doğru dokunuşların 99.87%'si korunur) ve ham 50.97% düzeyinden (25.55% ayrık temel değer) 2–4 kelimelik aralıklarda ve karışık dokunma-kaydırma geçişlerinde tam cümle olarak <strong>13.91%</strong> WER düzeyine (3,083 cümle, Vertanen &amp; Kristensson IUI 2023) düşürür; temiz Enron Mobile metninde <strong>0.01%</strong> Dengeli / <strong>0.00%</strong> Temkinli hatalı düzeltme oranıyla.</li>
   <li><strong>Konuşma bağlamı &amp; ağsız kişiselleştirme:</strong> Tatoeba, Taskmaster-1 ve Enron Mobile üzerinde <strong>110.5–128.7</strong> sinirsel şaşkınlık (perplexity) değeri (504M kelimelik mobil 3-gram temel değer için 150–200'e karşı), <strong>88.62%</strong> cümle sonu doğruluğu ve 44 ayrılmış Enron yazarı genelinde <strong>55.33%</strong> kişiselleştirilmiş tuş vuruşu tasarrufu (yalnızca yerel öğrenmeyle +10.3 yüzde puanı).</li>
-  <li><strong>63 dilli 16 bit sinirsel dil modelleri &amp; karmaşık yazı sistemli IME'ler:</strong> isteğe bağlı tüm <strong>63 / 63</strong> FineWeb / FineWeb-2 256×4 <code>fp16</code> bağlam modeli ayrılmış test kümelerinde 4-gram temel değerlerini geride bırakır (<strong>−68.1%</strong> ortanca şaşkınlık, <strong>+3.92 yp</strong> top-1, <strong>+6.50 yp</strong> top-3); ayrıca Japonca Kana-Kanji tam cümle eşleşmesinde <strong>+6.86 yp</strong>, 1 hatalı Çince Pinyin kurtarmada <strong>68.50%</strong> (97.60% top-3) ve günlük konuşma dilindeki Latin harfli Hinglish top-1 doğruluğunda <strong>+18.25 yp</strong> sağlar.</li>
+  <li><strong>63 dilli 16 bit sinirsel dil modelleri &amp; karmaşık yazı sistemli IME'ler:</strong> isteğe bağlı tüm <strong>63 / 63</strong> FineWeb / FineWeb-2 256×4 <code>fp16</code> bağlam modeli ayrılmış test kümelerinde 4-gram temel değerlerini geride bırakır (<strong>−68.1%</strong> ortanca şaşkınlık, <strong>+3.92 yp</strong> top-1, <strong>+6.50 yp</strong> top-3); ayrıca Japonca Kana-Kanji tam cümle eşleşmesinde <strong>+6.86 yp</strong>, 1 hatalı Çince Pinyin kurtarmada <strong>68.50%</strong> (97.60% top-3) ve günlük konuşma dilindeki Latin harfli Hinglish top-1 doğruluğunda <strong>+18.25 yp</strong> sağlar — Türkçe (<code>lang-tr</code>) için ayrılmış FineWeb-2 testinde <code>CNG3</code> v5 4-gram'lara karşı şaşkınlık <strong>1218.7 → 409.9</strong> (<strong>−66.4%</strong>, harmanlanmış 449.4), sonraki kelime top-1 <strong>14.20% → 16.79%</strong> (<strong>+2.59 yp</strong>) ve top-3 <strong>21.74% → 25.90%</strong> (<strong>+4.16 yp</strong>) olur.</li>
 </ul>
 <p>Tam literatür taramasını, yöntem bilimini, 36 referanslık kaynakçayı ve dile göre tabloları <a href="https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md">GitHub'daki SOTA değerlendirmesi &amp; Ar-Ge raporunda</a> okuyun (İngilizce).</p>
 </div>
@@ -80,7 +81,7 @@
 <details class="section" id="app-size">
 <summary><h2>Uygulama boyutu dökümü</h2></summary>
 <div class="section-body">
-<p>İngilizcenin kutudan çıktığı gibi çevrimdışı çalışması için Cursive çekirdek modelleri ve İngilizce (<code>en-US</code>) sözlüğünü temel uygulamanın içine yerleştirir; 63 isteğe bağlı ek dil paketi Apple tarafından barındırılır (Managed Background Assets) ve yalnızca <strong>Ayarlar → Diller</strong> bölümünden talep üzerine indirilir (yedeklemelerin dışında tutulur). Aygıta özel App Store inceltmesinden (Thinning) önce, yüklü <code>arm64</code> temel paketi <strong>69.9 MB</strong> (<strong>~50.3 MB</strong> sıkıştırılmış indirme) boyutundadır — bunun yaklaşık <strong>75%</strong>'i çevrimdışı dil ve hareket verisi, <strong>18%</strong>'i App Store tarafından aygıta göre inceltilen uygulama simgeleri ve 60 yerel ayara ait UI çevirileri, <strong>4.6 MB</strong>'ı ise sıfır üçüncü taraf çerçeveyle derlenmiş Swift kodudur.</p>
+<p>İngilizcenin kutudan çıktığı gibi çevrimdışı çalışması için Cursive çekirdek modelleri ve İngilizce (<code>en-US</code>) sözlüğünü temel uygulamanın içine yerleştirir; 63 isteğe bağlı ek dil paketi Apple tarafından barındırılır (Managed Background Assets) ve yalnızca <strong>Ayarlar → Diller</strong> bölümünden talep üzerine indirilir (yedeklemelerin dışında tutulur). Aygıta özel App Store inceltmesinden (Thinning) önce, yüklü <code>arm64</code> temel paketi <strong>74.9 MB</strong> (<strong>~54.2 MB</strong> sıkıştırılmış indirme) boyutundadır — bunun yaklaşık <strong>76%</strong>'i çevrimdışı dil ve hareket verisi, <strong>17%</strong>'i App Store tarafından aygıta göre inceltilen uygulama simgeleri ve 60 yerel ayara ait UI çevirileri, <strong>5.1 MB</strong>'ı ise sıfır üçüncü taraf çerçeveyle derlenmiş Swift kodudur.</p>
 <table>
   <thead>
     <tr>
@@ -92,57 +93,57 @@
   <tbody>
     <tr>
       <td><strong>Sinirsel bağlam modeli</strong><br><span class="muted">fp16 hassasiyetinde 11.6M parametreli 256×4 konuşmaya dayalı WiSE-FT Core ML dönüştürücü ve 32,759 kelimelik ikili sözcük dağarcığı</span></td>
-      <td class="num">24.2 MB (34.5%)</td>
+      <td class="num">24.1 MB (32.2%)</td>
       <td class="num">21.8 MB</td>
     </tr>
     <tr>
-      <td><strong>3-gram bağlam tablosu</strong><br><span class="muted">Sinirsel modelle harmanlanan bellek eşlemeli geri çekilmeli n-gram tablosu (isteğe bağlı dil paketleri 4-gram tabloları kullanır)</span></td>
-      <td class="num">17.3 MB (24.7%)</td>
-      <td class="num">11.5 MB</td>
+      <td><strong>4-gram bağlam tablosu</strong><br><span class="muted">Sinirsel modelle harmanlanan, bellek eşlemeli 6 bit Modified Kneser-Ney 4-gram geri çekilme tablosu</span></td>
+      <td class="num">21.6 MB (28.8%)</td>
+      <td class="num">15.2 MB</td>
     </tr>
     <tr>
       <td><strong>Yerleşik İngilizce sözlük</strong><br><span class="muted">Gerçek dünya sıklıklarına sahip bellek eşlemeli ~173,000 kelimelik trie sözlüğü</span></td>
-      <td class="num">7.4 MB (10.6%)</td>
+      <td class="num">7.4 MB (9.9%)</td>
       <td class="num">3.3 MB</td>
     </tr>
     <tr>
       <td><strong>Derlenmiş uygulama simgeleri</strong><br><span class="muted">App Store tarafından aygıta göre inceltilen, önceden işlenmiş açık, koyu, tonlu ve Liquid Glass simge katmanları</span></td>
-      <td class="num">6.4 MB (9.2%)</td>
+      <td class="num">6.4 MB (8.6%)</td>
       <td class="num">6.3 MB</td>
     </tr>
     <tr>
       <td><strong>60 yerel ayar için UI çevirileri</strong><br><span class="muted">App Store tarafından aygıta göre inceltilen, uygulama ve klavye için 60 arayüz yerel ayarında derlenmiş dize katalogları</span></td>
-      <td class="num">6.3 MB (9.0%)</td>
-      <td class="num">2.2 MB</td>
+      <td class="num">6.4 MB (8.5%)</td>
+      <td class="num">2.3 MB</td>
     </tr>
     <tr>
-      <td><strong>Tüm derlenmiş Swift kodu</strong><br><span class="muted">Kapsayıcı uygulama, klavye uzantısı, varlık indirici ve paylaşılan motor; sıfır üçüncü taraf SDK</span></td>
-      <td class="num">4.6 MB (6.5%)</td>
-      <td class="num">1.9 MB</td>
+      <td><strong>Tüm derlenmiş Swift kodu</strong><br><span class="muted">Kapsayıcı uygulama, klavye uzantısı, varlık indirici, Bağlantıyı temizle paylaşma uzantısı ve paylaşılan motor; sıfır üçüncü taraf SDK</span></td>
+      <td class="num">5.1 MB (6.8%)</td>
+      <td class="num">2.0 MB</td>
     </tr>
     <tr>
       <td><strong>Kaydırma hareketi kodlayıcısı</strong><br><span class="muted">fp32 hassasiyetinde 0.64M parametreli ConvNeXt CTC Core ML kaydırma modeli</span></td>
-      <td class="num">2.6 MB (3.8%)</td>
+      <td class="num">2.6 MB (3.5%)</td>
       <td class="num">2.4 MB</td>
     </tr>
     <tr>
       <td><strong>Sinirsel kaydırma yeniden sıralayıcısı</strong><br><span class="muted">fp32 hassasiyetinde 0.21M parametreli, adaylar arası göreli Core ML tuş dizisi yeniden sıralayıcısı</span></td>
-      <td class="num">0.9 MB (1.2%)</td>
+      <td class="num">0.9 MB (1.1%)</td>
       <td class="num">0.8 MB</td>
     </tr>
     <tr>
-      <td><strong>Emoji, filtreler &amp; bildirimler</strong><br><span class="muted">Çevrimdışı emoji arama kataloğu, 23 dilde isteğe bağlı eşitlik bozma kelime listeleri, lisanslar ve üst veriler</span></td>
+      <td><strong>Emoji, filtreler &amp; bildirimler</strong><br><span class="muted">Çevrimdışı emoji arama kataloğu, 25 dilde isteğe bağlı eşitlik bozma kelime listeleri, lisanslar ve üst veriler</span></td>
       <td class="num">0.4 MB (0.5%)</td>
       <td class="num">0.1 MB</td>
     </tr>
     <tr class="total">
       <td>Toplam (inceltme öncesi)</td>
-      <td class="num">69.9 MB (100%)</td>
-      <td class="num">50.3 MB</td>
+      <td class="num">74.9 MB (100%)</td>
+      <td class="num">54.2 MB</td>
     </tr>
   </tbody>
 </table>
-<p>iOS, derlenmiş Core ML ağırlıklarını, ikili sözcük dağarcığını, trie sözlüğünü ve n-gram tablosunu doğrudan diskten temiz salt okunur sayfalar olarak belleğe eşler; böylece ~53 MB çevrimdışı dil ve hareket verisi içermesine rağmen klavye uzantısının etkin RAM kullanımı hafif kalır.</p>
+<p>iOS, derlenmiş Core ML ağırlıklarını, ikili sözcük dağarcığını, trie sözlüğünü ve n-gram tablosunu doğrudan diskten temiz salt okunur sayfalar olarak belleğe eşler; böylece ~57 MB çevrimdışı dil ve hareket verisi içermesine rağmen klavye uzantısının etkin RAM kullanımı hafif kalır.</p>
 </div>
 </details>
 

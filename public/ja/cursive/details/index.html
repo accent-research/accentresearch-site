@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cursive 技術詳細 — Accent Research</title>
-<meta name="description" content="Cursive Swipe Keyboard のオンデバイス動作：3 つの Core ML スワイプ・文脈モデル、ノイズチャネル自動修正、処理構成図、69.9 MB のアプリ容量の内訳。">
+<meta name="description" content="Cursive Swipe Keyboard のオンデバイス動作：3 つの Core ML スワイプ・文脈モデル、ノイズチャネル自動修正、処理構成図、74.9 MB のアプリ容量の内訳。">
 <meta name="apple-itunes-app" content="app-id=6834829912">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Accent Research">
@@ -54,6 +54,7 @@
   <li><strong>3 つのオンデバイス Core ML モデル：</strong>0.64M パラメータのスワイプエンコーダが指の軌跡を辞書ビームサーチ（探索中のユーザー辞書・学習済み単語の統合に対応）用のキースコアへ変換し、11.6M パラメータの 256×4 会話向け WiSE-FT 文脈 Transformer（バックオフ n-gram テーブルとブレンド）が最大 16 語前の文脈をもとにスワイプとタップの候補をスコア付けし、さらに 0.21M パラメータの候補相対型スワイプリランカーが forced-CTC のキー列（key-chord）適合度で上位 16 件のスワイプ候補を精緻化します。</li>
   <li><strong>ユーザー制御可能なノイズチャネル自動修正：</strong>デフォルトは「バランス」（慎重、積極的、オフに変更可）。2D アフィン・セッションタッチキャリブレーションで親指のズレにメモリ内で適応し、2–4 語スパンやタップとスワイプが混在する入力でも 16 語分の文脈とタップ位置を天秤にかけ、直近のタップ済み単語を遡って修正できます。また、Backspace 1 回で取り消した修正は永久に抑制されます。</li>
   <li><strong>辞書・64 言語 &amp; メモリ内コンテキスト：</strong>~173,000 語のフィルターなし内蔵英語辞書、63 個の任意オンデマンド Apple ホスト言語パック（4-gram テーブル、言語ごとの専用 256×4 16-bit ニューラル文脈モデル、ピンイン・日本語かな漢字変換・ローマ字ヒングリッシュ・タイ語分かち書きエンジンを搭載）、ユーザー辞書、ファイルからコンパイルした辞書パック、そして厳密にメモリ内のみに保持される連絡先の名前と iOS ユーザ辞書。</li>
+  <li><strong>日本語のネイティブ対応（<code>lang-ja</code>）：</strong>Apple ホストの任意オンデマンド言語パック <code>lang-ja</code>（25.6 MB）は、追加学習不要の QWERTY ヘボン式ローマ字によるスワイプ＆タップ入力（明示キー付き <code>CVLX</code> v1 辞書を使用）とタップ専用の 12 キーかなフリックのデュアル入力、<code>317 KB</code> の <code>CCON</code> v1 Mozc 品詞接続行列に基づく Viterbi 複数文節かな漢字変換（ひらがな・カタカナ表記と前方スパン選択に対応）、<code>CNG3</code> v5 の 4-gram テーブルとブレンドした専用の 256×4 <code>fp16</code> 日本語ニューラル文脈モデル、<code>「」</code> や <code>。、？！ー</code> の日本語句読点、<code>¥</code> &amp; <code>.jp</code>/<code>.co.jp</code> TLD、任意の日本語同点判定単語リストを備えています。</li>
   <li><strong>設計によるプライバシー：</strong>Cursive は <code>RequestsOpenAccess = NO</code> に設定されているため、iOS がキーボード機能拡張のネットワーク利用を遮断し、「設定」に「フルアクセスを許可」トグルも表示されません。CI ビルドチェックでネットワーク API の使用を禁止しており、必要に応じて単語リストの表示や書き出しに Face ID、Touch ID、またはデバイスのパスコードを求めることができます。</li>
 </ul>
 <div class="diagram">
@@ -71,7 +72,7 @@
   <li><strong>ニューラルスワイプデコード：</strong>英語 QWERTY（<code>swipe-1</code> ホールドアウトテスト、49,208 スワイプ）で top-1 精度 <strong>96.37%</strong>（公開オープンウェイトのベースライン 93.34% に対して）、未知の 5 段配列 ClearFlow（11,514 スワイプ）で <strong>98.72%</strong>、未知の 5 段配列 KASROZ（1,047 スワイプ）で <strong>98.57%</strong>。</li>
   <li><strong>ノイズを含むタッチスクリーンタップ &amp; スパン自動修正：</strong>実際のスマートフォン入力における単語誤り率（WER）を、単独語（43,345 語、正しいタップの 99.87% を保持）では生入力の 44.99%（離散ベースライン 19.58%）から <strong>9.75%</strong> へ、2–4 語スパンおよびタップとスワイプが混在する入力を含む文全体（3,083 文、Vertanen &amp; Kristensson IUI 2023）では生入力の 50.97%（離散ベースライン 25.55%）から <strong>13.91%</strong> へ削減し、クリーンな Enron Mobile テキストでの誤修正率は「バランス」で <strong>0.01%</strong>、「慎重」で <strong>0.00%</strong> です。</li>
   <li><strong>会話文脈 &amp; ネットワーク不要のパーソナライズ：</strong>Tatoeba、Taskmaster-1、Enron Mobile におけるニューラルパープレキシティは <strong>110.5–128.7</strong>（504M 語規模のモバイル向け 3-gram ベースライン 150–200 に対して）、文末判定精度は <strong>88.62%</strong>、ホールドアウトの Enron 作成者 44 名にわたるパーソナライズ時のキー入力削減率は <strong>55.33%</strong>（完全ローカル学習のみで +10.3 ポイント向上）。</li>
-  <li><strong>63 言語の 16-bit ニューラル言語モデル &amp; 複雑文字 IME：</strong>FineWeb / FineWeb-2 で学習した 63 個の任意の 256×4 <code>fp16</code> 文脈モデルが <strong>63 / 63</strong> すべてでホールドアウトテスト上の 4-gram ベースラインを上回り（パープレキシティ中央値 <strong>−68.1%</strong>、top-1 <strong>+3.92 ポイント</strong>、top-3 <strong>+6.50 ポイント</strong>）、あわせて日本語のかな漢字変換の文完全一致 <strong>+6.86 ポイント</strong>、中国語ピンインの 1 箇所入力ミス復元率 <strong>68.50%</strong>（top-3 は 97.60%）、口語ローマ字ヒングリッシュの top-1 <strong>+18.25 ポイント</strong>を達成しています。</li>
+  <li><strong>63 言語の 16-bit ニューラル言語モデル &amp; 複雑文字 IME：</strong>FineWeb / FineWeb-2 で学習した 63 個の任意の 256×4 <code>fp16</code> 文脈モデルが <strong>63 / 63</strong> すべてでホールドアウトテスト上の 4-gram ベースラインを上回り（パープレキシティ中央値 <strong>−68.1%</strong>、top-1 <strong>+3.92 ポイント</strong>、top-3 <strong>+6.50 ポイント</strong>）、あわせて日本語のかな漢字変換の文完全一致 <strong>+6.86 ポイント</strong>、中国語ピンインの 1 箇所入力ミス復元率 <strong>68.50%</strong>（top-3 は 97.60%）、口語ローマ字ヒングリッシュの top-1 <strong>+18.25 ポイント</strong>を達成しています。また日本語（<code>lang-ja</code>）のホールドアウト FineWeb-2 評価では、<code>CNG3</code> v5 の 4-gram と比べてパープレキシティが <strong>242.1 → 90.8</strong>（<strong>−62.5%</strong>、ブレンド時 99.8）、次語予測 top-1 が <strong>23.38% → 27.20%</strong>（<strong>+3.82 ポイント</strong>）、top-3 が <strong>37.65% → 42.49%</strong>（<strong>+4.84 ポイント</strong>）に改善しています（<code>CCON</code> v1 によるかな漢字変換の文完全一致 <strong>+6.86 ポイント</strong>・文字誤り率 CER <strong>−2.47 ポイント</strong>と併用）。</li>
 </ul>
 <p>詳細な文献調査、評価手法、36 件の参考文献一覧、および言語別の表は、<a href="https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md">GitHub の SOTA 評価 &amp; R&amp;D レポート</a>（英語）でご覧いただけます。</p>
 </div>
@@ -80,7 +81,7 @@
 <details class="section" id="app-size">
 <summary><h2>アプリ容量の内訳</h2></summary>
 <div class="section-body">
-<p>Cursive はコアモデルと英語（<code>en-US</code>）辞書を基本アプリに同梱しているため、英語はインストール直後からオフラインで使えます。63 個の追加の任意言語パックは Apple がホスト（Managed Background Assets）し、<strong>設定 → 言語</strong>で操作したときのみオンデマンドでダウンロードされます（バックアップ対象外）。デバイスごとの App Store Thinning 前の <code>arm64</code> ベースバンドルのインストール容量は <strong>69.9 MB</strong>（圧縮ダウンロード <strong>~50.3 MB</strong>）で、約 <strong>75%</strong> がオフラインの言語・ジェスチャーデータ、<strong>18%</strong> が App Store でデバイス別に最適化されるアプリアイコンと 60 ロケールの UI 翻訳、<strong>4.6 MB</strong> がサードパーティ製フレームワークを一切含まないコンパイル済み Swift コードです。</p>
+<p>Cursive はコアモデルと英語（<code>en-US</code>）辞書を基本アプリに同梱しているため、英語はインストール直後からオフラインで使えます。63 個の追加の任意言語パックは Apple がホスト（Managed Background Assets）し、<strong>設定 → 言語</strong>で操作したときのみオンデマンドでダウンロードされます（バックアップ対象外）。デバイスごとの App Store Thinning 前の <code>arm64</code> ベースバンドルのインストール容量は <strong>74.9 MB</strong>（圧縮ダウンロード <strong>~54.2 MB</strong>）で、約 <strong>76%</strong> がオフラインの言語・ジェスチャーデータ、<strong>17%</strong> が App Store でデバイス別に最適化されるアプリアイコンと 60 ロケールの UI 翻訳、<strong>5.1 MB</strong> がサードパーティ製フレームワークを一切含まないコンパイル済み Swift コードです。</p>
 <table>
   <thead>
     <tr>
@@ -92,57 +93,57 @@
   <tbody>
     <tr>
       <td><strong>ニューラル文脈モデル</strong><br><span class="muted">fp16 形式の 11.6M パラメータ 256×4 会話向け WiSE-FT Core ML Transformer と 32,759 語バイナリ語彙</span></td>
-      <td class="num">24.2 MB (34.5%)</td>
+      <td class="num">24.1 MB (32.2%)</td>
       <td class="num">21.8 MB</td>
     </tr>
     <tr>
-      <td><strong>3-gram 文脈テーブル</strong><br><span class="muted">ニューラルモデルとブレンドして使うメモリマップド・バックオフ n-gram テーブル（任意言語パックは 4-gram テーブルを使用）</span></td>
-      <td class="num">17.3 MB (24.7%)</td>
-      <td class="num">11.5 MB</td>
+      <td><strong>4-gram 文脈テーブル</strong><br><span class="muted">ニューラルモデルとブレンドして使うメモリマップド 6-bit 改良 Kneser-Ney 4-gram バックオフテーブル</span></td>
+      <td class="num">21.6 MB (28.8%)</td>
+      <td class="num">15.2 MB</td>
     </tr>
     <tr>
       <td><strong>内蔵英語辞書</strong><br><span class="muted">実際の使用頻度を持つ、メモリマップド ~173,000 語のトライ辞書</span></td>
-      <td class="num">7.4 MB (10.6%)</td>
+      <td class="num">7.4 MB (9.9%)</td>
       <td class="num">3.3 MB</td>
     </tr>
     <tr>
       <td><strong>コンパイル済みアプリアイコン</strong><br><span class="muted">事前レンダリングされたライト・ダーク・ティント・Liquid Glass アイコン層（App Store でデバイス別に最適化）</span></td>
-      <td class="num">6.4 MB (9.2%)</td>
+      <td class="num">6.4 MB (8.6%)</td>
       <td class="num">6.3 MB</td>
     </tr>
     <tr>
       <td><strong>60 ロケール UI 翻訳</strong><br><span class="muted">アプリとキーボード向けの 60 UI ロケールのコンパイル済み文字列カタログ（App Store でデバイス別に最適化）</span></td>
-      <td class="num">6.3 MB (9.0%)</td>
-      <td class="num">2.2 MB</td>
+      <td class="num">6.4 MB (8.5%)</td>
+      <td class="num">2.3 MB</td>
     </tr>
     <tr>
-      <td><strong>全コンパイル済み Swift コード</strong><br><span class="muted">コンテナアプリ、キーボード機能拡張、アセットダウンローダ、共有エンジン。サードパーティ SDK ゼロ</span></td>
-      <td class="num">4.6 MB (6.5%)</td>
-      <td class="num">1.9 MB</td>
+      <td><strong>全コンパイル済み Swift コード</strong><br><span class="muted">コンテナアプリ、キーボード機能拡張、アセットダウンローダ、「リンクを整理」共有機能拡張、共有エンジン。サードパーティ SDK ゼロ</span></td>
+      <td class="num">5.1 MB (6.8%)</td>
+      <td class="num">2.0 MB</td>
     </tr>
     <tr>
       <td><strong>スワイプジェスチャーエンコーダ</strong><br><span class="muted">fp32 形式の 0.64M パラメータ ConvNeXt CTC Core ML スワイプモデル</span></td>
-      <td class="num">2.6 MB (3.8%)</td>
+      <td class="num">2.6 MB (3.5%)</td>
       <td class="num">2.4 MB</td>
     </tr>
     <tr>
       <td><strong>ニューラルスワイプリランカー</strong><br><span class="muted">fp32 形式の 0.21M パラメータ候補相対型 Core ML キー列（key-chord）リランカー</span></td>
-      <td class="num">0.9 MB (1.2%)</td>
+      <td class="num">0.9 MB (1.1%)</td>
       <td class="num">0.8 MB</td>
     </tr>
     <tr>
-      <td><strong>絵文字・フィルター・通知</strong><br><span class="muted">オフライン絵文字検索カタログ、23 言語の任意の同点判定単語リスト、ライセンス、メタデータ</span></td>
+      <td><strong>絵文字・フィルター・通知</strong><br><span class="muted">オフライン絵文字検索カタログ、25 言語の任意の同点判定単語リスト、ライセンス、メタデータ</span></td>
       <td class="num">0.4 MB (0.5%)</td>
       <td class="num">0.1 MB</td>
     </tr>
     <tr class="total">
       <td>合計（Thinning 前）</td>
-      <td class="num">69.9 MB (100%)</td>
-      <td class="num">50.3 MB</td>
+      <td class="num">74.9 MB (100%)</td>
+      <td class="num">54.2 MB</td>
     </tr>
   </tbody>
 </table>
-<p>iOS はコンパイル済みの Core ML 重み、バイナリ語彙、トライ辞書、n-gram テーブルをディスクから読み取り専用ページとして直接メモリマップするため、~53 MB のオフライン言語・ジェスチャーデータを同梱しながらもキーボード機能拡張のアクティブ RAM 使用量を小さく抑えています。</p>
+<p>iOS はコンパイル済みの Core ML 重み、バイナリ語彙、トライ辞書、n-gram テーブルをディスクから読み取り専用ページとして直接メモリマップするため、~57 MB のオフライン言語・ジェスチャーデータを同梱しながらもキーボード機能拡張のアクティブ RAM 使用量を小さく抑えています。</p>
 </div>
 </details>
 

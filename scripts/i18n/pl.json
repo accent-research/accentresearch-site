@@ -122,7 +122,7 @@
   },
   "details": {
     "title": "Szczegóły techniczne Cursive — Accent Research",
-    "description": "Jak Cursive Swipe Keyboard działa na urządzeniu: trzy modele Core ML przeciągnięć i kontekstu, autokorekta kanału z szumem, schemat przetwarzania i podział rozmiaru aplikacji 69.9 MB.",
+    "description": "Jak Cursive Swipe Keyboard działa na urządzeniu: trzy modele Core ML przeciągnięć i kontekstu, autokorekta kanału z szumem, schemat przetwarzania i podział rozmiaru aplikacji 74.9 MB.",
     "og_description": "Jak Cursive lokalnie zamienia przeciągnięcia i stuknięcia w tekst na Twoim iPhonie lub iPadzie oraz co składa się na pakiet aplikacji.",
     "h1": "Szczegóły techniczne Cursive",
     "lead": "Jak Cursive lokalnie zamienia przeciągnięcia i stuknięcia w tekst na Twoim iPhonie lub iPadzie oraz co składa się na pakiet aplikacji.",
@@ -132,6 +132,7 @@
       "<strong>Trzy modele Core ML na urządzeniu:</strong> koder przeciągnięć o 0.64M parametrów zamienia ścieżkę palca na oceny klawiszy do przeszukiwania wiązkowego słownika (z łączeniem słów osobistych i wyuczonych w trakcie wyszukiwania), konwersacyjny transformer kontekstu zdania WiSE-FT 256×4 o 11.6M parametrów (łączony z tabelą n-gramów z wycofaniem) ocenia kandydatów z przeciągnięć i stuknięć względem maksymalnie 16 poprzednich słów, a porównujący kandydatów reranker przeciągnięć o 0.21M parametrów doprecyzowuje 16 najlepszych kandydatów według dopasowania kombinacji klawiszy (key-chord) w forced-CTC.",
       "<strong>Kontrolowana przez użytkownika autokorekta kanału z szumem:</strong> domyślnie ustawiona na Zrównoważona (z możliwością zmiany na Ostrożna, Śmiała lub wyłączenia), dostosowuje się w pamięci do przesunięcia kciuka za pomocą afinicznej kalibracji dotyku 2D w ramach sesji, waży pozycje stuknięć względem 16-wyrazowego kontekstu zdania na odcinkach 2–4 słów oraz przy mieszanym stukaniu i przeciąganiu, przywołuje ostatnio wpisane słowa do poprawki i trwale się wycofuje, jeśli cofniesz poprawkę jednym Backspace.",
       "<strong>Słowniki, 64 języki &amp; kontekst w pamięci:</strong> niefiltrowany wbudowany słownik angielski liczący ~173,000 słów, 63 opcjonalne pakiety językowe hostowane przez Apple i pobierane na żądanie (z tabelami 4-gramów, dedykowanymi neuronowymi modelami kontekstu 256×4 16-bit dla poszczególnych języków oraz silnikami Pinyin, japońskiego Kana-Kanji, zlatynizowanego Hinglish i segmentacji języka tajskiego), Twój Słownik osobisty, skompilowane pakiety słowników z Plików oraz nazwy z Kontaktów i skróty iOS Zastępowania tekstu trzymane wyłącznie w pamięci.",
+      "<strong>Język polski (<code>lang-pl</code>):</strong> opcjonalny, hostowany przez Apple i pobierany na żądanie pakiet językowy (26.0 MB) oferuje układy <code>QWERTY</code> i <code>Dvorak</code> do pisania przez przeciąganie i stukanie ze składaniem (folding) w drzewie trie dla <code>ł → l</code> oraz polskich znaków diakrytycznych (<code>ą/ć/ę/ń/ó/ś/ź/ż</code>) i wyostrzonym punktowaniem akcentów przy przeciąganiu, dzięki czemu przeciąganie po podstawowych klawiszach łacińskich rozróżnia odmienione formy przypadków w kontekście; ponadto zawiera dedykowany polski neuronowy model kontekstu 256×4 <code>fp16</code> łączony z tabelą 4-gramów <code>CNG3</code> v5, cudzysłów <code>„”</code>, domeny <code>.pl</code>/<code>.eu</code> oraz opcjonalną polską listę słów do rozstrzygania remisów.",
       "<strong>Prywatność wbudowana w konstrukcję:</strong> Cursive ustawia <code>RequestsOpenAccess = NO</code>, więc iOS blokuje rozszerzeniu klawiatury dostęp do sieci i nie pokazuje przełącznika „Pozwól na pełny dostęp” w Ustawieniach; testy budowania CI zabraniają używania API sieciowych, a przeglądanie lub eksportowanie list słów może opcjonalnie wymagać Face ID, Touch ID lub kodu urządzenia."
     ],
     "diagram_alt": "Schemat blokowy pokazujący, jak Cursive zamienia przeciągnięcie lub wpisane słowo w tekst",
@@ -141,11 +142,11 @@
       "<strong>Neuronowe dekodowanie przeciągnięć:</strong> <strong>96.37%</strong> dokładności top-1 na angielskim układzie QWERTY (wydzielony zbiór testowy <code>swipe-1</code>, 49,208 przeciągnięć — wobec 93.34% dla opublikowanego modelu bazowego o otwartych wagach), <strong>98.72%</strong> na niewidzianym 5-rzędowym układzie ClearFlow (11,514 przeciągnięć) oraz <strong>98.57%</strong> na niewidzianym 5-rzędowym układzie KASROZ (1,047 przeciągnięć).",
       "<strong>Autokorekta zaszumionych stuknięć i odcinków tekstu na ekranie dotykowym:</strong> obniża współczynnik błędów słownych (WER) w rzeczywistym pisaniu na telefonie z 44.99% dla surowego wejścia (19.58% dla dyskretnego modelu bazowego) do <strong>9.75%</strong> dla pojedynczych słów (43,345 słów, 99.87% poprawnych stuknięć zachowanych) oraz z 50.97% dla surowego wejścia (25.55% dla dyskretnego modelu bazowego) do <strong>13.91%</strong> WER dla pełnych zdań na odcinkach 2–4 słów oraz przy mieszanym stukaniu i przeciąganiu (3,083 zdania, Vertanen &amp; Kristensson IUI 2023), przy <strong>0.01%</strong> (Zrównoważona) / <strong>0.00%</strong> (Ostrożna) błędnych zmian na czystym tekście Enron Mobile.",
       "<strong>Kontekst konwersacyjny i personalizacja bez dostępu do sieci:</strong> perpleksja neuronowa na poziomie <strong>110.5–128.7</strong> w zbiorach Tatoeba, Taskmaster-1 i Enron Mobile (wobec 150–200 dla mobilnego modelu bazowego 3-gramów na 504M słów), <strong>88.62%</strong> dokładności wykrywania końca zdania oraz <strong>55.33%</strong> spersonalizowanej oszczędności naciśnięć klawiszy wśród 44 wydzielonych autorów Enron (+10.3 punktu procentowego dzięki wyłącznie lokalnemu uczeniu się).",
-      "<strong>16-bitowe neuronowe modele językowe dla 63 języków i metody wprowadzania złożonych pism (IME):</strong> wszystkie <strong>63 / 63</strong> opcjonalne modele kontekstu FineWeb / FineWeb-2 256×4 <code>fp16</code> pokonują modele bazowe 4-gramów na wydzielonych zbiorach testowych (mediana perpleksji <strong>−68.1%</strong>, top-1 <strong>+3.92 p.p.</strong>, top-3 <strong>+6.50 p.p.</strong>), a także zapewniają <strong>+6.86 p.p.</strong> w dokładnym dopasowaniu zdań japońskiego Kana-Kanji, <strong>68.50%</strong> odzyskiwania przy 1 pomyłce w chińskim Pinyin (97.60% top-3) oraz <strong>+18.25 p.p.</strong> top-1 dla potocznego zlatynizowanego Hinglish."
+      "<strong>16-bitowe neuronowe modele językowe dla 63 języków i metody wprowadzania złożonych pism (IME):</strong> wszystkie <strong>63 / 63</strong> opcjonalne modele kontekstu FineWeb / FineWeb-2 256×4 <code>fp16</code> pokonują modele bazowe 4-gramów na wydzielonych zbiorach testowych (mediana perpleksji <strong>−68.1%</strong>, top-1 <strong>+3.92 p.p.</strong>, top-3 <strong>+6.50 p.p.</strong>), a także zapewniają <strong>+6.86 p.p.</strong> w dokładnym dopasowaniu zdań japońskiego Kana-Kanji, <strong>68.50%</strong> odzyskiwania przy 1 pomyłce w chińskim Pinyin (97.60% top-3) oraz <strong>+18.25 p.p.</strong> top-1 dla potocznego zlatynizowanego Hinglish; dla języka polskiego (<code>lang-pl</code>) na wydzielonym zbiorze testowym FineWeb-2 względem 4-gramów <code>CNG3</code> v5 perpleksja spada z <strong>955.1 → 316.2</strong> (<strong>−66.9%</strong>, 345.9 po połączeniu), a przewidywanie następnego słowa rośnie do <strong>13.59% → 16.96%</strong> top-1 (<strong>+3.37 p.p.</strong>) i <strong>21.16% → 26.74%</strong> top-3 (<strong>+5.58 p.p.</strong>)."
     ],
     "bench_p2": "Przeczytaj pełny przegląd literatury, metodologię, bibliografię 36 źródeł i tabele dla poszczególnych języków w <a href=\"https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md\">raporcie oceny SOTA i B+R na GitHub</a> (po angielsku).",
     "size_summary": "Podział rozmiaru aplikacji",
-    "size_p1": "Cursive umieszcza podstawowe modele i słownik angielski (<code>en-US</code>) wewnątrz bazowej aplikacji, dzięki czemu angielski działa offline od razu po instalacji; 63 opcjonalne dodatkowe pakiety językowe są hostowane przez Apple (Managed Background Assets) i pobierane wyłącznie na żądanie w <strong>Ustawienia → Języki</strong> (wykluczone z kopii zapasowych). Przed odchudzaniem App Store Thinning dla konkretnego urządzenia zainstalowany pakiet bazowy <code>arm64</code> zajmuje <strong>69.9 MB</strong> (<strong>~50.3 MB</strong> skompresowanego pobrania) — około <strong>75%</strong> to dane językowe i gestowe offline, <strong>18%</strong> to ikony aplikacji i tłumaczenia interfejsu dla 60 lokalizacji odchudzane na urządzenie przez App Store, a <strong>4.6 MB</strong> to skompilowany kod Swift bez żadnych zewnętrznych frameworków.",
+    "size_p1": "Cursive umieszcza podstawowe modele i słownik angielski (<code>en-US</code>) wewnątrz bazowej aplikacji, dzięki czemu angielski działa offline od razu po instalacji; 63 opcjonalne dodatkowe pakiety językowe są hostowane przez Apple (Managed Background Assets) i pobierane wyłącznie na żądanie w <strong>Ustawienia → Języki</strong> (wykluczone z kopii zapasowych). Przed odchudzaniem App Store Thinning dla konkretnego urządzenia zainstalowany pakiet bazowy <code>arm64</code> zajmuje <strong>74.9 MB</strong> (<strong>~54.2 MB</strong> skompresowanego pobrania) — około <strong>76%</strong> to dane językowe i gestowe offline, <strong>17%</strong> to ikony aplikacji i tłumaczenia interfejsu dla 60 lokalizacji odchudzane na urządzenie przez App Store, a <strong>5.1 MB</strong> to skompilowany kod Swift bez żadnych zewnętrznych frameworków.",
     "th_component": "Składnik",
     "th_installed": "Po instalacji",
     "th_download": "Pobieranie",
@@ -153,62 +154,62 @@
       [
         "Neuronowy model kontekstu",
         "Konwersacyjny transformer Core ML WiSE-FT 256×4 o 11.6M parametrów w fp16 i słownik binarny 32,759 słów",
-        "24.2 MB (34.5%)",
+        "24.1 MB (32.2%)",
         "21.8 MB"
       ],
       [
-        "Tabela kontekstu 3-gramów",
-        "Mapowana w pamięci tabela n-gramów z wycofaniem łączona z modelem neuronowym (opcjonalne pakiety językowe używają tabel 4-gramów)",
-        "17.3 MB (24.7%)",
-        "11.5 MB"
+        "Tabela kontekstu 4-gramów",
+        "Mapowana w pamięci 6-bitowa tabela 4-gramów Modified Kneser-Ney z wycofaniem łączona z modelem neuronowym",
+        "21.6 MB (28.8%)",
+        "15.2 MB"
       ],
       [
         "Wbudowany słownik angielski",
         "Mapowany w pamięci leksykon trie o ~173,000 słów z rzeczywistymi częstościami",
-        "7.4 MB (10.6%)",
+        "7.4 MB (9.9%)",
         "3.3 MB"
       ],
       [
         "Skompilowane ikony aplikacji",
         "Wstępnie wyrenderowane warstwy ikon jasnych, ciemnych, barwionych i Liquid Glass, odchudzane na urządzenie przez App Store",
-        "6.4 MB (9.2%)",
+        "6.4 MB (8.6%)",
         "6.3 MB"
       ],
       [
         "Tłumaczenia UI (60 lokalizacji)",
         "Skompilowane katalogi ciągów dla 60 lokalizacji UI aplikacji i klawiatury, odchudzane na urządzenie przez App Store",
-        "6.3 MB (9.0%)",
-        "2.2 MB"
+        "6.4 MB (8.5%)",
+        "2.3 MB"
       ],
       [
         "Cały skompilowany kod Swift",
-        "Aplikacja kontenerowa, rozszerzenie klawiatury, moduł pobierania zasobów i współdzielony silnik; zero zewnętrznych SDK",
-        "4.6 MB (6.5%)",
-        "1.9 MB"
+        "Aplikacja kontenerowa, rozszerzenie klawiatury, moduł pobierania zasobów, rozszerzenie udostępniania Wyczyść link i współdzielony silnik; zero zewnętrznych SDK",
+        "5.1 MB (6.8%)",
+        "2.0 MB"
       ],
       [
         "Koder gestów przeciągania",
         "Model przeciągnięć ConvNeXt CTC Core ML o 0.64M parametrów w fp32",
-        "2.6 MB (3.8%)",
+        "2.6 MB (3.5%)",
         "2.4 MB"
       ],
       [
         "Neuronowy reranker przeciągnięć",
         "Porównujący kandydatów reranker Core ML dopasowania klawiszy (key-chord) o 0.21M parametrów w fp32",
-        "0.9 MB (1.2%)",
+        "0.9 MB (1.1%)",
         "0.8 MB"
       ],
       [
         "Emoji, filtry i noty",
-        "Katalog wyszukiwania emoji offline, opcjonalne listy słów do rozstrzygania remisów dla 23 języków, licencje i metadane",
+        "Katalog wyszukiwania emoji offline, opcjonalne listy słów do rozstrzygania remisów dla 25 języków, licencje i metadane",
         "0.4 MB (0.5%)",
         "0.1 MB"
       ]
     ],
     "total_label": "Łącznie (przed odchudzeniem)",
-    "total_installed": "69.9 MB (100%)",
-    "total_download": "50.3 MB",
-    "size_p2": "iOS mapuje w pamięci skompilowane wagi Core ML, słownik binarny, słownik trie oraz tabelę n-gramów bezpośrednio z dysku jako czyste strony tylko do odczytu, utrzymując niskie aktywne zużycie pamięci RAM przez rozszerzenie klawiatury mimo dołączenia ~53 MB danych językowych i gestowych offline."
+    "total_installed": "74.9 MB (100%)",
+    "total_download": "54.2 MB",
+    "size_p2": "iOS mapuje w pamięci skompilowane wagi Core ML, słownik binarny, słownik trie oraz tabelę n-gramów bezpośrednio z dysku jako czyste strony tylko do odczytu, utrzymując niskie aktywne zużycie pamięci RAM przez rozszerzenie klawiatury mimo dołączenia ~57 MB danych językowych i gestowych offline."
   },
   "cursive_privacy": {
     "title": "Polityka prywatności Cursive — Accent Research",
