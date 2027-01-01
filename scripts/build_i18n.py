@@ -43,7 +43,7 @@ DIR_BY_CODE = {code: direction for code, _, direction in LOCALES}
 
 PAGES: list[tuple[str, str, str]] = [
     ("home", "", "2026-12-24"),
-    ("cursive", "cursive/", "2026-12-29"),
+    ("cursive", "cursive/", "2027-01-01"),
     ("details", "cursive/details/", "2026-12-24"),
     ("cursive_privacy", "cursive/privacy/", "2026-12-29"),
     ("support", "support/", "2026-12-24"),
