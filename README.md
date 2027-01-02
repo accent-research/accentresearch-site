@@ -9,6 +9,8 @@ Static website for Accent Research LLC, served by Cloudflare Workers Static Asse
 
 The Cursive privacy policy summarises `docs/privacy.md` in the Cursive repository; update it whenever that file changes what is read, stored or backed up.
 
+The processing-chain diagram (`public/cursive/media/processing-chain.svg` and `processing-chain-dark.svg`) mirrors `docs/processing-chain.svg` in the Cursive repository with flattened light/dark palettes for the pure-CSS theme toggle (following `docs/design-notes.md` → Processing-chain diagram).
+
 ## Verification & Deployment
 
 - Every change goes through a pull request into `main`, gated by `.github/workflows/ci.yml` (`verify`):

@@ -122,72 +122,94 @@
   },
   "details": {
     "title": "Cursive 技術細節 — Accent Research",
-    "description": "Cursive Swipe Keyboard 的裝置端運作原理：Core ML 滑動與語境模型、雜訊通道自動修正、處理流程圖與 App 檔案大小細目。",
+    "description": "Cursive Swipe Keyboard 的裝置端運作原理：三個 Core ML 滑動與語境模型、雜訊通道自動修正、處理流程圖與 74.9 MB App 容量細目。",
     "og_description": "Cursive 如何在你的 iPhone 或 iPad 本機將滑動與點按轉換為文字，以及 App 套件的組成內容。",
     "h1": "Cursive 技術細節",
     "lead": "Cursive 如何在你的 iPhone 或 iPad 本機將滑動與點按轉換為文字，以及 App 套件的組成內容。",
     "how_summary": "Cursive 的運作方式",
     "how_p": "所有處理都在你的 iPhone 或 iPad 本機於毫秒間完成，且鍵盤運算移離主執行緒執行，確保按鍵反應始終靈敏：",
     "how_items": [
-      "<strong>裝置端 Core ML 模型：</strong>0.64M 參數的滑動編碼器會將手指路徑轉換為字母機率，再由 11.6M 參數的句子語境 Transformer（搭配 n-gram 表格融合）根據最多前 16 個字詞為候選詞評分。",
-      "<strong>使用者可控的雜訊通道自動修正：</strong>預設開啟於「平衡」（可調整為「謹慎」、「積極」或關閉），會權衡 2D 點按位置與句子語境，能在後續字詞釐清語意時修正前一個字詞，且只要按一次 Backspace 復原修正，即會永久退讓不再重複。",
-      "<strong>辭典 &amp; 記憶體語境：</strong>包含約 173,000 個字詞的無過濾內建辭典、你的個人辭典、透過「檔案」編譯的辭典套件，以及嚴格僅保留在記憶體中的聯絡人姓名與 iOS 替代文字。",
-      "<strong>從架構落實隱私：</strong>Cursive 設定 <code>RequestsOpenAccess = NO</code>，因此 iOS 會阻擋鍵盤擴充功能存取網路，也不會在「設定」中顯示「允許完整取用」開關；同時 CI 建置檢查會全面禁止網路連線 API。"
+      "<strong>三個裝置端 Core ML 模型：</strong>0.64M 參數的滑動編碼器會將手指路徑轉換為按鍵分數，供辭典束搜尋使用（搜尋過程會融合個人字詞與已學習字詞）；11.6M 參數的 256×4 對話式 WiSE-FT 句子語境 Transformer（搭配退避 n-gram 表格融合）會根據最多前 16 個字詞為滑動與點按候選詞評分；另有 0.21M 參數的候選相對滑動重新排序模型，依強制 CTC（forced-CTC）按鍵和弦契合度精煉前 16 個滑動候選詞。",
+      "<strong>使用者可控的雜訊通道自動修正：</strong>預設開啟於「平衡」（可調整為「謹慎」、「積極」或關閉），會透過二維仿射工作階段觸控校準在記憶體中適應拇指偏移；在 2–4 個字詞的跨度及點按與滑動混用回合中權衡點按位置與 16 字語境；可回溯近期點按的字詞加以修訂；且只要按一次 Backspace 復原修正，即會永久退讓不再重複。",
+      "<strong>辭典、64 種語言 &amp; 記憶體語境：</strong>包含 ~173,000 個字詞的無過濾內建英文辭典、63 個由 Apple 託管的選用按需下載語言套件（含 4-gram 表格、各語言專屬的 256×4 16 位元神經網路語境模型，以及拼音、日文假名漢字轉換、羅馬化 Hinglish 與泰文斷詞引擎）、你的個人辭典、透過「檔案」編譯的辭典套件，以及嚴格僅保留在記憶體中的聯絡人姓名與 iOS 替代文字。",
+      "<strong>繁體中文（選用 <code>lang-zh-hant</code> 語言套件）：</strong>由 Apple 託管的隨選下載選用語言套件（<strong>29.4 MB</strong>），採用經 OpenCC 適配的繁體中文詞庫，同時支援 QWERTY 拼音滑動／點按輸入（含<code>簡拼</code>首字母縮寫與二維空間模糊拼音音節格）及僅支援點按的注音（<code>注音</code>），提供搭配前綴跨度部分送出的 Viterbi 詞組與整句轉換、與 <code>8.79 MB</code> <code>CNG3</code> v5 4-gram 表格融合的專屬 <code>256×4</code> <code>fp16</code> 繁體中文神經網路語境語言模型（<code>τ = 0.35</code>）、<code>「」</code> 與 <code>。，？！、</code> 標點符號、<code>.tw</code>/<code>.hk</code> 頂級網域，以及選用的繁體中文平手決勝字詞表。",
+      "<strong>從架構落實隱私：</strong>Cursive 設定 <code>RequestsOpenAccess = NO</code>，因此 iOS 會阻擋鍵盤擴充功能存取網路，也不會在「設定」中顯示「允許完整取用」開關；CI 建置檢查會全面禁止網路連線 API，且檢視或匯出字詞清單時可選擇要求使用 Face ID、Touch ID 或裝置密碼。"
     ],
     "diagram_alt": "顯示 Cursive 如何將滑動或輸入的字詞轉換為文字的方塊圖",
+    "bench_summary": "基準測試與 SOTA 綜述",
+    "bench_p1": "所有模型與解碼器皆嚴格於開發集上調校，並在保留的公開基準測試集上以單次評估（single-shot）方式對比 36 篇學術與產業界文獻——全程於 <code>RequestsOpenAccess = NO</code> 下嚴格離線執行：",
+    "bench_items": [
+      "<strong>神經網路滑動解碼：</strong>英文 QWERTY 達 <strong>96.37%</strong> top-1 準確率（<code>swipe-1</code> 保留測試集，49,208 次滑動——相較已發布的 93.34% 開放權重基準）、未見過的五排式 ClearFlow 達 <strong>98.72%</strong>（11,514 次滑動），以及未見過的五排式 KASROZ 達 <strong>98.57%</strong>（1,047 次滑動）。",
+      "<strong>雜訊觸控螢幕點按 &amp; 跨詞自動修正：</strong>將真實手機輸入的詞錯誤率（WER）從原始 44.99%（19.58% 離散基準）降至單詞層級 <strong>9.75%</strong>（43,345 個字詞，保留 99.87% 的正確點按），並從原始 50.97%（25.55% 離散基準）降至涵蓋 2–4 個字詞的跨度及點按與滑動混用回合的整句 <strong>13.91%</strong> WER（3,083 個句子，Vertanen &amp; Kristensson IUI 2023）；在乾淨的 Enron Mobile 文字上，誤改率僅為「平衡」<strong>0.01%</strong>／「謹慎」<strong>0.00%</strong>。",
+      "<strong>對話語境 &amp; 零網路個人化：</strong>於 Tatoeba、Taskmaster-1 與 Enron Mobile 上的神經網路困惑度為 <strong>110.5–128.7</strong>（相較 504M 字詞行動版 3-gram 基準的 150–200），句末準確率達 <strong>88.62%</strong>，並於 44 位保留的 Enron 作者上達成 <strong>55.33%</strong> 的個人化按鍵節省率（嚴格本機學習帶來 +10.3 個百分點提升）。",
+      "<strong>63 種語言 16 位元神經網路語言模型 &amp; 複雜書寫系統輸入法：</strong>全部 <strong>63 / 63</strong> 個選用 FineWeb / FineWeb-2 256×4 <code>fp16</code> 語境模型於保留測試集上皆優於 4-gram 基準（困惑度中位數 <strong>−68.3%</strong>、top-1 <strong>+4.05 個百分點</strong>、top-3 <strong>+6.58 個百分點</strong>），同時達成日文假名漢字整句精確匹配 <strong>+6.86 個百分點</strong>、中文拼音單次誤觸還原 <strong>68.50%</strong>（top-3 為 97.60%），以及口語化羅馬化 Hinglish top-1 <strong>+18.25 個百分點</strong>；其中繁體中文（<code>lang-zh-hant</code>）在 FineWeb-2 保留集上相較 <code>CNG3</code> v5 4-gram 表格，困惑度降至 <strong>1526.1 → 598.5</strong>（<strong>−60.8%</strong>，融合後 583.3），下個字 top-1 達 <strong>11.56% → 13.04%</strong>（融合後 13.32%，<strong>+1.76 個百分點</strong>），top-3 達 <strong>17.99% → 21.40%</strong>（融合後 21.50%，<strong>+3.51 個百分點</strong>）。"
+    ],
+    "bench_p2": "請於 <a href=\"https://github.com/accent-research/cursive/blob/main/docs/sota-survey.md\">GitHub 上的 SOTA 評估 &amp; 研發報告</a>閱讀完整的文獻綜述、方法論、36 篇參考文獻目錄與各語言表格（英文）。",
     "size_summary": "App 容量細目",
-    "size_p1": "Cursive 將核心模型與英文（<code>en-US</code>）辭典封裝在基礎 App 中，讓英文開箱即支援離線使用；選用的額外語言套件由 Apple 託管（Managed Background Assets），並僅在<strong>設定 → 語言</strong>中依需求手動下載（排除於備份之外）。在進行各裝置專屬的 App Store 精簡化（Thinning）之前，已安裝的 <code>arm64</code> 基礎套件大小為 <strong>59.8 MB</strong>（壓縮下載 <strong>~45.4 MB</strong>）——其中約 <strong>84%</strong> 為離線語言與手勢資料，編譯後的 Swift 程式碼僅 <strong>3.1 MB</strong>，且零第三方框架。",
+    "size_p1": "Cursive 將核心模型與英文（<code>en-US</code>）辭典封裝在基礎 App 中，讓英文開箱即支援離線使用；63 個選用的額外語言套件由 Apple 託管（Managed Background Assets），並僅在<strong>設定 → 語言</strong>中依需求手動下載（排除於備份之外）。在進行各裝置專屬的 App Store 精簡化（Thinning）之前，已安裝的 <code>arm64</code> 基礎套件大小為 <strong>74.9 MB</strong>（壓縮下載 <strong>~54.2 MB</strong>）——其中約 <strong>76%</strong> 為離線語言與手勢資料、<strong>17%</strong> 為由 App Store 依裝置精簡的 App 圖示與 60 種地區設定 UI 翻譯，編譯後的 Swift 程式碼僅 <strong>5.1 MB</strong>，且零第三方框架。",
     "th_component": "元件",
     "th_installed": "安裝大小",
     "th_download": "下載大小",
     "rows": [
       [
         "神經網路語境模型",
-        "fp16 格式的 11.6M 參數 256×4 Core ML Transformer 與 32,768 字二進位詞彙表",
-        "24.2 MB (40.4%)",
+        "fp16 格式的 11.6M 參數 256×4 對話式 WiSE-FT Core ML Transformer 與 32,759 字二進位詞彙表",
+        "24.1 MB (32.2%)",
         "21.8 MB"
       ],
       [
-        "3-gram 語境表",
-        "與神經網路模型融合使用的本機退避（backoff）n-gram 表格",
-        "17.2 MB (28.7%)",
-        "11.5 MB"
+        "4-gram 語境表",
+        "與神經網路模型融合使用的記憶體映射 6 位元 Modified Kneser-Ney 4-gram 退避表格",
+        "21.6 MB (28.8%)",
+        "15.2 MB"
       ],
       [
         "內建英文辭典",
-        "具真實世界頻率、採記憶體映射的約 173,000 字前綴樹（trie）辭典",
-        "7.4 MB (12.3%)",
+        "具真實世界頻率、採記憶體映射的 ~173,000 字前綴樹（trie）辭典",
+        "7.4 MB (9.9%)",
         "3.3 MB"
       ],
       [
         "編譯後 App 圖示",
         "預先算繪的淺色、深色、色調與 Liquid Glass 圖示圖層，由 App Store 依裝置精簡",
-        "6.4 MB (10.6%)",
+        "6.4 MB (8.6%)",
         "6.3 MB"
       ],
       [
+        "60 種地區設定 UI 翻譯",
+        "App 與鍵盤在 60 種 UI 地區設定的已編譯字串目錄，由 App Store 依裝置精簡",
+        "6.4 MB (8.5%)",
+        "2.3 MB"
+      ],
+      [
         "全部編譯後 Swift 程式碼",
-        "主容器 App、鍵盤擴充功能與共用引擎；零第三方 SDK",
-        "3.1 MB (5.1%)",
-        "1.3 MB"
+        "主容器 App、鍵盤擴充功能、資源下載器、「清理連結」分享延伸功能與共用引擎；零第三方 SDK",
+        "5.1 MB (6.8%)",
+        "2.0 MB"
       ],
       [
         "滑動手勢編碼器",
-        "0.64M 參數 ConvNeXt CTC Core ML 滑動模型",
-        "1.4 MB (2.3%)",
-        "1.2 MB"
+        "fp32 格式的 0.64M 參數 ConvNeXt CTC Core ML 滑動模型",
+        "2.6 MB (3.5%)",
+        "2.4 MB"
       ],
       [
-        "表情符號、過濾與聲明",
-        "離線表情符號搜尋目錄、選用的平手決勝（tie-break）字詞表、授權條款與程式碼簽章",
-        "0.3 MB (0.5%)",
+        "神經網路滑動重排模型",
+        "fp32 格式的 0.21M 參數候選相對 Core ML 按鍵和弦重新排序模型",
+        "0.9 MB (1.1%)",
+        "0.8 MB"
+      ],
+      [
+        "表情符號、過濾 & 聲明",
+        "離線表情符號搜尋目錄、涵蓋 25 種語言的選用平手決勝（tie-break）字詞表、授權條款與中繼資料",
+        "0.4 MB (0.5%)",
         "0.1 MB"
       ]
     ],
     "total_label": "總計（精簡前）",
-    "total_installed": "59.8 MB (100%)",
-    "total_download": "45.4 MB",
-    "size_p2": "iOS 會將編譯後的 Core ML 權重、二進位詞彙表、前綴樹辭典與 n-gram 表格直接從磁碟記憶體映射為乾淨的唯讀分頁，因此儘管內建了約 50 MB 的離線語言資料，鍵盤擴充功能的即時記憶體占用仍相當輕量。"
+    "total_installed": "74.9 MB (100%)",
+    "total_download": "54.2 MB",
+    "size_p2": "iOS 會將編譯後的 Core ML 權重、二進位詞彙表、前綴樹辭典與 n-gram 表格直接從磁碟記憶體映射為乾淨的唯讀分頁，因此儘管內建了 ~57 MB 的離線語言與手勢資料，鍵盤擴充功能的即時記憶體占用仍相當輕量。"
   },
   "cursive_privacy": {
     "title": "Cursive 隱私權政策 — Accent Research",
@@ -207,7 +229,7 @@
       "<strong>已學習字詞</strong>（預設開啟，可關閉）：你完成輸入的字詞及其使用頻率，絕不儲存句子。選用的<strong>詞組搭配</strong>（預設關閉）只會記錄哪個字詞緊接在哪個字詞之後，絕不超過兩個字詞。在隱私模式或 App 標記為敏感的欄位（如密碼、驗證碼、卡號、電子郵件地址與網址）中，不會學習任何內容。",
       "你在鍵盤中選擇過的<strong>最近使用的表情符號</strong>。"
     ],
-    "stays_p1": "滑動軌跡的形狀不會被儲存。鍵盤開啟期間，游標前的字詞——以及在學習功能開啟時，來自目前文字欄位的少量近期字詞計數與選用詞組搭配——只會保留在記憶體中以排序建議與修正，並會在你切換欄位、開啟隱私模式、刪除學習資料或關閉鍵盤時清除。<strong>自動修正</strong>開啟期間（預設開啟，隨時可在 App 中關閉），目前字詞與前一個字詞回溯的點按座標同樣只保留在記憶體中，並在字詞完成、移動游標、切換欄位或關閉鍵盤時立即丟棄。",
+    "stays_p1": "滑動軌跡的形狀不會被儲存。鍵盤開啟期間，游標前的字詞——以及在學習功能開啟時，來自目前文字欄位的少量近期字詞、詞組搭配與三個連續字詞計數——只會保留在記憶體中以排序建議與修正，並會在你切換欄位、開啟隱私模式、刪除學習資料或關閉鍵盤時清除。<strong>自動修正</strong>開啟期間（預設開啟，隨時可在 App 中關閉），目前字詞與前一個字詞回溯的點按座標同樣只保留在記憶體中，並在字詞完成、移動游標、切換欄位或關閉鍵盤時立即丟棄。",
     "stays_p2": "啟用期間，鍵盤也會在不具完整取用權的情況下，向 iOS 讀取你的聯絡人姓名與 iOS 系統替代文字快捷詞（<code>UILexicon</code>）。兩者皆嚴格只保留在目前鍵盤工作階段的記憶體中，絕不會寫入磁碟。",
     "backups_h2": "備份",
     "backups_p": "設定、主題、個人辭典以及你匯入的任何辭典套件，會像一般 App 設定一樣納入你的 iPhone 與 iPad 備份。選用下載的語言套件因為隨時都能從 Apple 重新下載，所以會排除於備份之外。已學習字詞、詞組搭配與最近使用的表情符號不會進入備份，除非你自行開啟<strong>包含在裝置備份中</strong>。iCloud 備份只有在開啟「進階資料保護」時才會採用端對端加密；否則金鑰由 Apple 持有。請僅在你的備份已啟用端對端加密時再開啟此選項。",
